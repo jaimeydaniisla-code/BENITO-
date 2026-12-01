@@ -257,7 +257,7 @@ def main():
     jor = app['ligas']['primera']['jor']
     ahora = dt.datetime.now(MAD)
     hoy = pd.Timestamp(ahora.date())
-    aplicar_api(jor, ahora)
+    # aplicar_api(jor, ahora)   # desactivado 01/12/2026: el plan gratis de API-Football no cubre la temporada 2026 (árbitro y alineaciones vienen de FotMob)
     aplicar_fdorg(jor, ahora)
     aplicar_fotmob(jor, ahora)
     n = 0

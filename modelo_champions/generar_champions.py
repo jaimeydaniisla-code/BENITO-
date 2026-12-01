@@ -34,11 +34,11 @@ def fm_get(u):
 
 def ratings():
     """Elo de clubelo.com (CSV por fecha). Si falla, última copia guardada. Devuelve ({club: elo}, fecha) o ({}, None)."""
-    for k in range(2):
-        for atras in (0, 1, 2):
+    for base in ('https://api.clubelo.com/', 'http://api.clubelo.com/', 'http://clubelo.com/API/'):   # http a secas lleva días sin responder desde GitHub
+        for atras in (0, 1):
             f = (dt.date.today() - dt.timedelta(days=atras)).isoformat()
             try:
-                txt = urllib.request.urlopen(urllib.request.Request('http://api.clubelo.com/' + f, headers={'User-Agent': 'Mozilla/5.0 (benitooo)'}), timeout=25).read().decode()
+                txt = urllib.request.urlopen(urllib.request.Request(base + f, headers={'User-Agent': 'Mozilla/5.0 (benitooo)'}), timeout=20).read().decode()
                 clubs = {}
                 for ln in txt.splitlines()[1:]:
                     z = ln.split(',')
@@ -47,7 +47,7 @@ def ratings():
                     json.dump({'fecha': f, 'clubs': clubs}, open(ELO, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
                     return clubs, f
             except Exception as e:
-                print('AVISO clubelo', f, repr(e)[:80])
+                print('AVISO clubelo', base, f, repr(e)[:80])
     try:
         d = json.load(open(ELO, encoding='utf-8')); print('Usando Elo guardado de', d['fecha']); return d['clubs'], d['fecha']
     except Exception:

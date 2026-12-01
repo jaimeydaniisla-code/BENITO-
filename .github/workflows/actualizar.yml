@@ -13,15 +13,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
       - name: Recalcular datos
         env:
-          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
           FOOTBALLDATA_TOKEN: ${{ secrets.FOOTBALLDATA_TOKEN }}
         run: python modelo/02_codigo/generar_datos.py
       - name: Recalcular Segunda
@@ -33,7 +32,7 @@ jobs:
       - name: Recalcular Selecciones
         run: python modelo_selecciones/generar_selecciones.py
       - name: Recalcular Champions
-        run: python modelo_champions/generar_champions.py && python modelo_champions/generar_champions.py europa && (python modelo_champions/conteos_fotmob.py europa || echo 'AVISO conteos falló')
+        run: python modelo_champions/generar_champions.py && python modelo_champions/generar_champions.py europa && (python modelo_champions/conteos_fotmob.py europa || echo 'AVISO conteos falló') && (python modelo_champions/conteos_fotmob.py champions || echo 'AVISO conteos Champions falló')
       - name: Estadísticas reales de cada equipo
         run: python modelo_cuotas/forma.py
       - name: Cuotas gratuitas de football-data (respaldo)
