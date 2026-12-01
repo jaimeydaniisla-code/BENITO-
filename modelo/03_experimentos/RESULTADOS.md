@@ -14,4 +14,3 @@ Calibración de picks (predicho -> real): córners 0,65->0,64; 0,75->0,74; 0,84-
 Conclusión: bien calibrados, mejora pequeña sobre la media. Sin cuotas históricas para compararlos con bwin.
 bwin (OddsPapi) cotiza córners (totales, por equipo, quién saca más) pero NO tarjetas en estos partidos. Con cuota real: probabilidad = 50 % modelo + 50 % mercado sin margen (mitad y mitad, sin validar).
 Premier: tournamentId 17 verificado (9 partidos con cuotas reales el 18/11/2026).
-- 01/12/2026: borrados exp_rows.pkl, exp_rows_pot.pkl y wf_lambdas.pkl (26 MB, resultados intermedios; se regeneran con exp_walkforward.py y exp_mercado.py).
