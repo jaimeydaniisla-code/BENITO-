@@ -10,6 +10,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - run: pip install -r requirements.txt
       - name: Estadísticas de jugadores en FotMob (sin peticiones de cuotas)
         run: |
           cd modelo/02_codigo && python - <<'PY'
