@@ -10,19 +10,23 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Mercado 1X2 de bwin en OddsPapi (1 petición)
+      - name: Mercados de jugadores de bwin en OddsPapi (1 petición)
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
         run: |
           cd modelo_cuotas && python - <<'PY'
-          import json, generar_cuotas as G
+          import json, collections, generar_cuotas as G
           cat = {int(k): v for k, v in json.load(open('catalogo_mercados.json')).items()}
-          r = G.get('/odds-by-tournaments', tournamentIds='7', bookmaker='bwin.es'); L = r.get('data', r) if isinstance(r, dict) else r
-          f = next(f for f in L if (f.get('bookmakerOdds') or {}).get('bwin.es'))
-          mk = f['bookmakerOdds']['bwin.es']['markets']
-          print('MERCADOS', len(mk), 'tiene 101:', '101' in mk)
-          for mid, v in mk.items():
-              c = cat.get(int(mid)) or {}
-              if c.get('marketType') in ('1x2', 'doublechance', 'drawnobet') or mid == '101': print('M', mid, c.get('marketName'), c.get('period'), {o: (list(x['players'].values())[0].get('price'), list(x['players'].values())[0].get('active')) for o, x in v['outcomes'].items()})
-          print('SIN CATALOGO', [m for m in mk if int(m) not in cat][:20])
+          r = G.get('/odds-by-tournaments', tournamentIds='8,23,17', bookmaker='bwin.es'); L = r.get('data', r) if isinstance(r, dict) else r
+          print('PARTIDOS', len(L))
+          tipos = collections.Counter()
+          for f in L:
+              mk = ((f.get('bookmakerOdds') or {}).get('bwin.es') or {}).get('markets') or {}
+              pl = [m for m in mk if 'player' in ((cat.get(int(m)) or {}).get('marketName') or '').lower()]
+              for m in pl: tipos[(cat[int(m)]['marketName'], cat[int(m)].get('handicap'))] += 1
+              print('F', f.get('fixtureId'), f.get('startTime'), 'mercados', len(mk), 'de jugador', len(pl))
+              if pl and not tipos.get('__ej'):
+                  tipos['__ej'] = 1; m = pl[0]
+                  print('EJEMPLO', m, cat[int(m)].get('marketName'), cat[int(m)].get('handicap'), json.dumps(mk[m])[:1500])
+          for k, v in sorted(tipos.items(), key=lambda t: -t[1]): print('TIPO', k, v)
           PY
