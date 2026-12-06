@@ -49,17 +49,18 @@ def main():
         if not any(r[1] == x['h'] and r[2] == x['a'] and r[0] >= x['d'] for r in lista) and e.get('e') == 'f' and g:
             # marcador final del directo (FotMob): sirve para goles y resultado; córners y tarjetas quedan sin evaluar
             hechos[k] = [[z[0], z[1], z[2], z[3], evaluar(z[0], x['h'], x['a'], [x['d'], x['h'], x['a'], int(g[1]), int(g[2])] + ((e.get('cor') or [None, None]) + (e.get('tar') or [None, None]) if e.get('cor') and e.get('tar') else [])), 1 if z[0] == x.get('top') else 0,
-                          1 if len(z) > 4 and z[4] and z[3] and 0.02 <= z[3] * z[4] - 1 <= 0.25 else 0] for z in x['ps']]
+                          1 if len(z) > 4 and z[4] and z[3] and 0.02 <= z[3] * z[4] - 1 <= 0.25 else 0, z[4] if len(z) > 4 else None] for z in x['ps']]
             hechos[k] = [z for z in hechos[k] if z[4] is not None]
             continue
         for r in lista:
             if r[1] == x['h'] and r[2] == x['a'] and r[0] >= x['d']:
-                hechos[k] = [[z[0], z[1], z[2], z[3], evaluar(z[0], x['h'], x['a'], r), 1 if z[0] == x.get('top') else 0, 1 if len(z) > 4 and z[4] and z[3] and 0.02 <= z[3] * z[4] - 1 <= 0.25 else 0] for z in x['ps']]
+                hechos[k] = [[z[0], z[1], z[2], z[3], evaluar(z[0], x['h'], x['a'], r), 1 if z[0] == x.get('top') else 0, 1 if len(z) > 4 and z[4] and z[3] and 0.02 <= z[3] * z[4] - 1 <= 0.25 else 0, z[4] if len(z) > 4 else None] for z in x['ps']]
                 hechos[k] = [z for z in hechos[k] if z[4] is not None]
                 break
     json.dump(hechos, open(RES, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     def acum(): return {'n': 0, 'ok': 0, 'p': 0.0, 'nc': 0, 'ben': 0.0}
-    cat, liga, franja, top, oro = {}, {}, {}, acum(), acum()
+    cat, liga, franja, top, oro, sel, sel_nuevo = {}, {}, {}, acum(), acum(), acum(), acum()
+    SEL_DESDE = '2026-12-07'   # desde aquí la Selección se mide sin haber elegido el filtro con estos datos
     def suma(o, z):
         o['n'] += 1; ok = z[4] is True; o['ok'] += ok; o['p'] += z[2]
         if z[3] and z[4] != 'N': o['nc'] += 1; o['ben'] += (z[3] - 1) if ok else -1
@@ -71,9 +72,20 @@ def main():
             b = min(int(z[2] * 10), 9); suma(franja.setdefault(f'{b * 10}-{b * 10 + 9} %' if b < 9 else '90 %+', acum()), z)
             if z[5]: suma(top, z)
             if len(z) > 6 and z[6]: suma(oro, z)
+        # Selección Benitooo (misma regla que la app): cuota bwin 1,40-1,60, valor +3 % a +20 % frente a Pinnacle
+        # (o modelo+mercado en córners/tarjetas de ligas con backtest); el mejor de cada partido
+        cs = []
+        for z in L:
+            if z[4] == 'N' or not z[3] or not (1.40 <= z[3] <= 1.60): continue
+            if z[1] in ('cor', 'tar') and lg not in ('primera', 'premier', 'seriea', 'segunda') and not (len(z) > 7 and z[7]): continue
+            pr = z[7] if len(z) > 7 and z[7] else z[2]; e_ = z[3] * pr - 1
+            if 0.03 <= e_ <= 0.20: cs.append((e_, z))
+        if cs:
+            z = max(cs, key=lambda t: t[0])[1]; suma(sel, z)
+            if k.split('|')[1] >= SEL_DESDE: suma(sel_nuevo, z)
     fmt = lambda o: {'n': o['n'], 'acierto': round(o['ok'] / o['n'], 3) if o['n'] else None, 'p_media': round(o['p'] / o['n'], 3) if o['n'] else None,
                      'n_cuota': o['nc'], 'roi': round(o['ben'] / o['nc'], 3) if o['nc'] else None}
-    out = {'act': dt.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Madrid')).strftime('%d/%m %H:%M'), 'partidos': len(hechos), 'pendientes': len(picks) - len(hechos), 'top': fmt(top), 'oro': fmt(oro),
+    out = {'act': dt.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Madrid')).strftime('%d/%m %H:%M'), 'partidos': len(hechos), 'pendientes': len(picks) - len(hechos), 'top': fmt(top), 'oro': fmt(oro), 'sel': fmt(sel), 'sel_nuevo': fmt(sel_nuevo),
            'cat': {k: fmt(v) for k, v in cat.items()}, 'liga': {k: fmt(v) for k, v in liga.items()}, 'franja': {k: fmt(v) for k, v in sorted(franja.items())}}
     json.dump(out, open(SAL, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('Rendimiento:', len(hechos), 'partidos resueltos,', out['pendientes'], 'pendientes; mejor pick', out['top'])
