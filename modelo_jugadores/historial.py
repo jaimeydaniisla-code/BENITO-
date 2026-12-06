@@ -5,7 +5,7 @@ import os, re, sys, json, time, urllib.request, urllib.parse, datetime as dt
 from zoneinfo import ZoneInfo
 MAD = ZoneInfo('Europe/Madrid')
 HERE = os.path.dirname(os.path.abspath(__file__)); DIR = os.path.join(HERE, 'datos'); os.makedirs(DIR, exist_ok=True)
-LIGAS = {'primera': (87, 'laliga'), 'premier': (47, 'premier-league'), 'seriea': (55, 'serie')}
+LIGAS = {'primera': (87, 'laliga'), 'premier': (47, 'premier-league'), 'seriea': (55, 'serie'), 'bundesliga': (54, 'bundesliga'), 'portugal': (61, 'liga-portugal'), 'belgica': (40, 'first-division-a')}
 TEMPORADAS = ['2025/2026', None]   # None = temporada actual
 # título de FotMob -> nombre corto
 CAMPOS = {'Minutes played': 'min', 'Total shots': 'sh', 'Shots on target': 'sot', 'Assists': 'as', 'Fouls committed': 'fc',

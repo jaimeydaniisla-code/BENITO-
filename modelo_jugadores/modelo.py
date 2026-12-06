@@ -91,7 +91,7 @@ class ModeloJugadores:
         return float(1 - nbinom.cdf(k - 1, n, pp))
 
 
-def cargar(ligas=('primera', 'premier', 'seriea')):
+def cargar(ligas=('primera', 'premier', 'seriea', 'bundesliga', 'portugal', 'belgica')):
     import os, json
     D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datos'); rows = []
     for lg in ligas:

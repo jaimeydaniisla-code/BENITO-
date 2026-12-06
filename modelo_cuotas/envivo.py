@@ -9,7 +9,7 @@ except Exception:
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 DATOS, SALIDA = os.path.join(ROOT, 'datos.json'), os.path.join(ROOT, 'envivo.json')
-LIGAS = {'primera': (87, 'laliga'), 'segunda': (140, 'laliga2'), 'premier': (47, 'premier-league'), 'champions': (42, 'champions-league'), 'europa': (73, 'europa-league'), 'seriea': (55, 'serie')}
+LIGAS = {'primera': (87, 'laliga'), 'segunda': (140, 'laliga2'), 'premier': (47, 'premier-league'), 'champions': (42, 'champions-league'), 'europa': (73, 'europa-league'), 'seriea': (55, 'serie'), 'bundesliga': (54, 'bundesliga'), 'portugal': (61, 'liga-portugal'), 'belgica': (40, 'first-division-a')}
 ANTES, DESPUES = 100, 180   # minutos antes y después de la hora de inicio en los que se vigila un partido
 ALIAS = {'athletic club': 'athletic', 'athletic': 'ath bilbao', 'real betis': 'betis', 'celta vigo': 'celta', 'rayo vallecano': 'vallecano', 'rayo': 'vallecano',
          'atletico madrid': 'ath madrid', 'atletico': 'ath madrid', 'deportivo la coruna': 'la coruna', 'deportivo': 'la coruna', 'racing santander': 'santander', 'racing': 'santander',
@@ -101,7 +101,7 @@ def enviar(subs, titulo, cuerpo, tag, ligas=None, url='./'):
         if v.get('off') or not v.get('sub') or not v.get('d'): continue
         sl = set(v.get('ligas') or LIGAS)
         if 'champions' in sl: sl.add('europa')   # quien sigue la Champions recibe también la Europa League
-        if 'primera' in sl: sl.add('seriea')     # y quien sigue la Primera, la Serie A (hasta que la marque o desmarque en la app)
+        if 'primera' in sl: sl.update(('seriea', 'bundesliga', 'portugal', 'belgica'))     # y quien sigue la Primera, las ligas nuevas (hasta que las marque o desmarque en la app)
         if ligas and not set(ligas) & sl: continue
         try:
             webpush(subscription_info=v['sub'], data=json.dumps({'title': titulo, 'body': cuerpo, 'tag': tag, 'url': url}, ensure_ascii=False),
@@ -158,6 +158,9 @@ def txt_cat(d):
     return f"{d['lab']} · {round(d['p'] * 100)} %" + (f" · bwin {str(d['o']).replace('.', ',')}" if d.get('o') else ' (cuota estimada)')
 
 
+SIN_CIERRE = {'bundesliga', 'portugal', 'belgica'}
+
+
 def cuotas_previas(L):
     """~45 min antes: 1 petición (lote) a OddsPapi con las cuotas bwin de los partidos de esa hora, ya con alineaciones.
     Se ajustan sus probabilidades al mercado y se guardan en datos.json / cuotas.json."""
@@ -168,7 +171,7 @@ def cuotas_previas(L):
     except Exception as e:
         print('Cuotas previas: no disponibles', repr(e)[:80]); return
     G.HORAS, G.DIAS = 1.3, 1; G.PIN = True
-    G.LIGAS_PEDIR = sorted({x[0] for x in L if x[0] in G.TORNEOS})
+    G.LIGAS_PEDIR = sorted({x[0] for x in L if x[0] in G.TORNEOS and x[0] not in SIN_CIERRE})   # ligas nuevas: solo cuotas de apertura (ahorro de peticiones)
     if not G.LIGAS_PEDIR: return
     try: G.pedir()
     except Exception as e: print('Cuotas previas: fallo al pedir', repr(e)[:100]); return
@@ -316,7 +319,7 @@ def main():
                 arb = (p.get(q) or {}).get('arb')
                 cuerpo = f"{ali.split(' · ')[0][:70]}" + (f"\n👤 Árbitro: {arb[:40]}" if arb else '') + "\nMejor pick: {mejor_pick(m)}" + (f"\n💎 Valor: {vl['lab']} a {str(vl['o']).replace('.', ',')} (+{round(vl['ev'] * 100)} %)" if vl else '') + ''.join(f"\n{e} {txt_cat(d)}" for e, d in (('📐', pick_cat(m, 'cor')), ('🟨', pick_cat(m, 'tar'))) if d) + "\nRevisa la cuota real en bwin antes de apostar."
             else:
-                L.sort(key=lambda x: ['primera', 'champions', 'europa', 'premier', 'seriea', 'segunda'].index(x[0]) if x[0] in ('primera', 'champions', 'europa', 'premier', 'seriea', 'segunda') else 9)
+                L.sort(key=lambda x: ['primera', 'champions', 'europa', 'premier', 'seriea', 'bundesliga', 'portugal', 'belgica', 'segunda'].index(x[0]) if x[0] in ('primera', 'champions', 'europa', 'premier', 'seriea', 'bundesliga', 'portugal', 'belgica', 'segunda') else 9)
                 tit = f"⚽ Empieza a las {t}: {L[0][1]['h']} – {L[0][1]['a']} y {len(L) - 1} más"
                 cuerpo = '\n'.join(f"{m['h']} – {m['a']}: {mejor_pick(m)}" + ''.join(f" · {e} {d['lab']} {round(d['p'] * 100)} %" for e, d in (('📐', pick_cat(m, 'cor')), ('🟨', pick_cat(m, 'tar'))) if d) for _, m, _ in L[:5]) + ('\nAlineaciones confirmadas. Picks guardados en la app (TODOS).' if all(conf(x[2]) for x in L) else '\n⚠ Alguna alineación aún no es oficial.')
             n = enviar(subs, tit, cuerpo, 'k' + hora, [x[0] for x in L], url='./#avisos') if subs else 0
