@@ -52,7 +52,20 @@ def nz(t):
     return unicodedata.normalize('NFKD', str(t)).encode('ascii', 'ignore').decode().lower().replace('.', '').strip()
 
 
-ALIAS = {}
+ALIAS = {   # nombre FotMob normalizado -> nombre football-data normalizado (si no, se busca el más parecido)
+    'borussia monchengladbach': "m'gladbach", 'bayern munchen': 'bayern munich', 'borussia dortmund': 'dortmund', 'eintracht frankfurt': 'ein frankfurt',
+    '1 fc koln': 'fc koln', 'bayer leverkusen': 'leverkusen', 'sc freiburg': 'freiburg', 'hamburger sv': 'hamburg', 'tsg hoffenheim': 'hoffenheim',
+    '1 fsv mainz 05': 'mainz', 'mainz 05': 'mainz', 'vfb stuttgart': 'stuttgart', '1 fc union berlin': 'union berlin', 'sv werder bremen': 'werder bremen',
+    'fc augsburg': 'augsburg', 'sv elversberg': 'elversberg', 'sc paderborn 07': 'paderborn', 'fc schalke 04': 'schalke 04', 'rb leipzig': 'rb leipzig',
+    'sporting cp': 'sp lisbon', 'sporting': 'sp lisbon', 'sc braga': 'sp braga', 'braga': 'sp braga', 'fc porto': 'porto', 'estrela da amadora': 'estrela',
+    'vitoria de guimaraes': 'guimaraes', 'vitoria guimaraes': 'guimaraes', 'fc famalicao': 'famalicao', 'fc arouca': 'arouca', 'gil vicente fc': 'gil vicente',
+    'cs maritimo': 'maritimo', 'cd nacional': 'nacional', 'rio ave fc': 'rio ave', 'cd santa clara': 'santa clara', 'fc alverca': 'alverca', 'casa pia ac': 'casa pia',
+    'gd estoril praia': 'estoril', 'estoril praia': 'estoril', 'moreirense fc': 'moreirense', 'sl benfica': 'benfica',
+    'royal antwerp': 'antwerp', 'royal antwerp fc': 'antwerp', 'union saint-gilloise': 'st gilloise', 'union st-gilloise': 'st gilloise', 'union sg': 'st gilloise',
+    'sint-truiden': 'st truiden', 'stvv': 'st truiden', 'standard liege': 'standard', 'sporting charleroi': 'charleroi', 'kv mechelen': 'mechelen',
+    'zulte waregem': 'waregem', 'sv zulte waregem': 'waregem', 'krc genk': 'genk', 'kaa gent': 'gent', 'oh leuven': 'oud-heverlee leuven', 'kvc westerlo': 'westerlo',
+    'la louviere': 'raal la louviere', 'sk beveren': 'beveren', 'kv kortrijk': 'kortrijk', 'lommel': 'lommel sk', 'rsc anderlecht': 'anderlecht',
+}
 
 
 def fm_get(u):
@@ -63,7 +76,7 @@ def fm_get(u):
 
 
 def fm_calendario(equipos, hoy):
-    """Calendario de Premier desde FotMob. Devuelve filas con equipos ya mapeados a los nombres de football-data."""
+    """Calendario de la liga desde FotMob. Devuelve filas con equipos ya mapeados a los nombres de football-data."""
     allm = fm_get(f'https://www.fotmob.com/leagues/{FOTMOB[0]}/overview/{FOTMOB[1]}')['fixtures']['allMatches']
     por = {nz(e): e for e in equipos}
     def mapa(n):
