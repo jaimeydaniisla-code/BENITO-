@@ -159,6 +159,34 @@ def txt_cat(d):
 
 
 SIN_CIERRE = {'bundesliga', 'portugal', 'belgica'}
+# Selección Benitooo (mismas reglas que la app): solo se avisa de picks que pasan todos los filtros
+SEL_OK = {'primera': ('cor', 'tar'), 'premier': ('cor', 'tar'), 'seriea': ('cor', 'tar'), 'segunda': ('cor',), 'portugal': ('cor', 'tar'), 'bundesliga': ('tar',), 'belgica': ('tar',)}
+
+
+def sel_partido(liga, m):
+    """Picks del partido que pasan los filtros: cuota bwin 1,40-1,60 y valor +3 % a +20 % frente a Pinnacle (o modelo+mercado en
+    córners/tarjetas validados por liga); y picks de jugador (titular, 1,40-1,60, valor ≥ +5 %). Lista vacía = NO BET."""
+    bw, pj, out = m.get('bw') or {}, m.get('pj') or {}, []
+    best = None
+    for lab, cat, p, *_ in m.get('s') or []:
+        o = bw.get(lab)
+        if not o or not (1.40 <= o <= 1.60): continue
+        if pj.get(lab): ref, fi = pj[lab], 2
+        elif cat in ('gol', 'res') and m.get('mkp'): ref, fi = p, 2
+        elif cat in SEL_OK.get(liga, ()) and m.get('mkc'): ref, fi = p, 1
+        else: continue
+        ev = o * ref - 1
+        if 0.03 <= ev <= 0.20 and (best is None or (fi, ev) > (best['fi'], best['ev'])):
+            best = {'lab': lab, 'p': round(ref, 3), 'o': o, 'ev': round(ev, 3), 'cat': cat, 'fi': fi}
+    if best: out.append(best)
+    jp = [j for j in (m.get('jp') or []) if 1.40 <= j['o'] <= 1.60 and j['o'] * j['p'] - 1 >= 0.05]
+    if jp:
+        j = max(jp, key=lambda j: j['o'] * j['p']); out.append({'lab': j['lab'], 'p': j['p'], 'o': j['o'], 'ev': round(j['o'] * j['p'] - 1, 3), 'cat': 'jug', 'fi': 1})
+    return out
+
+
+def txt_sel(L):
+    return ' | '.join(f"{x['lab']} · {round(x['p'] * 100)} % · bwin {str(x['o']).replace('.', ',')} · valor +{round(x['ev'] * 100)} %" for x in L) if L else 'NO BET (ningún pick pasa los filtros)'
 
 
 def cuotas_previas(L):
@@ -305,9 +333,8 @@ def main():
         for hora, L in grupos.items():
             for liga, m, q in L:
                 apuntar_picks(liga, m, ahora.isoformat(timespec='minutes'))
-                pk, vl = pick_aviso(m)
                 p.setdefault(q, {})['aviso'] = {'t': ahora.strftime('%H:%M'), 'conf': 1 if conf(q) else 0, 'ali': ((p.get(q) or {}).get('ali') or '').split(' · ')[0][:60],
-                                                'arb': (p.get(q) or {}).get('arb'), 'pick': pk, 'val': vl, 'cor': pick_cat(m, 'cor'), 'tar': pick_cat(m, 'tar')}
+                                                'arb': (p.get(q) or {}).get('arb'), 'sel': sel_partido(liga, m)}   # solo picks que pasan los filtros; [] = NO BET
         subs = leer_avisos()
         for hora, L in sorted(grupos.items()):
             t = hora[-5:]
@@ -315,13 +342,14 @@ def main():
                 liga, m, q = L[0]; ali = (p.get(q) or {}).get('ali') or 'alineaciones aún sin publicar'
                 if not conf(q): ali = '⚠ Alineaciones aún NO oficiales a 25 min'
                 tit = f"⚽ Empieza a las {t}: {m['h']} – {m['a']}"
-                vl = pick_aviso(m)[1]
-                arb = (p.get(q) or {}).get('arb')
-                cuerpo = f"{ali.split(' · ')[0][:70]}" + (f"\n👤 Árbitro: {arb[:40]}" if arb else '') + "\nMejor pick: {mejor_pick(m)}" + (f"\n💎 Valor: {vl['lab']} a {str(vl['o']).replace('.', ',')} (+{round(vl['ev'] * 100)} %)" if vl else '') + ''.join(f"\n{e} {txt_cat(d)}" for e, d in (('📐', pick_cat(m, 'cor')), ('🟨', pick_cat(m, 'tar'))) if d) + "\nRevisa la cuota real en bwin antes de apostar."
+                arb = (p.get(q) or {}).get('arb'); S = sel_partido(liga, m)
+                cuerpo = f"{ali.split(' · ')[0][:70]}" + (f"\n👤 Árbitro: {arb[:40]}" if arb else '') + ''.join(f"\n✅ {txt_sel([x])}" for x in S) + ('' if S else '\n🚫 NO BET: ningún pick pasa los filtros') + ("\nRevisa la cuota real en bwin antes de apostar." if S else '')
             else:
                 L.sort(key=lambda x: ['primera', 'champions', 'europa', 'premier', 'seriea', 'bundesliga', 'portugal', 'belgica', 'segunda'].index(x[0]) if x[0] in ('primera', 'champions', 'europa', 'premier', 'seriea', 'bundesliga', 'portugal', 'belgica', 'segunda') else 9)
                 tit = f"⚽ Empieza a las {t}: {L[0][1]['h']} – {L[0][1]['a']} y {len(L) - 1} más"
-                cuerpo = '\n'.join(f"{m['h']} – {m['a']}: {mejor_pick(m)}" + ''.join(f" · {e} {d['lab']} {round(d['p'] * 100)} %" for e, d in (('📐', pick_cat(m, 'cor')), ('🟨', pick_cat(m, 'tar'))) if d) for _, m, _ in L[:5]) + ('\nAlineaciones confirmadas. Picks guardados en la app (TODOS).' if all(conf(x[2]) for x in L) else '\n⚠ Alguna alineación aún no es oficial.')
+                sl = [(m, sel_partido(lg, m)) for lg, m, _ in L]; sl.sort(key=lambda z: not z[1])   # primero los partidos con pick
+                nb = sum(1 for _, S in sl if not S)
+                cuerpo = '\n'.join(f"✅ {m['h']} – {m['a']}: {txt_sel(S)}" for m, S in sl if S)[:600] + (f"\n🚫 NO BET en {nb} partido{'s' if nb > 1 else ''}" if nb else '') + ('\nAlineaciones confirmadas. Picks guardados en la app (TODOS).' if all(conf(x[2]) for x in L) else '\n⚠ Alguna alineación aún no es oficial.')
             n = enviar(subs, tit, cuerpo, 'k' + hora, [x[0] for x in L], url='./#avisos') if subs else 0
             print('Aviso', hora, len(L), 'partidos ->', n, 'móviles')
             av += [x[2] for x in L]
