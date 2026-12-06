@@ -1,0 +1,65 @@
+{
+ "corners": {
+  "NLL_total_modelo": 2.6485,
+  "NLL_total_base": 2.646,
+  "LL_O8.5_modelo": 0.626,
+  "LL_O8.5_base": 0.6254,
+  "LL_O9.5_modelo": 0.69,
+  "LL_O9.5_base": 0.6852,
+  "LL_O10.5_modelo": 0.6947,
+  "LL_O10.5_base": 0.691,
+  "MAE_total_modelo": 2.7904,
+  "partidos": 1872,
+  "media_obs": 10.41
+ },
+ "tarjetas": {
+  "NLL_total_modelo": 2.1111,
+  "NLL_total_base": 2.1099,
+  "LL_O3.5_modelo": 0.6885,
+  "LL_O3.5_base": 0.6887,
+  "LL_O4.5_modelo": 0.6549,
+  "LL_O4.5_base": 0.6527,
+  "LL_O5.5_modelo": 0.5066,
+  "LL_O5.5_base": 0.5064,
+  "MAE_total_modelo": 1.6266,
+  "partidos": 1872,
+  "media_obs": 3.91
+ },
+ "goles": {
+  "partidos": 1872,
+  "cuotas": [
+   [
+    "AvgCH",
+    "AvgCD",
+    "AvgCA"
+   ],
+   [
+    "AvgC>2.5",
+    "AvgC<2.5"
+   ]
+  ],
+  "1X2_modelo": 1.0556,
+  "1X2_mercado": 1.0271,
+  "1X2_sin_saber_nada": 1.073,
+  "OU25_modelo": 0.7071,
+  "OU25_mercado": 0.6819,
+  "por_temporada": {
+   "2023": {
+    "ll_mod": 1.057,
+    "ll_mkt": 1.0089
+   },
+   "2024": {
+    "ll_mod": 1.0427,
+    "ll_mkt": 1.0282
+   },
+   "2025": {
+    "ll_mod": 1.065,
+    "ll_mkt": 1.0408
+   },
+   "2026": {
+    "ll_mod": 1.0612,
+    "ll_mkt": 1.0362
+   }
+  }
+ }
+}
