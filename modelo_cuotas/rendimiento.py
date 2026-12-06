@@ -87,6 +87,30 @@ def main():
                      'n_cuota': o['nc'], 'roi': round(o['ben'] / o['nc'], 3) if o['nc'] else None}
     out = {'act': dt.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Madrid')).strftime('%d/%m %H:%M'), 'partidos': len(hechos), 'pendientes': len(picks) - len(hechos), 'top': fmt(top), 'oro': fmt(oro), 'sel': fmt(sel), 'sel_nuevo': fmt(sel_nuevo),
            'cat': {k: fmt(v) for k, v in cat.items()}, 'liga': {k: fmt(v) for k, v in liga.items()}, 'franja': {k: fmt(v) for k, v in sorted(franja.items())}}
+    # Picks de jugadores: se resuelven con el historial de FotMob (modelo_jugadores/datos), último registro de cada pick antes del partido
+    try:
+        JL = os.path.join(ROOT, 'modelo_jugadores', 'picks_log.jsonl'); jl = {}
+        if os.path.exists(JL):
+            for ln in open(JL, encoding='utf-8'):
+                try: x = json.loads(ln); jl[(x['liga'], x['d'], x['h'], x['a'], x['lab'])] = x
+                except Exception: pass
+        st_ = {}
+        if jl:
+            for lg in {x['liga'] for x in jl.values()}:
+                fj = os.path.join(ROOT, 'modelo_jugadores', 'datos', f'{lg}.jsonl')
+                if os.path.exists(fj):
+                    for ln in open(fj, encoding='utf-8'):
+                        try: r = json.loads(ln); st_[(lg, r['d'], r['n'])] = r
+                        except Exception: pass
+        jug = acum(); jcat = {}
+        for x in jl.values():
+            r = st_.get((x['liga'], x['d'], x['jug']))
+            if not r: continue
+            z = [x['lab'], 'jug', x['p'], x['o'], (r.get(x['st']) or 0) >= x['k']]
+            suma(jug, z); suma(jcat.setdefault(x['st'], acum()), z)
+        out['jug'] = fmt(jug); out['jug_cat'] = {k: fmt(v) for k, v in jcat.items()}
+    except Exception as e:
+        print('AVISO rendimiento jugadores:', repr(e)[:100])
     json.dump(out, open(SAL, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('Rendimiento:', len(hechos), 'partidos resueltos,', out['pendientes'], 'pendientes; mejor pick', out['top'])
 

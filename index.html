@@ -282,6 +282,7 @@ function rendCard() {
   if (REND.oro && REND.oro.n) h += fila('💎 Dorados', REND.oro);
   if (REND.sel_nuevo && REND.sel_nuevo.n) h += fila('Selección Benitooo (desde 7/12)', REND.sel_nuevo);
   if (REND.sel && REND.sel.n) h += fila('Selección Benitooo (histórico)', REND.sel);
+  if (REND.jug && REND.jug.n) h += fila('Picks de jugadores', REND.jug);
   h += '<p class="hint" style="margin:8px 0 2px"><b>¿Acierta lo que dice? (por probabilidad)</b></p>';
   Object.keys(REND.franja || {}).forEach(function (k) { h += fila(k, REND.franja[k]); });
   h += '<p class="hint" style="margin:8px 0 2px"><b>Por mercado</b></p>';
@@ -506,6 +507,31 @@ function seleccion(all) {
   }
   return best ? { tipo: 'combi', L: [best] } : { tipo: 'nobet', L: [] };
 }
+var NOMJ = { sh: 'disparos', sot: 'disparos a puerta', fc: 'faltas cometidas', tk: 'entradas', tc: 'tarjetas', as: 'asistencias' };
+function selJugadores() {
+  var ahora = Date.now(), L = [];
+  DATA.forEach(function (D, i) {
+    if (!D.jp || !D.jp.length || insignia(D)) return;
+    var ko = koDe(D).getTime(); if (ko < ahora || ko > ahora + SEL.horas * 3600e3) return;
+    D.jp.forEach(function (j) { L.push({ i: i, lab: j.lab, cat: 'jug', p: j.p, o: +st.odds[key(i, j.lab)] || j.o, est: false, f: 1, ev: 0, fi: j.fi, j: j }); });
+  });
+  L.forEach(function (x) { x.ev = x.o * x.p - 1; });
+  return L.filter(function (x) { return x.ev >= 0.05; }).sort(function (a, b) { return b.ev - a.ev; }).slice(0, 2);
+}
+function jugFicha(x, n) {
+  var j = x.j, D = DATA[x.i];
+  var ult = (j.ult || []).map(function (v) { return v == null ? '–' : v; }).join(' · ');
+  var mot = ['Ritmo esperado: ' + String(j.lam).replace('.', ',') + ' ' + (NOMJ[j.st] || '') + ' en ~' + j.min + ' min (media del jugador por 90 × sus minutos como titular, ajustado a local/visitante)',
+    'Últimos 5 partidos: ' + (ult || '—'), 'Muestra: ' + j.n + ' partidos del jugador desde 2025-26 (FotMob)',
+    'Alineación ' + (j.conf ? 'oficial' : 'probable (FotMob)'), 'Probabilidad: modelo propio de jugadores (backtest 2026: mejor que la media del jugador y que la de la liga)'];
+  var rg = ['Sin cuota de Pinnacle para comparar: el valor sale solo de nuestro modelo.', j.conf ? 'Si le cambian pronto, baja mucho la probabilidad.' : 'Alineación aún no oficial: si no es titular, no lo apuestes.',
+    'Confirma la cuota en bwin: si baja de ' + num(Math.max(SEL.omin, 1.05 / x.p)) + ' ya no hay valor.'];
+  return '<div class="selp"><div class="pick oro"><div class="big">' + pct(x.p) + '</div><div class="what"><b>' + esc(x.lab) + '</b><span>' + esc(partido(x.i)) + ' · ' + cuando(D) + '</span><span class="fi f1">mercado de jugador · fiabilidad ' + esc(j.fi) + ' · stake ' + nStake(x.p) + '</span></div>' + chipCuota(x) + '</div>' +
+    '<div class="kv"><div>Prob.<b>' + pct(x.p) + '</b></div><div>Cuota justa<b>' + num(1 / x.p) + '</b></div><div>bwin<b>' + num(x.o) + '</b></div><div>Valor<b class="pos">+' + Math.round(x.ev * 100) + ' %</b></div></div>' +
+    '<ul>' + mot.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + rg.map(function (t) { return '<li class="rg">⚠ ' + esc(t) + '</li>'; }).join('') + '</ul>' +
+    (REND && REND.jug && REND.jug.n ? '<p class="hint">Picks de jugador medidos: ' + REND.jug.n + ', acierta ' + pct(REND.jug.acierto) + (REND.jug.roi != null ? ', ROI ' + (REND.jug.roi >= 0 ? '+' : '') + Math.round(REND.jug.roi * 100) + ' %' : '') + '</p>' : '<p class="hint">Picks de jugador: aún sin resultados medidos (empezamos el 7/12).</p>') +
+    '<button class="addb' + (enSlip(key(x.i, x.lab)) ? ' on' : '') + '" data-addx="b:' + n + '">' + (enSlip(key(x.i, x.lab)) ? '✓ En mi apuesta' : '＋ Añadir a mi apuesta') + '</button></div>';
+}
 function selPorque(x) {
   var D = DATA[x.i], s = D.st, out = [], f1 = function (v) { return v.toFixed(1).replace('.', ','); };
   var ex = { gol: D.g, cor: D.c, tar: D.k }[x.cat === 'res' ? 'gol' : x.cat];
@@ -545,9 +571,13 @@ function selFicha(x, n) {
 }
 function selCard(all) {
   var R = seleccion(all), h = '<section class="card sel" id="seleccion"><h2><span class="tag">Selección Benitooo</span> solo lo que merece la pena · próximas ' + SEL.horas + ' h</h2>';
-  st.last.B = R.L;
-  if (R.tipo === 'simple') R.L.forEach(function (x, n) { h += selFicha(x, n); });
-  else if (R.tipo === 'combi') {
+  var J = selJugadores();
+  st.last.B = (R.tipo === 'simple' ? R.L : []).concat(J);
+  if (R.tipo === 'simple' || J.length) {
+    if (R.tipo === 'simple') R.L.forEach(function (x, n) { h += selFicha(x, n); });
+    if (J.length) { h += '<p class="hint" style="margin-top:12px"><b>Mercados de jugadores</b></p>'; var b0 = R.tipo === 'simple' ? R.L.length : 0; J.forEach(function (x, n) { h += jugFicha(x, b0 + n); }); }
+  } else if (R.tipo === 'combi') {
+    st.last.B = R.L;
     var q = R.L[0];
     h += '<p class="hint">Ningún pick suelto entre ' + num(SEL.omin) + ' y ' + num(SEL.omax) + ' con valor: combinada de dos muy probables.</p>' + selFicha(q.a) + selFicha(q.b) +
       '<div class="tot"><span>Las dos a la vez</span><b>' + pct(q.p) + '</b><span class="odd">' + num(q.o) + '</span></div><p class="hint">Cuota justa ' + num(1 / q.p) + ' · valor ' + (q.ev >= 0 ? '+' : '') + Math.round(q.ev * 100) + ' % · stake ' + nStake(q.p) + '</p><button class="addb" data-addx="b:0">＋ Añadir las dos a mi apuesta</button>';

@@ -6,14 +6,15 @@ import numpy as np
 import pandas as pd
 from scipy.stats import nbinom, poisson
 
-HL = 150          # vida media en días del peso de cada partido
-K_JUG = 3.0       # partidos de 90' ficticios con la media del tipo de jugador (encogimiento)
+HL = 100000       # vida media en días (backtest 06/12: sin decaimiento es lo mejor; 150 y 365 días empeoran)
+K_JUG = 1.0       # partidos de 90' ficticios con la media del tipo de jugador (backtest: 1 mejor que 0,5, 1,5 y 3)
 K_RIV = 6.0       # partidos ficticios con la media de la liga para el rival
+USAR_RIVAL = False   # backtest 06/12: el factor rival no mejora (ligeramente peor); se deja apagado
 # estadística -> columna del rival que la explica ('c' = lo que el rival concede: suma de esa estadística de sus contrarios;
 # 'p' = lo que el rival provoca: suma de otra estadística de sus propios jugadores)
 RIVAL = {'sh': ('c', 'sh'), 'sot': ('c', 'sot'), 'as': ('c', 'as'), 'fc': ('p', 'fw'), 'tc': ('p', 'fw'), 'fw': ('p', 'fc'), 'tk': ('p', 'sh'), 'sv': ('p', 'sot')}
 STATS = list(RIVAL)
-ALPHA = {'sh': 0.10, 'sot': 0.15, 'as': 0.05, 'fc': 0.12, 'tc': 0.0, 'fw': 0.15, 'tk': 0.15, 'sv': 0.05}   # dispersión NB (se recalcula en el backtest)
+ALPHA = {'sh': 0.01, 'sot': 0.0, 'as': 0.0, 'fc': 0.0, 'tc': 0.0, 'fw': 0.0, 'tk': 0.064, 'sv': 0.05}   # dispersión NB estimada en el backtest 06/12
 
 
 def tipo(r):
@@ -78,7 +79,7 @@ class ModeloJugadores:
         r90 = (p[s] + K_JUG * mu) / (p.m90 + K_JUG)
         if minutos is None: minutos = self.min_tit.get(pid, 75.0) if titular else 20.0
         f_loc = self.loc.get((lg, s), (1.0, 1.0))[0 if loc else 1]
-        return r90 * minutos / 90.0 * self.rival(s, opp, lg) * f_loc
+        return r90 * minutos / 90.0 * (self.rival(s, opp, lg) if USAR_RIVAL else 1.0) * f_loc
 
     @staticmethod
     def prob(lam, k, s, alpha=None):
@@ -104,4 +105,5 @@ def cargar(ligas=('primera', 'premier', 'seriea')):
     H = H.drop_duplicates(['mid', 'pid'])
     for s in STATS + ['min']:
         if s not in H: H[s] = np.nan
+    H[STATS] = H[STATS].fillna(0)   # FotMob omite la estadística cuando vale 0 (p. ej. sin disparos)
     return H

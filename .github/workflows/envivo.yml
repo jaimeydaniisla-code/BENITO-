@@ -37,6 +37,7 @@ jobs:
           for i in $(seq 1 62); do
             git pull -q --rebase origin main || { git rebase --abort 2>/dev/null; git fetch -q origin main; git reset -q --hard origin/main; }
             rc=0; python modelo_cuotas/envivo.py || rc=$?
+            if [ $rc -ne 3 ]; then python modelo_jugadores/picks.py --horas 1.5 || echo 'AVISO picks de jugadores'; fi
             export PRUEBA_AVISO=""
             bash .github/scripts/publicar_envivo.sh || echo "AVISO: no se pudo publicar en esta vuelta"
             if [ $rc -eq 3 ]; then echo "Sin partidos cerca: fin de la vigilancia"; break; fi
