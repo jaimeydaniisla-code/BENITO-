@@ -10,23 +10,20 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Mercados de jugadores de bwin en OddsPapi (1 petición)
-        env:
-          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+      - name: Estadísticas de jugadores en FotMob (sin peticiones de cuotas)
         run: |
-          cd modelo_cuotas && python - <<'PY'
-          import json, collections, generar_cuotas as G
-          cat = {int(k): v for k, v in json.load(open('catalogo_mercados.json')).items()}
-          r = G.get('/odds-by-tournaments', tournamentIds='8,23,17', bookmaker='bwin.es'); L = r.get('data', r) if isinstance(r, dict) else r
-          print('PARTIDOS', len(L))
-          tipos = collections.Counter()
-          for f in L:
-              mk = ((f.get('bookmakerOdds') or {}).get('bwin.es') or {}).get('markets') or {}
-              pl = [m for m in mk if 'player' in ((cat.get(int(m)) or {}).get('marketName') or '').lower()]
-              for m in pl: tipos[(cat[int(m)]['marketName'], cat[int(m)].get('handicap'))] += 1
-              print('F', f.get('fixtureId'), f.get('startTime'), 'mercados', len(mk), 'de jugador', len(pl))
-              if pl and not tipos.get('__ej'):
-                  tipos['__ej'] = 1; m = pl[0]
-                  print('EJEMPLO', m, cat[int(m)].get('marketName'), cat[int(m)].get('handicap'), json.dumps(mk[m])[:1500])
-          for k, v in sorted(tipos.items(), key=lambda t: -t[1]): print('TIPO', k, v)
+          cd modelo/02_codigo && python - <<'PY'
+          import json, generar_datos as G
+          allm = G.fm_get('https://www.fotmob.com/leagues/87/overview/laliga')['fixtures']['allMatches']
+          f = [x for x in allm if x['status'].get('finished')][-1]
+          print('PARTIDO', f['home']['name'], f['away']['name'], f['pageUrl'])
+          c = G.fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content']
+          print('CLAVES content', list(c))
+          ps = c.get('playerStats') or {}
+          print('N jugadores', len(ps))
+          k = next(iter(ps)); print('JUGADOR', json.dumps(ps[k], ensure_ascii=False)[:3500])
+          lu = c.get('lineup') or {}
+          print('LINEUP claves', list(lu)); ht = lu.get('homeTeam') or {}
+          print('HOME claves', list(ht)); st = (ht.get('starters') or [{}])[0]; print('STARTER', json.dumps(st, ensure_ascii=False)[:1500])
+          sb = (ht.get('subs') or [{}])[0]; print('SUB', json.dumps(sb, ensure_ascii=False)[:800])
           PY
