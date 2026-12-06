@@ -56,6 +56,30 @@ def c(L):
     return str(L).replace('.', ',')
 
 
+JUG_MK = {'Player Shots (incl. overtime)': 'sh', 'Player Shots On Goal (incl. overtime)': 'sot', 'Player Assists (incl. overtime)': 'as',
+          'Player Fouls Committed (incl. overtime)': 'fc', 'Player To Commit A Foul (incl. overtime)': 'fc', 'Player To Be Carded (incl. overtime)': 'tc',
+          'Player Tackles (incl. overtime)': 'tk'}
+
+
+def jugadores(cat, mk):
+    """Mercados de jugador de bwin: {estadística: {'Apellido, Nombre': {k: cuota}}} (solo líneas activas, k = 'k o más')."""
+    out = {}
+    for mid, v in mk.items():
+        m = cat.get(int(mid)) or cat.get(mid)
+        st = JUG_MK.get((m or {}).get('marketName'))
+        if not st or not v.get('marketActive', True): continue
+        nom = {o['outcomeId']: o['outcomeName'] for o in m.get('outcomes', [])}
+        for oid, o in (v.get('outcomes') or {}).items():
+            n = nom.get(int(oid), ''); k = 1 if n == 'Yes' else int(n[:-1]) if n.endswith('+') and n[:-1].isdigit() else None
+            if not k: continue
+            for pl in (o.get('players') or {}).values():
+                pr, nm = pl.get('price'), pl.get('playerName')
+                if nm and pl.get('active') and isinstance(pr, (int, float)) and pr > 1.0:
+                    d = out.setdefault(st, {}).setdefault(nm, {})
+                    d[str(k)] = max(d.get(str(k), 0), float(pr))
+    return out
+
+
 def etiquetas(cat, mk, H, A):
     """Convierte los mercados de bwin a las etiquetas de la app. Devuelve {etiqueta: cuota}."""
     out = {}
@@ -267,6 +291,10 @@ def pedir():
             et = etiquetas(cat, mk, m['h'], m['a'])
             if et:
                 cu[f"{liga}|{m['d']}|{m['h']}|{m['a']}"] = {'act': ahora.strftime('%d/%m %H:%M'), 'bw': et}; n += 1
+                try:
+                    jp = jugadores(cat, mk)
+                    if jp: cu[f"{liga}|{m['d']}|{m['h']}|{m['a']}"]['pl'] = jp
+                except Exception as e: print('  AVISO mercados de jugador:', repr(e)[:80])
                 if mejor.get('fixtureId') in pin:
                     ep = etiquetas(cat, pin[mejor['fixtureId']], m['h'], m['a'])
                     if ep: cu[f"{liga}|{m['d']}|{m['h']}|{m['a']}"]['pin'] = ep
@@ -295,6 +323,7 @@ def aplicar():
                 if v:
                     m['bw'] = v['bw']; m['bwact'] = v['act']; k += 1
                     if v.get('pin'): m['pin'] = v['pin']
+                    if v.get('pl'): m['pl'] = v['pl']
                 try:
                     if mercado and mercado.ajustar(m): aj += 1
                     if mercado and m.get('bw'): mercado.mezclar_conteos(m)

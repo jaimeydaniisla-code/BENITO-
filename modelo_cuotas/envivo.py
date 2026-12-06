@@ -178,6 +178,7 @@ def cuotas_previas(L):
         if v:
             m['bw'], m['bwact'] = v['bw'], v['act']
             if v.get('pin'): m['pin'] = v['pin']
+            if v.get('pl'): m['pl'] = v['pl']
             try: mercado.ajustar(m)
             except Exception as e: print('  ajuste falló', m['h'], m['a'], e)
 
