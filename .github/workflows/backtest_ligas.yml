@@ -1,0 +1,31 @@
+name: backtest-ligas
+on:
+  workflow_dispatch:
+    inputs:
+      ligas:
+        description: 'Ligas candidatas'
+        required: false
+        default: 'bundesliga ligue1 eredivisie portugal belgica championship'
+permissions:
+  contents: write
+jobs:
+  bt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Datos football-data y backtest sin mirar el futuro de cada liga
+        run: |
+          for L in ${{ inputs.ligas || 'bundesliga ligue1 eredivisie portugal belgica championship' }}; do
+            echo "=== $L"
+            (cd modelo_ligas/02_codigo && LIGA=$L python -c "import generar_liga as g; g.descargar_e0()" && LIGA=$L python backtest_liga.py) || echo "AVISO $L falló"
+          done
+      - name: Guardar
+        run: |
+          git config user.name "robot"; git config user.email "robot@users.noreply.github.com"
+          git add modelo_ligas
+          git diff --staged --quiet || (git commit -m "Backtest de ligas candidatas" && git pull -q --rebase -X theirs origin main && git push)
