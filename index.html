@@ -585,8 +585,8 @@ function selFicha(x, n) {
     '<ul>' + selPorque(x).map(function (t) { return '<li>' + t + '</li>'; }).join('') + selRiesgos(x).map(function (t) { return '<li class="rg">⚠ ' + esc(t) + '</li>'; }).join('') + '</ul>' +
     '<p class="hint">Muestra: ' + esc(selMuestra(x)) + '</p>' + (n != null ? '<button class="addb' + (enSlip(key(x.i, x.lab)) ? ' on' : '') + '" data-addx="b:' + n + '">' + (enSlip(key(x.i, x.lab)) ? '✓ En mi apuesta' : '＋ Añadir a mi apuesta') + '</button>' : '') + '</div>';
 }
-// Combinada especial (capricho de 2-3 €): primero los picks de la Selección (pasan todos los filtros) y, si hace falta,
-// refuerzos muy fiables (≥ 75 %, con referencia de Pinnacle o de nuestro modelo validado y sin perder valor). Un pick por partido.
+// Combinada especial (capricho de 2-3 €): primero los picks de la Selección (1,31-1,65 con valor, el más probable de cada partido) y,
+// si hace falta, refuerzos del doble seguro (1,10-1,30 sin valor negativo). Un pick por partido.
 function especialSel(all) {
   var ahora = Date.now(), A = {}, B = {};
   all.forEach(function (x) {
@@ -594,11 +594,11 @@ function especialSel(all) {
     var ko = koDe(D).getTime(); if (ko < ahora || ko > ahora + SEL.horas * 3600e3) return;
     var r = refSel(x); if (!r) return;
     var ev = x.o * r.p - 1, y = { i: x.i, lab: x.lab, cat: x.cat, p: r.p, o: x.o, est: false, f: x.f, ev: ev, fi: r.fi, tipo: 'A' };
-    if (x.o >= SEL.omin && x.o <= SEL.omax && ev >= SEL.evmin && ev <= SEL.evmax) { if (!A[x.i] || ev > A[x.i].ev) A[x.i] = y; }
-    else if (r.p >= 0.75 && x.o >= 1.15 && ev >= -0.02 && ev <= SEL.evmax) { y.tipo = 'B'; if (!B[x.i] || r.p > B[x.i].p) B[x.i] = y; }
+    if (x.o >= SEL.omin && x.o <= SEL.omax && ev >= SEL.evmin && ev <= SEL.evmax) { if (!A[x.i] || r.p > A[x.i].p) A[x.i] = y; }
+    else if (x.o >= SEL.dmin && x.o <= SEL.dmax && ev >= 0 && ev <= SEL.evmax) { y.tipo = 'B'; if (!B[x.i] || r.p > B[x.i].p) B[x.i] = y; }   // refuerzos: los del doble seguro (1,10-1,30 sin valor negativo)
   });
   selJugadores().forEach(function (j) { if (!A[j.i]) { j.tipo = 'A'; A[j.i] = j; } });
-  var LA = Object.keys(A).map(function (k) { return A[k]; }).sort(function (a, b) { return b.ev - a.ev; }).slice(0, 4);
+  var LA = Object.keys(A).map(function (k) { return A[k]; }).sort(function (a, b) { return b.p - a.p; }).slice(0, 4);
   var usados = {}; LA.forEach(function (x) { usados[x.i] = 1; });
   var LB = Object.keys(B).filter(function (k) { return !usados[k]; }).map(function (k) { return B[k]; }).sort(function (a, b) { return b.p - a.p || b.ev - a.ev; });
   var legs = LA.slice(), o = 1, p = 1;
@@ -610,10 +610,10 @@ function especialSel(all) {
 function especialCard(all) {
   var E = especialSel(all), h = '<section class="card combi" id="especial"><h2><span class="tag">Combinada especial</span> capricho de 2-3 € · picks filtrados</h2>';
   st.last.E = E;
-  if (!E) return h + '<p class="empty">Hoy no hay combinada especial: no hay al menos 3 picks fiables (Selección o refuerzos ≥ 75 % con valor) que lleguen a cuota 2,50.</p></section>';
+  if (!E) return h + '<p class="empty">Hoy no hay combinada especial: no hay al menos 3 picks que pasen los filtros (Selección 1,31-1,65 con valor o refuerzos 1,10-1,30 sin valor negativo) que lleguen a cuota 2,50.</p></section>';
   E.legs.forEach(function (l) {
     h += '<div class="leg' + (l.tipo === 'A' ? ' oro' : '') + '"><b>' + pct(l.p) + '</b><span>' + esc(l.lab) + '<em>' + esc(partido(l.i)) + ' · ' + cuando(DATA[l.i]) + ' · ' +
-      (l.tipo === 'A' ? '✅ Selección · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %' : '➕ refuerzo fiable · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %') + '</em></span>' + chipCuota(l) + '</div>';
+      (l.tipo === 'A' ? '✅ Selección · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %' : '➕ refuerzo 1,10-1,30 · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %') + '</em></span>' + chipCuota(l) + '</div>';
   });
   h += '<div class="tot"><span>Todas a la vez</span><b>' + pct(E.p) + '</b><span class="odd">' + num(E.o) + '</span></div>' + gana(E.o) +
     '<p class="nota">Cuota justa ' + num(1 / E.p) + ' · valor de la combinada ' + (E.ev >= 0 ? '+' : '') + Math.round(E.ev * 100) + ' %. Cada pick añadido es otra oportunidad de fallar: por debajo del 50 % no entra en la tabla de stakes, así que solo 2-3 €. ' +
