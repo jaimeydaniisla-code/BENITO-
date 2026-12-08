@@ -30,6 +30,7 @@ jobs:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PRUEBA: ${{ github.event.inputs.prueba == 'si' && '1' || '' }}
+          DIFERIR_AVISOS: '1'
         run: |
           git config user.name "robot-benitooo"
           git config user.email "actions@users.noreply.github.com"
@@ -40,6 +41,7 @@ jobs:
             if [ $rc -ne 3 ]; then python modelo_jugadores/picks.py --horas 1.5 || echo 'AVISO picks de jugadores'; fi
             export PRUEBA_AVISO=""
             bash .github/scripts/publicar_envivo.sh || echo "AVISO: no se pudo publicar en esta vuelta"
+            python modelo_cuotas/enviar_pendientes.py || echo "AVISO: envío de avisos pendientes"
             if [ $rc -eq 3 ]; then echo "Sin partidos cerca: fin de la vigilancia"; break; fi
             sleep 260
           done

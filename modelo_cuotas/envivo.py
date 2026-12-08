@@ -91,7 +91,19 @@ def leer_avisos():
     return {}
 
 
-def enviar(subs, titulo, cuerpo, tag, ligas=None, url='./'):
+PENDIENTES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'avisos_pendientes.json')
+
+
+def enviar(subs, titulo, cuerpo, tag, ligas=None, url='./', ya=False):
+    """Con DIFERIR_AVISOS=1 no manda aún: lo guarda para enviarlo cuando la app publicada ya tenga los datos del aviso
+    (enviar_pendientes.py, tras publicar). Así, al tocar la notificación, la app ya lo muestra."""
+    if os.environ.get('DIFERIR_AVISOS') and not ya:
+        try: L = json.load(open(PENDIENTES, encoding='utf-8'))
+        except Exception: L = []
+        L.append({'titulo': titulo, 'cuerpo': cuerpo, 'tag': tag, 'ligas': list(ligas) if ligas else None, 'url': url})
+        json.dump(L, open(PENDIENTES, 'w', encoding='utf-8'), ensure_ascii=False)
+        print('  aviso preparado (se envía al publicar):', titulo)
+        return len(subs)
     try:
         from pywebpush import webpush, WebPushException
     except Exception as e:
