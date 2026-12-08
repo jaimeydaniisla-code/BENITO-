@@ -411,14 +411,14 @@ function simples(all) {
   return all.filter(function (x) { return x.o >= st.min && !pobreEv(x); }).sort(function (a, b) { return rk(b) - rk(a) || b.f - a.f; });
 }
 function combinadas(all) {
-  // Solo picks que pasan los filtros (08/12): con probabilidad de referencia fiable (Pinnacle o modelo validado), cuota bwin real
-  // de 1,10 a 1,65, sin valor negativo hasta 1,30 y con valor ≥ +3 % por encima. La probabilidad mostrada es la de referencia.
+  // Doble seguro (08/12): dos picks con probabilidad de referencia fiable (Pinnacle o modelo validado), cuota bwin real 1,10-1,30,
+  // sin valor negativo, de partidos distintos del mismo día, cuota total 1,40-1,70. La probabilidad mostrada es la de referencia.
   var legs = [];
   all.forEach(function (x) {
-    if (x.est || !(x.o >= SEL.dmin && x.o < Math.min(st.min, SEL.omax + 0.001))) return;
+    if (x.est || !(x.o >= SEL.dmin && x.o <= SEL.dmax)) return;   // misma regla que el doble seguro: picks de 1,10 a 1,30
     var D = DATA[x.i]; if (!D || insignia(D)) return;
     var r = refSel(x); if (!r) return;
-    var ev = x.o * r.p - 1; if (ev > SEL.evmax || ev < (x.o <= SEL.dmax ? 0 : SEL.evmin)) return;
+    var ev = x.o * r.p - 1; if (ev < 0 || ev > SEL.evmax) return;   // que no paguen menos de lo justo
     legs.push({ i: x.i, lab: x.lab, cat: x.cat, p: r.p, o: x.o, est: false, f: x.f, ev: ev, fi: r.fi });
   });
   legs.sort(function (a, b) { return b.p - a.p; });
@@ -431,9 +431,9 @@ function combinadas(all) {
   Object.keys(best).forEach(function (k) { L = L.concat(best[k]); });
   var pairs = [];
   for (var a = 0; a < L.length; a++) for (var b = a + 1; b < L.length; b++) {
-    if (L[a].i === L[b].i) continue;
+    if (L[a].i === L[b].i || DATA[L[a].i].d !== DATA[L[b].i].d) continue;   // partidos distintos del mismo día
     var o = L[a].o * L[b].o;
-    if (o < st.min) continue;
+    if (o < 1.40 || o > 1.70) continue;
     pairs.push({ a: L[a], b: L[b], p: L[a].p * L[b].p, o: Math.round(o * 100) / 100 });
   }
   pairs.sort(function (x, y) { return y.p - x.p; });
@@ -719,7 +719,7 @@ function render() {
   } else h += '<p class="empty">No hay ninguna selección con esa cuota en este filtro.</p>';
   h += '</section>';
   // combinada
-  h += '<section class="card combi"><h2><span class="tag">Combinada de dos</span> para llegar a ' + num(st.min) + ' · solo picks filtrados</h2>';
+  h += '<section class="card combi"><h2><span class="tag">Combinada de dos</span> doble seguro · dos picks de 1,10 a 1,30 sin valor negativo · cuota 1,40-1,70</h2>';
   if (C.length) {
     C.forEach(function (q, n) {
       if (n === 1) h += '<details><summary>Otras combinadas</summary>';
@@ -730,7 +730,7 @@ function render() {
       h += '</div><div class="tot"><span>Las dos a la vez</span><b>' + pct(q.p) + '</b><span class="odd">' + num(q.o) + '</span></div>' + (n ? '' : barra(q.p) + gana(q.o)) + '<button class="addb" data-addx="c:' + n + '">＋ Añadir las dos a mi apuesta</button></div>';
     });
     if (C.length > 1) h += '</details>';
-  } else h += '<p class="empty">No hay dos picks que pasen los filtros (cuota 1,10-1,65 con valor) y lleguen a esa cuota. Mejor no forzarla.</p>';
+  } else h += '<p class="empty">No hay dos picks de 1,10 a 1,30 sin valor negativo, del mismo día, que sumen cuota 1,40-1,70. Mejor no forzarla.</p>';
   h += '</section>';
   if (st.liga === 'todos') {
     var nom = { primera: 'Primera', segunda: 'Segunda', premier: 'Premier', champions: 'Champions', europa: 'Europa League', seriea: 'Serie A', bundesliga: 'Bundesliga', portugal: 'Portugal', belgica: 'Bélgica', selecciones: 'Selecciones' }, bl = {};
