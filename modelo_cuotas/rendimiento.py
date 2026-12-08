@@ -60,7 +60,7 @@ def main():
     json.dump(hechos, open(RES, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     def acum(): return {'n': 0, 'ok': 0, 'p': 0.0, 'nc': 0, 'ben': 0.0}
     cat, liga, franja, top, oro, sel, sel_nuevo = {}, {}, {}, acum(), acum(), acum(), acum()
-    SEL_DESDE = '2026-12-07'
+    SEL_DESDE = '2026-12-08'
     SEL_OK = {'primera': ('cor', 'tar'), 'premier': ('cor', 'tar'), 'seriea': ('cor', 'tar'), 'segunda': ('cor',), 'portugal': ('cor', 'tar'), 'bundesliga': ('tar',), 'belgica': ('tar',)}   # mercados del modelo propio que baten a la media en el backtest   # desde aquí la Selección se mide sin haber elegido el filtro con estos datos
     def suma(o, z):
         o['n'] += 1; ok = z[4] is True; o['ok'] += ok; o['p'] += z[2]
@@ -77,10 +77,10 @@ def main():
         # (o modelo+mercado en córners/tarjetas de ligas con backtest); el mejor de cada partido
         cs = []
         for z in L:
-            if z[4] == 'N' or not z[3] or not (1.40 <= z[3] <= 1.60): continue
+            if z[4] == 'N' or not z[3] or not (1.31 <= z[3] <= 1.65): continue
             if z[1] in ('cor', 'tar') and (z[1] not in SEL_OK.get(lg, ())) and not (len(z) > 7 and z[7]): continue
             pr = z[7] if len(z) > 7 and z[7] else z[2]; e_ = z[3] * pr - 1
-            if 0.03 <= e_ <= 0.20: cs.append((e_, z))
+            if 0.03 <= e_ <= 0.20: cs.append((pr, z))   # el más probable del partido
         if cs:
             z = max(cs, key=lambda t: t[0])[1]; suma(sel, z)
             if k.split('|')[1] >= SEL_DESDE: suma(sel_nuevo, z)

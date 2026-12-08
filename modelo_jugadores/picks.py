@@ -10,7 +10,7 @@ from historial import fm_get, LIGAS
 MAD = ZoneInfo('Europe/Madrid'); DATOS = os.path.join(ROOT, 'datos.json')
 NOMBRE = {'sh': 'disparos', 'sot': 'disparos a puerta', 'as': 'asistencias', 'fc': 'faltas cometidas', 'tc': 'tarjeta', 'tk': 'entradas'}
 MIN_PART = 8          # partidos previos mínimos del jugador
-OMIN, OMAX = 1.40, 1.60
+OMIN, OMAX = 1.31, 1.65   # cambio 08/12
 EVMIN, EVMAX = 0.05, 0.25   # sin referencia de mercado: más exigente que en los picks de equipo
 FIABLES = set(json.loads(os.environ.get('JUG_FIABLES', '[]')) or ['sot1', 'sot2', 'sh1', 'sh2', 'sh3', 'fc1', 'fc2', 'tk1', 'tk2', 'tc1'])   # mercados que pasan el backtest 06/12 (mejor que la media del jugador y que la de la liga)
 
