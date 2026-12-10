@@ -225,6 +225,9 @@ def pedir():
     if real: gastado, limite = real[0], min(LIMITE_MES, real[1] - 15)     # se deja un margen de 15 por si acaso
     if gastado >= limite:
         print(f'Límite mensual de peticiones alcanzado ({gastado}/{limite}): no se piden cuotas'); return
+    reserva = int(os.environ.get('CUOTAS_RESERVA', '0') or 0)   # la pasada de la mañana no se come el cupo del cierre (prioritario)
+    if reserva and limite - gastado < reserva:
+        print(f'Quedan {limite - gastado} peticiones (< {reserva} de reserva para el cierre): se omite la pasada de la mañana'); return
     global MAXPET
     MAXPET = min(MAXPET, limite - gastado)
     def ko(m): return dt.datetime.fromisoformat(m['d'] + 'T' + (m.get('t') or '23:59')).replace(tzinfo=MAD)
