@@ -79,3 +79,11 @@
 {"t":"2026-12-11T20:59+01:00","liga":"primera","d":"2026-12-11","h":"Elche","a":"Sevilla","lab":"Giorgi Kochorashvili: 2 o más entradas","jug":"Giorgi Kochorashvili","st":"tk","k":2,"p":0.84,"o":1.37,"ev":0.15}
 {"t":"2026-12-11T20:59+01:00","liga":"primera","d":"2026-12-11","h":"Elche","a":"Sevilla","lab":"Roy Revivo: 1 o más disparos","jug":"Roy Revivo","st":"sh","k":1,"p":0.647,"o":1.65,"ev":0.067}
 {"t":"2026-12-11T20:59+01:00","liga":"primera","d":"2026-12-11","h":"Elche","a":"Sevilla","lab":"Tete Morente: 2 o más faltas cometidas","jug":"Tete Morente","st":"fc","k":2,"p":0.739,"o":1.43,"ev":0.057}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"FC Koln","a":"RB Leipzig","lab":"Willi Orbán: 2 o más entradas","jug":"Willi Orbán","st":"tk","k":2,"p":0.676,"o":1.63,"ev":0.103}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"Dortmund","a":"Augsburg","lab":"Anton Kade: 2 o más disparos","jug":"Anton Kade","st":"sh","k":2,"p":0.815,"o":1.38,"ev":0.125}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"Dortmund","a":"Augsburg","lab":"Anton Kade: 1 o más disparos a puerta","jug":"Anton Kade","st":"sot","k":1,"p":0.737,"o":1.51,"ev":0.113}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"Stuttgart","a":"Union Berlin","lab":"Marvin Friedrich: 2 o más entradas","jug":"Marvin Friedrich","st":"tk","k":2,"p":0.799,"o":1.53,"ev":0.223}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"Stuttgart","a":"Union Berlin","lab":"Derrick Köhn: 2 o más entradas","jug":"Derrick Köhn","st":"tk","k":2,"p":0.788,"o":1.44,"ev":0.134}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"Stuttgart","a":"Union Berlin","lab":"Tiago Tomás: 1 o más entradas","jug":"Tiago Tomás","st":"tk","k":1,"p":0.801,"o":1.37,"ev":0.097}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"Stuttgart","a":"Union Berlin","lab":"Tom Rothe: 1 o más faltas cometidas","jug":"Tom Rothe","st":"fc","k":1,"p":0.83,"o":1.32,"ev":0.095}
+{"t":"2026-12-12T14:45+01:00","liga":"bundesliga","d":"2026-12-12","h":"Stuttgart","a":"Union Berlin","lab":"Andrej Ilić: 1 o más disparos a puerta","jug":"Andrej Ilić","st":"sot","k":1,"p":0.749,"o":1.43,"ev":0.07}
