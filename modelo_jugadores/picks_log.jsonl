@@ -687,3 +687,7 @@
 {"t":"2026-12-13T19:16+01:00","liga":"bundesliga","d":"2026-12-13","h":"Werder Bremen","a":"Leverkusen","lab":"Niclas Füllkrug: 3 o más disparos","jug":"Niclas Füllkrug","st":"sh","k":3,"p":0.814,"o":1.35,"ev":0.099}
 {"t":"2026-12-13T19:21+01:00","liga":"bundesliga","d":"2026-12-13","h":"Werder Bremen","a":"Leverkusen","lab":"Youri Regeer: 1 o más disparos","jug":"Youri Regeer","st":"sh","k":1,"p":0.703,"o":1.58,"ev":0.11}
 {"t":"2026-12-13T19:21+01:00","liga":"bundesliga","d":"2026-12-13","h":"Werder Bremen","a":"Leverkusen","lab":"Niclas Füllkrug: 3 o más disparos","jug":"Niclas Füllkrug","st":"sh","k":3,"p":0.814,"o":1.35,"ev":0.099}
+{"t":"2026-12-13T19:25+01:00","liga":"premier","d":"2026-12-13","h":"Crystal Palace","a":"Man United","lab":"Mason Mount: 2 o más disparos","jug":"Mason Mount","st":"sh","k":2,"p":0.779,"o":1.55,"ev":0.207}
+{"t":"2026-12-13T19:25+01:00","liga":"premier","d":"2026-12-13","h":"Crystal Palace","a":"Man United","lab":"Mason Mount: 2 o más entradas","jug":"Mason Mount","st":"tk","k":2,"p":0.725,"o":1.46,"ev":0.059}
+{"t":"2026-12-13T19:25+01:00","liga":"bundesliga","d":"2026-12-13","h":"Werder Bremen","a":"Leverkusen","lab":"Youri Regeer: 1 o más disparos","jug":"Youri Regeer","st":"sh","k":1,"p":0.703,"o":1.58,"ev":0.11}
+{"t":"2026-12-13T19:25+01:00","liga":"bundesliga","d":"2026-12-13","h":"Werder Bremen","a":"Leverkusen","lab":"Niclas Füllkrug: 3 o más disparos","jug":"Niclas Füllkrug","st":"sh","k":3,"p":0.814,"o":1.35,"ev":0.099}
