@@ -630,3 +630,4 @@
 {"t":"2026-12-13T17:29+01:00","liga":"premier","d":"2026-12-13","h":"Coventry","a":"Aston Villa","lab":"Stephen Mfuni: 1 o más disparos","jug":"Stephen Mfuni","st":"sh","k":1,"p":0.704,"o":1.62,"ev":0.141}
 {"t":"2026-12-13T17:29+01:00","liga":"bundesliga","d":"2026-12-13","h":"Hoffenheim","a":"Bayern Munich","lab":"Dayot Upamecano: 1 o más disparos","jug":"Dayot Upamecano","st":"sh","k":1,"p":0.727,"o":1.65,"ev":0.2}
 {"t":"2026-12-13T17:29+01:00","liga":"bundesliga","d":"2026-12-13","h":"Hoffenheim","a":"Bayern Munich","lab":"Dayot Upamecano: 1 o más faltas cometidas","jug":"Dayot Upamecano","st":"fc","k":1,"p":0.826,"o":1.31,"ev":0.082}
+{"t":"2026-12-13T17:44+01:00","liga":"seriea","d":"2026-12-13","h":"Parma","a":"Fiorentina","lab":"Álex Jiménez: 2 o más entradas","jug":"Álex Jiménez","st":"tk","k":2,"p":0.69,"o":1.58,"ev":0.09}
