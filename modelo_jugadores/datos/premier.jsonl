@@ -13578,3 +13578,296 @@
 {"mid":"5795554","d":"2026-12-06","lg":"premier","t":"Arsenal","o":"Tottenham Hotspur","loc":0,"pid":1406436,"n":"Myles Lewis-Skelly","gk":0,"pos":2,"st":0,"tc":0,"min":9,"as":0,"tk":1,"fw":1,"fc":1}
 {"mid":"5795554","d":"2026-12-06","lg":"premier","t":"Arsenal","o":"Tottenham Hotspur","loc":0,"pid":1635773,"n":"Max Dowman","gk":0,"pos":3,"st":0,"tc":0,"min":20,"as":0,"tk":0,"fc":0}
 {"mid":"5795554","d":"2026-12-06","lg":"premier","t":"Tottenham Hotspur","o":"Arsenal","loc":1,"pid":1636112,"n":"Lucá Williams-Barnett","gk":0,"pos":87,"st":1,"tc":0,"min":89,"as":0,"sh":2,"sot":0,"tk":1,"fw":2,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":182962,"n":"Tom Cairney","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":215168,"n":"Bernd Leno","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":465750,"n":"Timothy Castagne","gk":0,"pos":1,"st":0,"tc":0,"min":13,"as":0,"tk":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":469804,"n":"Kenny Tete","gk":0,"pos":32,"st":1,"tc":1,"min":77,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":2}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":503659,"n":"Joachim Andersen","gk":0,"pos":1,"st":0,"tc":0,"min":23,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":540963,"n":"Sander Berge","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"tk":0,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":604785,"n":"Alex Iwobi","gk":0,"pos":83,"st":1,"tc":0,"min":77,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":650616,"n":"Mathias Jensen","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":662428,"n":"Antonee Robinson","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":688273,"n":"Vitaly Janelt","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":776689,"n":"Caoimhín Kelleher","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":7,"fc":0,"tk":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":821728,"n":"Jorge Cuenca","gk":0,"pos":36,"st":1,"tc":1,"min":67,"as":0,"tk":0,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":888912,"n":"Mikkel Damsgaard","gk":0,"pos":85,"st":1,"tc":0,"min":87,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":919435,"n":"Sepp van den Berg","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":963965,"n":"Fábio Carvalho","gk":0,"pos":2,"st":0,"tc":0,"min":3,"as":0,"tk":0,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1010426,"n":"Keane Lewis-Potter","gk":0,"pos":38,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1073980,"n":"David Affengruber","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":5,"fw":3,"fc":3}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1083796,"n":"Kevin Schade","gk":0,"pos":3,"st":0,"tc":1,"min":29,"as":0,"sh":1,"sot":0,"off":1,"tk":0,"fw":1,"fc":3}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1128945,"n":"Rodrigo Muniz","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1157236,"n":"Yehor Yarmoliuk","gk":0,"pos":64,"st":1,"tc":0,"min":45,"as":0,"tk":3,"fw":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1171140,"n":"Jaidon Anthony","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":6,"sot":2,"tk":3,"fw":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1185211,"n":"Mamadou Sangaré","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":7,"fw":1,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1250253,"n":"Dango Ouattara","gk":0,"pos":83,"st":1,"tc":0,"min":61,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1281452,"n":"Shea Charles","gk":0,"pos":66,"st":1,"tc":1,"min":67,"as":0,"sh":2,"sot":1,"tk":1,"fc":2}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1302005,"n":"Igor Thiago","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":3,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1318400,"n":"Kevin","gk":0,"pos":87,"st":1,"tc":0,"min":77,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1403691,"n":"César Palacios","gk":0,"pos":85,"st":1,"tc":0,"min":52,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1413847,"n":"Gonzalo García","gk":0,"pos":3,"st":0,"tc":0,"min":38,"as":0,"sh":3,"sot":2,"tk":0,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1429912,"n":"Michael Kayode","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fc":1}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1451265,"n":"Malick Diouf","gk":0,"pos":1,"st":0,"tc":0,"min":14,"as":0,"tk":0,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1508427,"n":"Manuel Ángel","gk":0,"pos":2,"st":0,"tc":0,"min":13,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4813419","d":"2025-09-20","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1631628,"n":"Macauley Zepa","gk":0,"pos":3,"st":0,"tc":0,"min":13,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":319784,"n":"Alisson Becker","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":494417,"n":"Harry Wilson","gk":0,"pos":86,"st":1,"tc":0,"min":78,"as":0,"sh":3,"sot":0,"off":2,"tk":1,"fw":2,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":517346,"n":"Nico Elvedi","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":568571,"n":"Joseph Gomez","gk":0,"pos":32,"st":1,"tc":1,"min":80,"as":0,"tk":1,"fw":1,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":612150,"n":"Dominic Calvert-Lewin","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"off":5,"tk":0,"fw":3,"fc":3}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":690107,"n":"Alexander Isak","gk":0,"pos":115,"st":1,"tc":0,"min":80,"as":0,"sh":2,"sot":1,"tk":1,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":710158,"n":"James Justin","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":744494,"n":"Gabriel Gudmundsson","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":2,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":780432,"n":"Ethan Ampadu","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":789646,"n":"Jayden Bogle","gk":0,"pos":62,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":4,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":806552,"n":"Cody Gakpo","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"off":1,"tk":2,"fw":2,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":820024,"n":"Sean Longstaff","gk":0,"pos":84,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":846005,"n":"Dominik Szoboszlai","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":861197,"n":"Lukas Nmecha","gk":0,"pos":3,"st":0,"tc":0,"min":12,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":921253,"n":"Ronald Araujo","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":1}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":935728,"n":"Ao Tanaka","gk":0,"pos":66,"st":1,"tc":0,"min":80,"as":0,"sh":2,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":966018,"n":"Jeremie Frimpong","gk":0,"pos":1,"st":0,"tc":1,"min":10,"as":0,"tk":0,"fc":1}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":1080983,"n":"Ilia Gruev","gk":0,"pos":2,"st":0,"tc":0,"min":10,"as":0,"tk":2,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":1152455,"n":"Florian Wirtz","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":2,"tk":0,"fw":2,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":1187213,"n":"James Trafford","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fw":1,"fc":0,"tk":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":1195281,"n":"Miloš Kerkez","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":2,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Liverpool","o":"Leeds United","loc":0,"pid":1250485,"n":"Tarik Muharemović","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":1364042,"n":"Lewis Koumas","gk":0,"pos":3,"st":0,"tc":0,"min":10,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":1436258,"n":"Trey Nyoni","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":3,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":1473534,"n":"Jérémy Jacquet","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":1553105,"n":"Víctor Muñoz","gk":0,"pos":83,"st":1,"tc":0,"min":63,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fc":2}
+{"mid":"4813520","d":"2025-12-06","lg":"premier","t":"Leeds United","o":"Liverpool","loc":1,"pid":1597668,"n":"Rio Ngumoha","gk":0,"pos":3,"st":0,"tc":0,"min":27,"as":0,"tk":1,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":319784,"n":"Alisson Becker","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":494417,"n":"Harry Wilson","gk":0,"pos":86,"st":1,"tc":0,"min":78,"as":0,"sh":3,"sot":0,"off":2,"tk":1,"fw":2,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":517346,"n":"Nico Elvedi","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":568571,"n":"Joseph Gomez","gk":0,"pos":32,"st":1,"tc":1,"min":80,"as":0,"tk":1,"fw":1,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":612150,"n":"Dominic Calvert-Lewin","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"off":5,"tk":0,"fw":3,"fc":3}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":690107,"n":"Alexander Isak","gk":0,"pos":115,"st":1,"tc":0,"min":80,"as":0,"sh":2,"sot":1,"tk":1,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":710158,"n":"James Justin","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":744494,"n":"Gabriel Gudmundsson","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":2,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":780432,"n":"Ethan Ampadu","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":789646,"n":"Jayden Bogle","gk":0,"pos":62,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":4,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":806552,"n":"Cody Gakpo","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"off":1,"tk":2,"fw":2,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":820024,"n":"Sean Longstaff","gk":0,"pos":84,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":846005,"n":"Dominik Szoboszlai","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":861197,"n":"Lukas Nmecha","gk":0,"pos":3,"st":0,"tc":0,"min":12,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":921253,"n":"Ronald Araujo","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":1}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":935728,"n":"Ao Tanaka","gk":0,"pos":66,"st":1,"tc":0,"min":80,"as":0,"sh":2,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":966018,"n":"Jeremie Frimpong","gk":0,"pos":1,"st":0,"tc":1,"min":10,"as":0,"tk":0,"fc":1}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":1080983,"n":"Ilia Gruev","gk":0,"pos":2,"st":0,"tc":0,"min":10,"as":0,"tk":2,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1152455,"n":"Florian Wirtz","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":2,"tk":0,"fw":2,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":1187213,"n":"James Trafford","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fw":1,"fc":0,"tk":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1195281,"n":"Miloš Kerkez","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":2,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":1250485,"n":"Tarik Muharemović","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1364042,"n":"Lewis Koumas","gk":0,"pos":3,"st":0,"tc":0,"min":10,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1436258,"n":"Trey Nyoni","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":3,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1473534,"n":"Jérémy Jacquet","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1553105,"n":"Víctor Muñoz","gk":0,"pos":83,"st":1,"tc":0,"min":63,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fc":2}
+{"mid":"4813560","d":"2026-01-01","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1597668,"n":"Rio Ngumoha","gk":0,"pos":3,"st":0,"tc":0,"min":27,"as":0,"tk":1,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":113836,"n":"Danny Welbeck","gk":0,"pos":3,"st":0,"tc":0,"min":40,"as":0,"tk":0,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":156008,"n":"Jordan Henderson","gk":0,"pos":2,"st":0,"tc":1,"min":24,"as":0,"tk":0,"fc":2}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":268375,"n":"Emiliano Martínez","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fw":1,"fc":0,"tk":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":614006,"n":"Rúben Dias","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"tk":2,"fc":2}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":618878,"n":"Gianluigi Donnarumma","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":0,"fc":0,"tk":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":737066,"n":"Erling Haaland","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":6,"sot":3,"off":1,"tk":0,"fw":1,"fc":1}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":843040,"n":"Pedro Neto","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":2,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":844425,"n":"Marc Guéhi","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":883080,"n":"Morgan Rogers","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fw":2,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":933576,"n":"Antoine Semenyo","gk":0,"pos":83,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":0,"tk":0,"fc":2}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":942368,"n":"Jérémy Doku","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":1,"off":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":965764,"n":"Iliman Ndiaye","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"sh":2,"sot":2,"tk":0,"fw":1,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":988805,"n":"Pep Chavarría","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1070712,"n":"Joško Gvardiol","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":5}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1089691,"n":"Elliot Anderson","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":1,"sh":1,"sot":0,"tk":2,"fw":2,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1096353,"n":"Cole Palmer","gk":0,"pos":83,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1096400,"n":"Levi Colwill","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1104053,"n":"Rayan Cherki","gk":0,"pos":2,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1137668,"n":"Moisés Caicedo","gk":0,"pos":66,"st":1,"tc":1,"min":76,"as":0,"tk":1,"fw":3,"fc":1}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1137705,"n":"Enzo Fernández","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"tk":6,"fw":1,"fc":2}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1183148,"n":"Emanuel Emegha","gk":0,"pos":115,"st":1,"tc":0,"min":26,"as":0,"tk":0,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1190867,"n":"Roméo Lavia","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"tk":4,"fw":1,"fc":3}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1197250,"n":"Malo Gusto","gk":0,"pos":1,"st":0,"tc":0,"min":14,"as":0,"tk":3,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1362998,"n":"Abdukodir Khusanov","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1400216,"n":"Josh Acheampong","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1473806,"n":"Marco Palestra","gk":0,"pos":32,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":0,"tk":5,"fw":3,"fc":1}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1561552,"n":"Ayyoub Bouaddi","gk":0,"pos":64,"st":1,"tc":0,"min":82,"as":0,"sh":4,"sot":1,"tk":2,"fw":1,"fc":0}
+{"mid":"4813571","d":"2026-01-04","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1580774,"n":"Estêvão","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":113836,"n":"Danny Welbeck","gk":0,"pos":3,"st":0,"tc":0,"min":40,"as":0,"tk":0,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":156008,"n":"Jordan Henderson","gk":0,"pos":2,"st":0,"tc":1,"min":24,"as":0,"tk":0,"fc":2}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":268375,"n":"Emiliano Martínez","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fw":1,"fc":0,"tk":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":614006,"n":"Rúben Dias","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"tk":2,"fc":2}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":618878,"n":"Gianluigi Donnarumma","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":0,"fc":0,"tk":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":737066,"n":"Erling Haaland","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":6,"sot":3,"off":1,"tk":0,"fw":1,"fc":1}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":843040,"n":"Pedro Neto","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":2,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":844425,"n":"Marc Guéhi","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":883080,"n":"Morgan Rogers","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fw":2,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":933576,"n":"Antoine Semenyo","gk":0,"pos":83,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":0,"tk":0,"fc":2}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":942368,"n":"Jérémy Doku","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":1,"off":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":965764,"n":"Iliman Ndiaye","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"sh":2,"sot":2,"tk":0,"fw":1,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":988805,"n":"Pep Chavarría","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":1070712,"n":"Joško Gvardiol","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":5}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":1089691,"n":"Elliot Anderson","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":1,"sh":1,"sot":0,"tk":2,"fw":2,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1096353,"n":"Cole Palmer","gk":0,"pos":83,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1096400,"n":"Levi Colwill","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":1104053,"n":"Rayan Cherki","gk":0,"pos":2,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1137668,"n":"Moisés Caicedo","gk":0,"pos":66,"st":1,"tc":1,"min":76,"as":0,"tk":1,"fw":3,"fc":1}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":1137705,"n":"Enzo Fernández","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"tk":6,"fw":1,"fc":2}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1183148,"n":"Emanuel Emegha","gk":0,"pos":115,"st":1,"tc":0,"min":26,"as":0,"tk":0,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1190867,"n":"Roméo Lavia","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"tk":4,"fw":1,"fc":3}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1197250,"n":"Malo Gusto","gk":0,"pos":1,"st":0,"tc":0,"min":14,"as":0,"tk":3,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":1362998,"n":"Abdukodir Khusanov","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1400216,"n":"Josh Acheampong","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1473806,"n":"Marco Palestra","gk":0,"pos":32,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":0,"tk":5,"fw":3,"fc":1}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":1,"pid":1561552,"n":"Ayyoub Bouaddi","gk":0,"pos":64,"st":1,"tc":0,"min":82,"as":0,"sh":4,"sot":1,"tk":2,"fw":1,"fc":0}
+{"mid":"4813688","d":"2026-04-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":0,"pid":1580774,"n":"Estêvão","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":182962,"n":"Tom Cairney","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":215168,"n":"Bernd Leno","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":465750,"n":"Timothy Castagne","gk":0,"pos":1,"st":0,"tc":0,"min":13,"as":0,"tk":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":469804,"n":"Kenny Tete","gk":0,"pos":32,"st":1,"tc":1,"min":77,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":2}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":503659,"n":"Joachim Andersen","gk":0,"pos":1,"st":0,"tc":0,"min":23,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":540963,"n":"Sander Berge","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"tk":0,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":604785,"n":"Alex Iwobi","gk":0,"pos":83,"st":1,"tc":0,"min":77,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":650616,"n":"Mathias Jensen","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":662428,"n":"Antonee Robinson","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":688273,"n":"Vitaly Janelt","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":776689,"n":"Caoimhín Kelleher","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":7,"fc":0,"tk":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":821728,"n":"Jorge Cuenca","gk":0,"pos":36,"st":1,"tc":1,"min":67,"as":0,"tk":0,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":888912,"n":"Mikkel Damsgaard","gk":0,"pos":85,"st":1,"tc":0,"min":87,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":919435,"n":"Sepp van den Berg","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":963965,"n":"Fábio Carvalho","gk":0,"pos":2,"st":0,"tc":0,"min":3,"as":0,"tk":0,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1010426,"n":"Keane Lewis-Potter","gk":0,"pos":38,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1073980,"n":"David Affengruber","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":5,"fw":3,"fc":3}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1083796,"n":"Kevin Schade","gk":0,"pos":3,"st":0,"tc":1,"min":29,"as":0,"sh":1,"sot":0,"off":1,"tk":0,"fw":1,"fc":3}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1128945,"n":"Rodrigo Muniz","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1157236,"n":"Yehor Yarmoliuk","gk":0,"pos":64,"st":1,"tc":0,"min":45,"as":0,"tk":3,"fw":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1171140,"n":"Jaidon Anthony","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":6,"sot":2,"tk":3,"fw":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1185211,"n":"Mamadou Sangaré","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":7,"fw":1,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1250253,"n":"Dango Ouattara","gk":0,"pos":83,"st":1,"tc":0,"min":61,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1281452,"n":"Shea Charles","gk":0,"pos":66,"st":1,"tc":1,"min":67,"as":0,"sh":2,"sot":1,"tk":1,"fc":2}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1302005,"n":"Igor Thiago","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":3,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1318400,"n":"Kevin","gk":0,"pos":87,"st":1,"tc":0,"min":77,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1403691,"n":"César Palacios","gk":0,"pos":85,"st":1,"tc":0,"min":52,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1413847,"n":"Gonzalo García","gk":0,"pos":3,"st":0,"tc":0,"min":38,"as":0,"sh":3,"sot":2,"tk":0,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1429912,"n":"Michael Kayode","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fc":1}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Fulham","o":"Brentford","loc":0,"pid":1451265,"n":"Malick Diouf","gk":0,"pos":1,"st":0,"tc":0,"min":14,"as":0,"tk":0,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1508427,"n":"Manuel Ángel","gk":0,"pos":2,"st":0,"tc":0,"min":13,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4813696","d":"2026-04-18","lg":"premier","t":"Brentford","o":"Fulham","loc":1,"pid":1631628,"n":"Macauley Zepa","gk":0,"pos":3,"st":0,"tc":0,"min":13,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":182962,"n":"Tom Cairney","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":215168,"n":"Bernd Leno","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":465750,"n":"Timothy Castagne","gk":0,"pos":1,"st":0,"tc":0,"min":13,"as":0,"tk":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":469804,"n":"Kenny Tete","gk":0,"pos":32,"st":1,"tc":1,"min":77,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":2}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":503659,"n":"Joachim Andersen","gk":0,"pos":1,"st":0,"tc":0,"min":23,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":540963,"n":"Sander Berge","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"tk":0,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":604785,"n":"Alex Iwobi","gk":0,"pos":83,"st":1,"tc":0,"min":77,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":650616,"n":"Mathias Jensen","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":662428,"n":"Antonee Robinson","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":688273,"n":"Vitaly Janelt","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":776689,"n":"Caoimhín Kelleher","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":7,"fc":0,"tk":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":821728,"n":"Jorge Cuenca","gk":0,"pos":36,"st":1,"tc":1,"min":67,"as":0,"tk":0,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":888912,"n":"Mikkel Damsgaard","gk":0,"pos":85,"st":1,"tc":0,"min":87,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":919435,"n":"Sepp van den Berg","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":963965,"n":"Fábio Carvalho","gk":0,"pos":2,"st":0,"tc":0,"min":3,"as":0,"tk":0,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1010426,"n":"Keane Lewis-Potter","gk":0,"pos":38,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1073980,"n":"David Affengruber","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":5,"fw":3,"fc":3}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1083796,"n":"Kevin Schade","gk":0,"pos":3,"st":0,"tc":1,"min":29,"as":0,"sh":1,"sot":0,"off":1,"tk":0,"fw":1,"fc":3}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1128945,"n":"Rodrigo Muniz","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1157236,"n":"Yehor Yarmoliuk","gk":0,"pos":64,"st":1,"tc":0,"min":45,"as":0,"tk":3,"fw":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1171140,"n":"Jaidon Anthony","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":6,"sot":2,"tk":3,"fw":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1185211,"n":"Mamadou Sangaré","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":7,"fw":1,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1250253,"n":"Dango Ouattara","gk":0,"pos":83,"st":1,"tc":0,"min":61,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1281452,"n":"Shea Charles","gk":0,"pos":66,"st":1,"tc":1,"min":67,"as":0,"sh":2,"sot":1,"tk":1,"fc":2}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1302005,"n":"Igor Thiago","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":3,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1318400,"n":"Kevin","gk":0,"pos":87,"st":1,"tc":0,"min":77,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1403691,"n":"César Palacios","gk":0,"pos":85,"st":1,"tc":0,"min":52,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1413847,"n":"Gonzalo García","gk":0,"pos":3,"st":0,"tc":0,"min":38,"as":0,"sh":3,"sot":2,"tk":0,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1429912,"n":"Michael Kayode","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fc":1}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Brentford","o":"Fulham","loc":0,"pid":1451265,"n":"Malick Diouf","gk":0,"pos":1,"st":0,"tc":0,"min":14,"as":0,"tk":0,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1508427,"n":"Manuel Ángel","gk":0,"pos":2,"st":0,"tc":0,"min":13,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5795559","d":"2026-12-12","lg":"premier","t":"Fulham","o":"Brentford","loc":1,"pid":1631628,"n":"Macauley Zepa","gk":0,"pos":3,"st":0,"tc":0,"min":13,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":188058,"n":"Daniel Burn","gk":0,"pos":36,"st":1,"tc":1,"min":88,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":512013,"n":"Christian Walton","gk":1,"pos":11,"st":1,"tc":1,"min":90,"sv":2,"fw":1,"fc":0,"tk":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":521148,"n":"Jacob Murphy","gk":0,"pos":103,"st":1,"tc":0,"min":90,"as":2,"sh":2,"sot":1,"off":1,"tk":0,"fw":1,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":535936,"n":"Joelinton","gk":0,"pos":73,"st":1,"tc":0,"min":61,"as":0,"sh":1,"sot":0,"tk":2,"fc":2}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":556972,"n":"Saša Lukić","gk":0,"pos":66,"st":1,"tc":0,"min":45,"as":0,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":666857,"n":"Yoane Wissa","gk":0,"pos":3,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":696443,"n":"Issa Diop","gk":0,"pos":35,"st":1,"tc":1,"min":45,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":760359,"n":"Harvey Barnes","gk":0,"pos":107,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":0,"off":1,"tk":0,"fw":1,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":760398,"n":"Cédric Kipré","gk":0,"pos":1,"st":0,"tc":1,"min":45,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":2}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":789578,"n":"Dara O'Shea","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":793255,"n":"Florentino","gk":0,"pos":64,"st":1,"tc":0,"min":88,"as":0,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":797594,"n":"Azor Matusiwa","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"tk":0,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":873559,"n":"Zian Flemming","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"sh":3,"sot":2,"off":1,"tk":0,"fw":3,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":914402,"n":"Jack Clarke","gk":0,"pos":3,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":956682,"n":"Sven Botman","gk":0,"pos":1,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":980381,"n":"Leif Davis","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fw":3,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1021929,"n":"Jacob Ramsey","gk":0,"pos":77,"st":1,"tc":0,"min":88,"as":0,"tk":3,"fw":2,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":1073742,"n":"Julio Enciso","gk":0,"pos":86,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":1079103,"n":"Jacob Greaves","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":1129081,"n":"Marcelino Núñez","gk":0,"pos":2,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1137407,"n":"Malick Thiaw","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":2}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1186978,"n":"Lukás Hornícek","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1197655,"n":"Lewis Hall","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":4,"fw":3,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1258092,"n":"William Osula","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"sh":2,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":1265626,"n":"Abdul Fatawu","gk":0,"pos":84,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":0,"tk":0,"fc":3}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1280132,"n":"Nico González","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1296763,"n":"Lewis Miley","gk":0,"pos":32,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fc":2}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":1320949,"n":"Emersonn","gk":0,"pos":105,"st":1,"tc":0,"min":45,"as":0,"tk":0,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Ipswich Town","o":"Newcastle United","loc":1,"pid":1343053,"n":"Abdoul Ouattara","gk":0,"pos":62,"st":1,"tc":1,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1444231,"n":"Matias Fernandez-Pardo","gk":0,"pos":105,"st":1,"tc":0,"min":76,"as":0,"sh":3,"sot":2,"off":1,"tk":0,"fc":0}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1624586,"n":"Bazoumana Touré","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"off":1,"tk":0,"fc":1}
+{"mid":"5795561","d":"2026-12-12","lg":"premier","t":"Newcastle United","o":"Ipswich Town","loc":0,"pid":1695681,"n":"Aladji Bamba","gk":0,"pos":2,"st":0,"tc":0,"min":29,"as":0,"tk":0,"fw":2,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":319784,"n":"Alisson Becker","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":494417,"n":"Harry Wilson","gk":0,"pos":86,"st":1,"tc":0,"min":78,"as":0,"sh":3,"sot":0,"off":2,"tk":1,"fw":2,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":517346,"n":"Nico Elvedi","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":568571,"n":"Joseph Gomez","gk":0,"pos":32,"st":1,"tc":1,"min":80,"as":0,"tk":1,"fw":1,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":612150,"n":"Dominic Calvert-Lewin","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"off":5,"tk":0,"fw":3,"fc":3}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":690107,"n":"Alexander Isak","gk":0,"pos":115,"st":1,"tc":0,"min":80,"as":0,"sh":2,"sot":1,"tk":1,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":710158,"n":"James Justin","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":744494,"n":"Gabriel Gudmundsson","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":2,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":780432,"n":"Ethan Ampadu","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":789646,"n":"Jayden Bogle","gk":0,"pos":62,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":4,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":806552,"n":"Cody Gakpo","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"off":1,"tk":2,"fw":2,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":820024,"n":"Sean Longstaff","gk":0,"pos":84,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":846005,"n":"Dominik Szoboszlai","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":861197,"n":"Lukas Nmecha","gk":0,"pos":3,"st":0,"tc":0,"min":12,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":921253,"n":"Ronald Araujo","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":1}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":935728,"n":"Ao Tanaka","gk":0,"pos":66,"st":1,"tc":0,"min":80,"as":0,"sh":2,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":966018,"n":"Jeremie Frimpong","gk":0,"pos":1,"st":0,"tc":1,"min":10,"as":0,"tk":0,"fc":1}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":1080983,"n":"Ilia Gruev","gk":0,"pos":2,"st":0,"tc":0,"min":10,"as":0,"tk":2,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1152455,"n":"Florian Wirtz","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":2,"tk":0,"fw":2,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":1187213,"n":"James Trafford","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fw":1,"fc":0,"tk":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1195281,"n":"Miloš Kerkez","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":2,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Leeds United","o":"Liverpool","loc":0,"pid":1250485,"n":"Tarik Muharemović","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1364042,"n":"Lewis Koumas","gk":0,"pos":3,"st":0,"tc":0,"min":10,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1436258,"n":"Trey Nyoni","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":3,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1473534,"n":"Jérémy Jacquet","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1553105,"n":"Víctor Muñoz","gk":0,"pos":83,"st":1,"tc":0,"min":63,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fc":2}
+{"mid":"5795562","d":"2026-12-12","lg":"premier","t":"Liverpool","o":"Leeds United","loc":1,"pid":1597668,"n":"Rio Ngumoha","gk":0,"pos":3,"st":0,"tc":0,"min":27,"as":0,"tk":1,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":113836,"n":"Danny Welbeck","gk":0,"pos":3,"st":0,"tc":0,"min":40,"as":0,"tk":0,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":156008,"n":"Jordan Henderson","gk":0,"pos":2,"st":0,"tc":1,"min":24,"as":0,"tk":0,"fc":2}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":268375,"n":"Emiliano Martínez","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fw":1,"fc":0,"tk":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":614006,"n":"Rúben Dias","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"tk":2,"fc":2}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":618878,"n":"Gianluigi Donnarumma","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":0,"fc":0,"tk":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":737066,"n":"Erling Haaland","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":6,"sot":3,"off":1,"tk":0,"fw":1,"fc":1}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":843040,"n":"Pedro Neto","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":2,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":844425,"n":"Marc Guéhi","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":883080,"n":"Morgan Rogers","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fw":2,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":933576,"n":"Antoine Semenyo","gk":0,"pos":83,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":0,"tk":0,"fc":2}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":942368,"n":"Jérémy Doku","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":1,"off":1,"tk":1,"fw":1,"fc":2}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":965764,"n":"Iliman Ndiaye","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"sh":2,"sot":2,"tk":0,"fw":1,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":988805,"n":"Pep Chavarría","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1070712,"n":"Joško Gvardiol","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":5}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1089691,"n":"Elliot Anderson","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":1,"sh":1,"sot":0,"tk":2,"fw":2,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1096353,"n":"Cole Palmer","gk":0,"pos":83,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":1,"tk":1,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1096400,"n":"Levi Colwill","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1104053,"n":"Rayan Cherki","gk":0,"pos":2,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1137668,"n":"Moisés Caicedo","gk":0,"pos":66,"st":1,"tc":1,"min":76,"as":0,"tk":1,"fw":3,"fc":1}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1137705,"n":"Enzo Fernández","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"tk":6,"fw":1,"fc":2}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1183148,"n":"Emanuel Emegha","gk":0,"pos":115,"st":1,"tc":0,"min":26,"as":0,"tk":0,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1190867,"n":"Roméo Lavia","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"tk":4,"fw":1,"fc":3}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1197250,"n":"Malo Gusto","gk":0,"pos":1,"st":0,"tc":0,"min":14,"as":0,"tk":3,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1362998,"n":"Abdukodir Khusanov","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1400216,"n":"Josh Acheampong","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1473806,"n":"Marco Palestra","gk":0,"pos":32,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":0,"tk":5,"fw":3,"fc":1}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Manchester City","o":"Chelsea","loc":1,"pid":1561552,"n":"Ayyoub Bouaddi","gk":0,"pos":64,"st":1,"tc":0,"min":82,"as":0,"sh":4,"sot":1,"tk":2,"fw":1,"fc":0}
+{"mid":"5795563","d":"2026-12-12","lg":"premier","t":"Chelsea","o":"Manchester City","loc":0,"pid":1580774,"n":"Estêvão","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"tk":1,"fw":1,"fc":1}
