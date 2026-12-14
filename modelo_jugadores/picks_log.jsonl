@@ -760,3 +760,8 @@
 {"t":"2026-12-14T20:12+01:00","liga":"seriea","d":"2026-12-14","h":"Juventus","a":"Monza","lab":"Gustavo Varela: 1 o más disparos a puerta","jug":"Gustavo Varela","st":"sot","k":1,"p":0.754,"o":1.5,"ev":0.13}
 {"t":"2026-12-14T20:12+01:00","liga":"seriea","d":"2026-12-14","h":"Juventus","a":"Monza","lab":"Teun Koopmeiners: 2 o más entradas","jug":"Teun Koopmeiners","st":"tk","k":2,"p":0.713,"o":1.49,"ev":0.062}
 {"t":"2026-12-14T20:12+01:00","liga":"seriea","d":"2026-12-14","h":"Juventus","a":"Monza","lab":"Gustavo Varela: 2 o más disparos","jug":"Gustavo Varela","st":"sh","k":2,"p":0.797,"o":1.32,"ev":0.052}
+{"t":"2026-12-14T20:16+01:00","liga":"primera","d":"2026-12-14","h":"Espanyol","a":"Celta","lab":"Marcos Fernández: 3 o más disparos","jug":"Marcos Fernández","st":"sh","k":3,"p":0.691,"o":1.55,"ev":0.071}
+{"t":"2026-12-14T20:16+01:00","liga":"seriea","d":"2026-12-14","h":"Juventus","a":"Monza","lab":"Gleison Bremer: 1 o más disparos","jug":"Gleison Bremer","st":"sh","k":1,"p":0.752,"o":1.51,"ev":0.135}
+{"t":"2026-12-14T20:16+01:00","liga":"seriea","d":"2026-12-14","h":"Juventus","a":"Monza","lab":"Gustavo Varela: 1 o más disparos a puerta","jug":"Gustavo Varela","st":"sot","k":1,"p":0.754,"o":1.5,"ev":0.13}
+{"t":"2026-12-14T20:16+01:00","liga":"seriea","d":"2026-12-14","h":"Juventus","a":"Monza","lab":"Teun Koopmeiners: 2 o más entradas","jug":"Teun Koopmeiners","st":"tk","k":2,"p":0.713,"o":1.49,"ev":0.062}
+{"t":"2026-12-14T20:16+01:00","liga":"seriea","d":"2026-12-14","h":"Juventus","a":"Monza","lab":"Gustavo Varela: 2 o más disparos","jug":"Gustavo Varela","st":"sh","k":2,"p":0.797,"o":1.32,"ev":0.052}
