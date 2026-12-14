@@ -12134,3 +12134,319 @@
 {"mid":"5868162","d":"2026-12-12","lg":"primera","t":"Racing Santander","o":"Real Betis","loc":0,"pid":1644302,"n":"Pedro Felipe","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":1}
 {"mid":"5868162","d":"2026-12-12","lg":"primera","t":"Racing Santander","o":"Real Betis","loc":0,"pid":1670161,"n":"Jorge Salinas","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":4,"fc":0}
 {"mid":"5868162","d":"2026-12-12","lg":"primera","t":"Racing Santander","o":"Real Betis","loc":0,"pid":2156233,"n":"Hugo Pérez","gk":0,"pos":3,"st":0,"tc":0,"min":3,"as":0,"tk":0,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":170323,"n":"Thibaut Courtois","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":0,"fc":0,"tk":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":251269,"n":"Ante Budimir","gk":0,"pos":104,"st":1,"tc":0,"min":73,"as":0,"sh":2,"sot":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":276738,"n":"Antonio Rüdiger","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":0,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":303879,"n":"Lucas Torró","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":3,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":488139,"n":"Bernardo Silva","gk":0,"pos":64,"st":1,"tc":0,"min":80,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":488718,"n":"Diego Rico","gk":0,"pos":59,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":1,"fc":4}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":623537,"n":"Ferland Mendy","gk":0,"pos":1,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":683762,"n":"Sergio Herrera","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":5,"fc":0,"tk":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":696263,"n":"Romain Del Castillo","gk":0,"pos":3,"st":0,"tc":0,"min":32,"as":0,"tk":0,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":701154,"n":"Kylian Mbappé","gk":0,"pos":115,"st":1,"tc":0,"min":78,"as":0,"sh":3,"sot":2,"off":1,"tk":0,"fw":2,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":743533,"n":"Federico Valverde","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":2,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":750027,"n":"Brahim Díaz","gk":0,"pos":3,"st":0,"tc":0,"min":12,"as":0,"tk":0,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":763970,"n":"Valentin Rosier","gk":0,"pos":51,"st":1,"tc":1,"min":45,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":3}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":814663,"n":"Alejandro Catena","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":846033,"n":"Vinícius Júnior","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":2,"tk":1,"fw":2,"fc":2}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":921825,"n":"Jon Moncayola","gk":0,"pos":73,"st":1,"tc":0,"min":58,"as":0,"tk":1,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1015185,"n":"Eduardo Camavinga","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":4,"fw":3,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1054786,"n":"Aimar Oroz","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":2,"fc":2}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1077894,"n":"Jude Bellingham","gk":0,"pos":85,"st":1,"tc":0,"min":79,"as":2,"sh":2,"sot":0,"tk":0,"fw":5,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1094778,"n":"Raúl García","gk":0,"pos":3,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1098365,"n":"Jorge Herrando","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":2}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1169596,"n":"Raúl Moro","gk":0,"pos":106,"st":1,"tc":1,"min":82,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1187734,"n":"Flavien Boyomo","gk":0,"pos":33,"st":1,"tc":0,"min":73,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1190025,"n":"Álvaro Carreras","gk":0,"pos":38,"st":1,"tc":1,"min":82,"as":0,"tk":0,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1242139,"n":"Jonathan Dubasin","gk":0,"pos":3,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1253890,"n":"Arda Güler","gk":0,"pos":83,"st":1,"tc":0,"min":79,"as":1,"sh":8,"sot":3,"tk":0,"fw":3,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1367619,"n":"Dean Huijsen","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":3}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1406729,"n":"Endrick","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"sh":1,"sot":0,"tk":0,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1603025,"n":"Rockson Yeboah","gk":0,"pos":1,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1610744,"n":"Carlos Espí","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"sh":3,"sot":1,"tk":0,"fc":0}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1614872,"n":"Iñigo Arguibide","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":0,"fw":3,"fc":1}
+{"mid":"4837116","d":"2025-08-19","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1796908,"n":"Thiago Pitarch","gk":0,"pos":2,"st":0,"tc":0,"min":10,"as":0,"tk":2,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":177126,"n":"Jan Oblak","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":184533,"n":"Koke","gk":0,"pos":76,"st":1,"tc":0,"min":65,"as":0,"tk":1,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":254241,"n":"Stole Dimitrievski","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":288406,"n":"Alejandro Grimaldo","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fw":2,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":391058,"n":"José Gayà","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":3,"fw":1,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":586768,"n":"Guido Rodríguez","gk":0,"pos":75,"st":1,"tc":1,"min":90,"as":0,"tk":3,"fw":3,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":590494,"n":"Umar Sadiq","gk":0,"pos":115,"st":1,"tc":0,"min":65,"as":0,"sh":1,"sot":1,"off":1,"tk":3,"fw":1,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":602563,"n":"Marcos Llorente","gk":0,"pos":32,"st":1,"tc":0,"min":54,"as":0,"tk":2,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":609516,"n":"Robin Le Normand","gk":0,"pos":1,"st":0,"tc":0,"min":35,"as":0,"tk":2,"fw":2,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":638070,"n":"Luis Rioja","gk":0,"pos":71,"st":1,"tc":0,"min":75,"as":1,"tk":2,"fc":2}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":673356,"n":"Pablo Maffeo","gk":0,"pos":1,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":673689,"n":"Pepelu","gk":0,"pos":2,"st":0,"tc":0,"min":25,"as":0,"tk":1,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":704151,"n":"Arnaut Danjuma","gk":0,"pos":95,"st":1,"tc":0,"min":84,"as":0,"sh":2,"sot":2,"off":1,"tk":0,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":727897,"n":"Dávid Hancko","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":784246,"n":"Dani Raba","gk":0,"pos":2,"st":0,"tc":0,"min":6,"as":0,"tk":0,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":789066,"n":"Cristian Romero","gk":0,"pos":34,"st":1,"tc":0,"min":55,"as":0,"sh":1,"sot":0,"tk":3,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":800615,"n":"Filip Ugrinic","gk":0,"pos":73,"st":1,"tc":0,"min":75,"as":0,"tk":1,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":896402,"n":"José Copete","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":929838,"n":"Hugo Duro","gk":0,"pos":3,"st":0,"tc":1,"min":22,"as":0,"tk":0,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":939569,"n":"Jonathan David","gk":0,"pos":106,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":3}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":940976,"n":"Kang-In Lee","gk":0,"pos":104,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"tk":1,"fw":3,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":950199,"n":"Morten Hjulmand","gk":0,"pos":2,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1173678,"n":"Johnny Cardoso","gk":0,"pos":78,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":4}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1194892,"n":"Arnau Martínez","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":2,"fc":2}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1226147,"n":"Giuliano Simeone","gk":0,"pos":72,"st":1,"tc":1,"min":55,"as":0,"tk":3,"fc":2}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1284429,"n":"Javier Guerra","gk":0,"pos":77,"st":1,"tc":0,"min":65,"as":0,"sh":1,"sot":0,"tk":0,"fw":5,"fc":2}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1297989,"n":"Arnau Ortiz","gk":0,"pos":3,"st":0,"tc":0,"min":36,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":1}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1311985,"n":"César Tárrega","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1323897,"n":"Marc Pubill","gk":0,"pos":1,"st":0,"tc":0,"min":35,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1338192,"n":"Pablo Barrios","gk":0,"pos":74,"st":1,"tc":1,"min":75,"as":0,"sh":1,"sot":0,"tk":7,"fc":2}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1419969,"n":"Rodrigo Mendoza","gk":0,"pos":2,"st":0,"tc":0,"min":25,"as":0,"tk":1,"fc":0}
+{"mid":"4837261","d":"2025-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1905203,"n":"Aaron Mayol","gk":0,"pos":2,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":178753,"n":"Nemanja Gudelj","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":464486,"n":"Enes Ünal","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":2}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":474673,"n":"Johan Mojica","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":1}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":581919,"n":"David Soria","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":3,"fc":0,"tk":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":616539,"n":"Alex Remiro","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":3,"fc":0,"tk":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":635772,"n":"Borja Mayoral","gk":0,"pos":3,"st":0,"tc":0,"min":10,"as":0,"tk":0,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":678234,"n":"Mikel Oyarzabal","gk":0,"pos":85,"st":1,"tc":0,"min":89,"as":0,"sh":3,"sot":1,"off":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":708890,"n":"Carlos Soler","gk":0,"pos":66,"st":1,"tc":1,"min":89,"as":0,"sh":5,"sot":3,"tk":2,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":730901,"n":"Yangel Herrera","gk":0,"pos":2,"st":0,"tc":0,"min":26,"as":0,"tk":0,"fw":2,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":848289,"n":"Takefusa Kubo","gk":0,"pos":83,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":956921,"n":"Abdelkabir Abqar","gk":0,"pos":1,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":959597,"n":"Luka Sučić","gk":0,"pos":2,"st":0,"tc":1,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":999159,"n":"Aihen Muñoz","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"tk":3,"fw":1,"fc":1}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1097229,"n":"Orri Óskarsson","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":1,"sh":1,"sot":1,"tk":1,"fc":2}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1112072,"n":"Jon Pacheco","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1118199,"n":"Zaid Abner Romero","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1183650,"n":"Francho Serrano","gk":0,"pos":65,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":1}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1197039,"n":"Martín Satriano","gk":0,"pos":88,"st":1,"tc":1,"min":72,"as":0,"sh":1,"sot":0,"tk":6,"fw":1,"fc":3}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1202587,"n":"Ramón Terrats","gk":0,"pos":84,"st":1,"tc":0,"min":21,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1203946,"n":"Iván Azón","gk":0,"pos":82,"st":1,"tc":0,"min":80,"as":0,"sh":3,"sot":1,"tk":0,"fw":4,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1210647,"n":"Beñat Turrientes","gk":0,"pos":2,"st":0,"tc":0,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1249284,"n":"Jon Aramburu","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":2,"fc":1}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1293912,"n":"Pablo Marín","gk":0,"pos":3,"st":0,"tc":0,"min":26,"as":0,"tk":1,"fc":2}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1321605,"n":"Mario Martín","gk":0,"pos":86,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":1,"tk":0,"fc":2}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1323827,"n":"Jon Gorrotxategi","gk":0,"pos":64,"st":1,"tc":1,"min":64,"as":0,"tk":0,"fw":2,"fc":1}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1426170,"n":"Mamadou Sarr","gk":0,"pos":36,"st":1,"tc":1,"min":45,"as":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1430406,"n":"Andrés García","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fc":2}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1523234,"n":"Jon Martín","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fw":3,"fc":1}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1637438,"n":"Alberto Risco","gk":0,"pos":2,"st":0,"tc":0,"min":18,"as":0,"tk":0,"fc":0}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":0,"pid":1676086,"n":"Davinchi","gk":0,"pos":1,"st":0,"tc":1,"min":67,"as":0,"sh":3,"sot":1,"off":1,"tk":3,"fw":1,"fc":4}
+{"mid":"4837291","d":"2026-01-09","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":1,"pid":1724551,"n":"Job Ochieng","gk":0,"pos":87,"st":1,"tc":0,"min":64,"as":0,"sh":1,"sot":0,"tk":2,"fw":3,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":170323,"n":"Thibaut Courtois","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":0,"fc":0,"tk":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":251269,"n":"Ante Budimir","gk":0,"pos":104,"st":1,"tc":0,"min":73,"as":0,"sh":2,"sot":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":276738,"n":"Antonio Rüdiger","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":0,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":303879,"n":"Lucas Torró","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":3,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":488139,"n":"Bernardo Silva","gk":0,"pos":64,"st":1,"tc":0,"min":80,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":488718,"n":"Diego Rico","gk":0,"pos":59,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":1,"fc":4}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":623537,"n":"Ferland Mendy","gk":0,"pos":1,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":683762,"n":"Sergio Herrera","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":5,"fc":0,"tk":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":696263,"n":"Romain Del Castillo","gk":0,"pos":3,"st":0,"tc":0,"min":32,"as":0,"tk":0,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":701154,"n":"Kylian Mbappé","gk":0,"pos":115,"st":1,"tc":0,"min":78,"as":0,"sh":3,"sot":2,"off":1,"tk":0,"fw":2,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":743533,"n":"Federico Valverde","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":2,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":750027,"n":"Brahim Díaz","gk":0,"pos":3,"st":0,"tc":0,"min":12,"as":0,"tk":0,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":763970,"n":"Valentin Rosier","gk":0,"pos":51,"st":1,"tc":1,"min":45,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":3}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":814663,"n":"Alejandro Catena","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":846033,"n":"Vinícius Júnior","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":2,"tk":1,"fw":2,"fc":2}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":921825,"n":"Jon Moncayola","gk":0,"pos":73,"st":1,"tc":0,"min":58,"as":0,"tk":1,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1015185,"n":"Eduardo Camavinga","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":4,"fw":3,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1054786,"n":"Aimar Oroz","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":2,"fc":2}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1077894,"n":"Jude Bellingham","gk":0,"pos":85,"st":1,"tc":0,"min":79,"as":2,"sh":2,"sot":0,"tk":0,"fw":5,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1094778,"n":"Raúl García","gk":0,"pos":3,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1098365,"n":"Jorge Herrando","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":2}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1169596,"n":"Raúl Moro","gk":0,"pos":106,"st":1,"tc":1,"min":82,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1187734,"n":"Flavien Boyomo","gk":0,"pos":33,"st":1,"tc":0,"min":73,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1190025,"n":"Álvaro Carreras","gk":0,"pos":38,"st":1,"tc":1,"min":82,"as":0,"tk":0,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1242139,"n":"Jonathan Dubasin","gk":0,"pos":3,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1253890,"n":"Arda Güler","gk":0,"pos":83,"st":1,"tc":0,"min":79,"as":1,"sh":8,"sot":3,"tk":0,"fw":3,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1367619,"n":"Dean Huijsen","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":3}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1406729,"n":"Endrick","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"sh":1,"sot":0,"tk":0,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1603025,"n":"Rockson Yeboah","gk":0,"pos":1,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1610744,"n":"Carlos Espí","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"sh":3,"sot":1,"tk":0,"fc":0}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":0,"pid":1614872,"n":"Iñigo Arguibide","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":0,"fw":3,"fc":1}
+{"mid":"4837357","d":"2026-02-21","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":1,"pid":1796908,"n":"Thiago Pitarch","gk":0,"pos":2,"st":0,"tc":0,"min":10,"as":0,"tk":2,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":178753,"n":"Nemanja Gudelj","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":464486,"n":"Enes Ünal","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":2}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":474673,"n":"Johan Mojica","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":1}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":581919,"n":"David Soria","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":3,"fc":0,"tk":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":616539,"n":"Alex Remiro","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":3,"fc":0,"tk":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":635772,"n":"Borja Mayoral","gk":0,"pos":3,"st":0,"tc":0,"min":10,"as":0,"tk":0,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":678234,"n":"Mikel Oyarzabal","gk":0,"pos":85,"st":1,"tc":0,"min":89,"as":0,"sh":3,"sot":1,"off":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":708890,"n":"Carlos Soler","gk":0,"pos":66,"st":1,"tc":1,"min":89,"as":0,"sh":5,"sot":3,"tk":2,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":730901,"n":"Yangel Herrera","gk":0,"pos":2,"st":0,"tc":0,"min":26,"as":0,"tk":0,"fw":2,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":848289,"n":"Takefusa Kubo","gk":0,"pos":83,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":956921,"n":"Abdelkabir Abqar","gk":0,"pos":1,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":959597,"n":"Luka Sučić","gk":0,"pos":2,"st":0,"tc":1,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":999159,"n":"Aihen Muñoz","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"tk":3,"fw":1,"fc":1}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1097229,"n":"Orri Óskarsson","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":1,"sh":1,"sot":1,"tk":1,"fc":2}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1112072,"n":"Jon Pacheco","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1118199,"n":"Zaid Abner Romero","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1183650,"n":"Francho Serrano","gk":0,"pos":65,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":1}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1197039,"n":"Martín Satriano","gk":0,"pos":88,"st":1,"tc":1,"min":72,"as":0,"sh":1,"sot":0,"tk":6,"fw":1,"fc":3}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1202587,"n":"Ramón Terrats","gk":0,"pos":84,"st":1,"tc":0,"min":21,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1203946,"n":"Iván Azón","gk":0,"pos":82,"st":1,"tc":0,"min":80,"as":0,"sh":3,"sot":1,"tk":0,"fw":4,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1210647,"n":"Beñat Turrientes","gk":0,"pos":2,"st":0,"tc":0,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1249284,"n":"Jon Aramburu","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":2,"fc":1}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1293912,"n":"Pablo Marín","gk":0,"pos":3,"st":0,"tc":0,"min":26,"as":0,"tk":1,"fc":2}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1321605,"n":"Mario Martín","gk":0,"pos":86,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":1,"tk":0,"fc":2}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1323827,"n":"Jon Gorrotxategi","gk":0,"pos":64,"st":1,"tc":1,"min":64,"as":0,"tk":0,"fw":2,"fc":1}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1426170,"n":"Mamadou Sarr","gk":0,"pos":36,"st":1,"tc":1,"min":45,"as":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1430406,"n":"Andrés García","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fc":2}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1523234,"n":"Jon Martín","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fw":3,"fc":1}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1637438,"n":"Alberto Risco","gk":0,"pos":2,"st":0,"tc":0,"min":18,"as":0,"tk":0,"fc":0}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1676086,"n":"Davinchi","gk":0,"pos":1,"st":0,"tc":1,"min":67,"as":0,"sh":3,"sot":1,"off":1,"tk":3,"fw":1,"fc":4}
+{"mid":"4837439","d":"2026-04-22","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1724551,"n":"Job Ochieng","gk":0,"pos":87,"st":1,"tc":0,"min":64,"as":0,"sh":1,"sot":0,"tk":2,"fw":3,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":177126,"n":"Jan Oblak","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":184533,"n":"Koke","gk":0,"pos":76,"st":1,"tc":0,"min":65,"as":0,"tk":1,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":254241,"n":"Stole Dimitrievski","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":288406,"n":"Alejandro Grimaldo","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fw":2,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":391058,"n":"José Gayà","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":3,"fw":1,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":586768,"n":"Guido Rodríguez","gk":0,"pos":75,"st":1,"tc":1,"min":90,"as":0,"tk":3,"fw":3,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":590494,"n":"Umar Sadiq","gk":0,"pos":115,"st":1,"tc":0,"min":65,"as":0,"sh":1,"sot":1,"off":1,"tk":3,"fw":1,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":602563,"n":"Marcos Llorente","gk":0,"pos":32,"st":1,"tc":0,"min":54,"as":0,"tk":2,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":609516,"n":"Robin Le Normand","gk":0,"pos":1,"st":0,"tc":0,"min":35,"as":0,"tk":2,"fw":2,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":638070,"n":"Luis Rioja","gk":0,"pos":71,"st":1,"tc":0,"min":75,"as":1,"tk":2,"fc":2}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":673356,"n":"Pablo Maffeo","gk":0,"pos":1,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":673689,"n":"Pepelu","gk":0,"pos":2,"st":0,"tc":0,"min":25,"as":0,"tk":1,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":704151,"n":"Arnaut Danjuma","gk":0,"pos":95,"st":1,"tc":0,"min":84,"as":0,"sh":2,"sot":2,"off":1,"tk":0,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":727897,"n":"Dávid Hancko","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":784246,"n":"Dani Raba","gk":0,"pos":2,"st":0,"tc":0,"min":6,"as":0,"tk":0,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":789066,"n":"Cristian Romero","gk":0,"pos":34,"st":1,"tc":0,"min":55,"as":0,"sh":1,"sot":0,"tk":3,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":800615,"n":"Filip Ugrinic","gk":0,"pos":73,"st":1,"tc":0,"min":75,"as":0,"tk":1,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":896402,"n":"José Copete","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":929838,"n":"Hugo Duro","gk":0,"pos":3,"st":0,"tc":1,"min":22,"as":0,"tk":0,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":939569,"n":"Jonathan David","gk":0,"pos":106,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":3}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":940976,"n":"Kang-In Lee","gk":0,"pos":104,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"tk":1,"fw":3,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":950199,"n":"Morten Hjulmand","gk":0,"pos":2,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":1173678,"n":"Johnny Cardoso","gk":0,"pos":78,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":4}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":1194892,"n":"Arnau Martínez","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":2,"fc":2}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":1226147,"n":"Giuliano Simeone","gk":0,"pos":72,"st":1,"tc":1,"min":55,"as":0,"tk":3,"fc":2}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":1284429,"n":"Javier Guerra","gk":0,"pos":77,"st":1,"tc":0,"min":65,"as":0,"sh":1,"sot":0,"tk":0,"fw":5,"fc":2}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":1297989,"n":"Arnau Ortiz","gk":0,"pos":3,"st":0,"tc":0,"min":36,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":1}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":1311985,"n":"César Tárrega","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":1323897,"n":"Marc Pubill","gk":0,"pos":1,"st":0,"tc":0,"min":35,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":1338192,"n":"Pablo Barrios","gk":0,"pos":74,"st":1,"tc":1,"min":75,"as":0,"sh":1,"sot":0,"tk":7,"fc":2}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":1,"pid":1419969,"n":"Rodrigo Mendoza","gk":0,"pos":2,"st":0,"tc":0,"min":25,"as":0,"tk":1,"fc":0}
+{"mid":"4837446","d":"2026-05-02","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":0,"pid":1905203,"n":"Aaron Mayol","gk":0,"pos":2,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":177126,"n":"Jan Oblak","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":184533,"n":"Koke","gk":0,"pos":76,"st":1,"tc":0,"min":65,"as":0,"tk":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":254241,"n":"Stole Dimitrievski","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":1,"fc":0,"tk":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":288406,"n":"Alejandro Grimaldo","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fw":2,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":391058,"n":"José Gayà","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":3,"fw":1,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":586768,"n":"Guido Rodríguez","gk":0,"pos":75,"st":1,"tc":1,"min":90,"as":0,"tk":3,"fw":3,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":590494,"n":"Umar Sadiq","gk":0,"pos":115,"st":1,"tc":0,"min":65,"as":0,"sh":1,"sot":1,"off":1,"tk":3,"fw":1,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":602563,"n":"Marcos Llorente","gk":0,"pos":32,"st":1,"tc":0,"min":54,"as":0,"tk":2,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":609516,"n":"Robin Le Normand","gk":0,"pos":1,"st":0,"tc":0,"min":35,"as":0,"tk":2,"fw":2,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":638070,"n":"Luis Rioja","gk":0,"pos":71,"st":1,"tc":0,"min":75,"as":1,"tk":2,"fc":2}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":673356,"n":"Pablo Maffeo","gk":0,"pos":1,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":673689,"n":"Pepelu","gk":0,"pos":2,"st":0,"tc":0,"min":25,"as":0,"tk":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":704151,"n":"Arnaut Danjuma","gk":0,"pos":95,"st":1,"tc":0,"min":84,"as":0,"sh":2,"sot":2,"off":1,"tk":0,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":727897,"n":"Dávid Hancko","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":784246,"n":"Dani Raba","gk":0,"pos":2,"st":0,"tc":0,"min":6,"as":0,"tk":0,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":789066,"n":"Cristian Romero","gk":0,"pos":34,"st":1,"tc":0,"min":55,"as":0,"sh":1,"sot":0,"tk":3,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":800615,"n":"Filip Ugrinic","gk":0,"pos":73,"st":1,"tc":0,"min":75,"as":0,"tk":1,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":896402,"n":"José Copete","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":929838,"n":"Hugo Duro","gk":0,"pos":3,"st":0,"tc":1,"min":22,"as":0,"tk":0,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":939569,"n":"Jonathan David","gk":0,"pos":106,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":3}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":940976,"n":"Kang-In Lee","gk":0,"pos":104,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"tk":1,"fw":3,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":950199,"n":"Morten Hjulmand","gk":0,"pos":2,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1173678,"n":"Johnny Cardoso","gk":0,"pos":78,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":4}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1194892,"n":"Arnau Martínez","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fw":2,"fc":2}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1226147,"n":"Giuliano Simeone","gk":0,"pos":72,"st":1,"tc":1,"min":55,"as":0,"tk":3,"fc":2}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1284429,"n":"Javier Guerra","gk":0,"pos":77,"st":1,"tc":0,"min":65,"as":0,"sh":1,"sot":0,"tk":0,"fw":5,"fc":2}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1297989,"n":"Arnau Ortiz","gk":0,"pos":3,"st":0,"tc":0,"min":36,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":1}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1311985,"n":"César Tárrega","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":3,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1323897,"n":"Marc Pubill","gk":0,"pos":1,"st":0,"tc":0,"min":35,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1338192,"n":"Pablo Barrios","gk":0,"pos":74,"st":1,"tc":1,"min":75,"as":0,"sh":1,"sot":0,"tk":7,"fc":2}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Atlético Madrid","o":"Valencia","loc":1,"pid":1419969,"n":"Rodrigo Mendoza","gk":0,"pos":2,"st":0,"tc":0,"min":25,"as":0,"tk":1,"fc":0}
+{"mid":"5868161","d":"2026-12-13","lg":"primera","t":"Valencia","o":"Atlético Madrid","loc":0,"pid":1905203,"n":"Aaron Mayol","gk":0,"pos":2,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":80295,"n":"Yuri Berchiche","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":0,"tk":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":150565,"n":"Pierre-Emerick Aubameyang","gk":0,"pos":104,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":3,"tk":0,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":282462,"n":"Iñigo Ruiz de Galarreta","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"tk":3,"fw":2,"fc":2}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":411617,"n":"Aymeric Laporte","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":474589,"n":"José Giménez","gk":0,"pos":33,"st":1,"tc":1,"min":90,"as":0,"tk":2,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":493647,"n":"Adama Traoré","gk":0,"pos":3,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":574629,"n":"Alex Berenguer","gk":0,"pos":83,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":0,"tk":3,"fw":1,"fc":2}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":604105,"n":"Iñaki Williams","gk":0,"pos":115,"st":1,"tc":0,"min":77,"as":0,"sh":1,"sot":1,"tk":0,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":660625,"n":"Unai Simón","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":0,"fc":0,"tk":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":800891,"n":"Miguel Loureiro","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":1,"tk":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":950545,"n":"Oihan Sancet","gk":0,"pos":85,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":0,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":970566,"n":"Riki Rodríguez","gk":0,"pos":2,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":988178,"n":"Diego Villares","gk":0,"pos":2,"st":0,"tc":0,"min":18,"as":0,"tk":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1011117,"n":"Robert Navarro","gk":0,"pos":3,"st":0,"tc":0,"min":27,"as":0,"sh":1,"sot":0,"tk":3,"fw":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1037537,"n":"Jesús Areso","gk":0,"pos":32,"st":1,"tc":0,"min":63,"as":0,"off":1,"tk":0,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1050828,"n":"Mario Soriano","gk":0,"pos":73,"st":1,"tc":0,"min":72,"as":0,"sh":1,"sot":0,"tk":3,"fw":2,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1077977,"n":"Giacomo Quagliata","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1187702,"n":"Leo Román","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fc":0,"tk":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1191407,"n":"Aitor Paredes","gk":0,"pos":34,"st":1,"tc":1,"min":63,"as":0,"tk":0,"fc":2}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1202110,"n":"Nico Williams","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"tk":0,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1204447,"n":"Luismi Cruz","gk":0,"pos":2,"st":0,"tc":1,"min":23,"as":0,"tk":1,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1229176,"n":"Beñat Prados","gk":0,"pos":66,"st":1,"tc":0,"min":63,"as":0,"sh":2,"sot":0,"tk":2,"fw":1,"fc":2}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1256478,"n":"Adrià Altimira","gk":0,"pos":51,"st":1,"tc":0,"min":90,"as":0,"tk":5,"fw":2,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1319204,"n":"Yeremay Hernández","gk":0,"pos":3,"st":0,"tc":0,"min":17,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1368655,"n":"David Mella","gk":0,"pos":59,"st":1,"tc":0,"min":88,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1384883,"n":"Marc Casadó","gk":0,"pos":75,"st":1,"tc":0,"min":67,"as":0,"tk":3,"fw":3,"fc":2}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1425206,"n":"Maroan Sannadi","gk":0,"pos":3,"st":0,"tc":0,"min":13,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1425769,"n":"Alejandro Rego","gk":0,"pos":2,"st":0,"tc":0,"min":27,"as":0,"tk":2,"fc":2}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1425989,"n":"Lorenzo Amatucci","gk":0,"pos":77,"st":1,"tc":0,"min":88,"as":0,"tk":3,"fw":3,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Athletic Club","o":"Deportivo A Coruña","loc":0,"pid":1585726,"n":"Peio Canales","gk":0,"pos":2,"st":0,"tc":0,"min":27,"as":0,"tk":1,"fc":0}
+{"mid":"5868163","d":"2026-12-13","lg":"primera","t":"Deportivo A Coruña","o":"Athletic Club","loc":1,"pid":1690831,"n":"Bil Nsongo","gk":0,"pos":106,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":1,"off":1,"tk":1,"fw":2,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":178753,"n":"Nemanja Gudelj","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":464486,"n":"Enes Ünal","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":2,"fc":2}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":474673,"n":"Johan Mojica","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":1}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":581919,"n":"David Soria","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":3,"fc":0,"tk":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":616539,"n":"Alex Remiro","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":3,"fc":0,"tk":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":635772,"n":"Borja Mayoral","gk":0,"pos":3,"st":0,"tc":0,"min":10,"as":0,"tk":0,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":678234,"n":"Mikel Oyarzabal","gk":0,"pos":85,"st":1,"tc":0,"min":89,"as":0,"sh":3,"sot":1,"off":1,"tk":0,"fw":1,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":708890,"n":"Carlos Soler","gk":0,"pos":66,"st":1,"tc":1,"min":89,"as":0,"sh":5,"sot":3,"tk":2,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":730901,"n":"Yangel Herrera","gk":0,"pos":2,"st":0,"tc":0,"min":26,"as":0,"tk":0,"fw":2,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":848289,"n":"Takefusa Kubo","gk":0,"pos":83,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":956921,"n":"Abdelkabir Abqar","gk":0,"pos":1,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":959597,"n":"Luka Sučić","gk":0,"pos":2,"st":0,"tc":1,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":999159,"n":"Aihen Muñoz","gk":0,"pos":38,"st":1,"tc":1,"min":90,"as":0,"tk":3,"fw":1,"fc":1}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1097229,"n":"Orri Óskarsson","gk":0,"pos":115,"st":1,"tc":0,"min":90,"as":1,"sh":1,"sot":1,"tk":1,"fc":2}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1112072,"n":"Jon Pacheco","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1118199,"n":"Zaid Abner Romero","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":2}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1183650,"n":"Francho Serrano","gk":0,"pos":65,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":1}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1197039,"n":"Martín Satriano","gk":0,"pos":88,"st":1,"tc":1,"min":72,"as":0,"sh":1,"sot":0,"tk":6,"fw":1,"fc":3}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1202587,"n":"Ramón Terrats","gk":0,"pos":84,"st":1,"tc":0,"min":21,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1203946,"n":"Iván Azón","gk":0,"pos":82,"st":1,"tc":0,"min":80,"as":0,"sh":3,"sot":1,"tk":0,"fw":4,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1210647,"n":"Beñat Turrientes","gk":0,"pos":2,"st":0,"tc":0,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1249284,"n":"Jon Aramburu","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":2,"fc":1}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1293912,"n":"Pablo Marín","gk":0,"pos":3,"st":0,"tc":0,"min":26,"as":0,"tk":1,"fc":2}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1321605,"n":"Mario Martín","gk":0,"pos":86,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":1,"tk":0,"fc":2}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1323827,"n":"Jon Gorrotxategi","gk":0,"pos":64,"st":1,"tc":1,"min":64,"as":0,"tk":0,"fw":2,"fc":1}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1426170,"n":"Mamadou Sarr","gk":0,"pos":36,"st":1,"tc":1,"min":45,"as":0,"tk":0,"fw":1,"fc":2}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1430406,"n":"Andrés García","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fc":2}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1523234,"n":"Jon Martín","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fw":3,"fc":1}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1637438,"n":"Alberto Risco","gk":0,"pos":2,"st":0,"tc":0,"min":18,"as":0,"tk":0,"fc":0}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Getafe","o":"Real Sociedad","loc":0,"pid":1676086,"n":"Davinchi","gk":0,"pos":1,"st":0,"tc":1,"min":67,"as":0,"sh":3,"sot":1,"off":1,"tk":3,"fw":1,"fc":4}
+{"mid":"5868169","d":"2026-12-13","lg":"primera","t":"Real Sociedad","o":"Getafe","loc":1,"pid":1724551,"n":"Job Ochieng","gk":0,"pos":87,"st":1,"tc":0,"min":64,"as":0,"sh":1,"sot":0,"tk":2,"fw":3,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":170323,"n":"Thibaut Courtois","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":0,"fc":0,"tk":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":251269,"n":"Ante Budimir","gk":0,"pos":104,"st":1,"tc":0,"min":73,"as":0,"sh":2,"sot":0,"tk":0,"fw":1,"fc":2}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":276738,"n":"Antonio Rüdiger","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":0,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":303879,"n":"Lucas Torró","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":3,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":488139,"n":"Bernardo Silva","gk":0,"pos":64,"st":1,"tc":0,"min":80,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":488718,"n":"Diego Rico","gk":0,"pos":59,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":1,"fc":4}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":623537,"n":"Ferland Mendy","gk":0,"pos":1,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":683762,"n":"Sergio Herrera","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":5,"fc":0,"tk":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":696263,"n":"Romain Del Castillo","gk":0,"pos":3,"st":0,"tc":0,"min":32,"as":0,"tk":0,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":701154,"n":"Kylian Mbappé","gk":0,"pos":115,"st":1,"tc":0,"min":78,"as":0,"sh":3,"sot":2,"off":1,"tk":0,"fw":2,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":743533,"n":"Federico Valverde","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":2,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":750027,"n":"Brahim Díaz","gk":0,"pos":3,"st":0,"tc":0,"min":12,"as":0,"tk":0,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":763970,"n":"Valentin Rosier","gk":0,"pos":51,"st":1,"tc":1,"min":45,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":3}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":814663,"n":"Alejandro Catena","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":846033,"n":"Vinícius Júnior","gk":0,"pos":87,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":2,"tk":1,"fw":2,"fc":2}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":921825,"n":"Jon Moncayola","gk":0,"pos":73,"st":1,"tc":0,"min":58,"as":0,"tk":1,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1015185,"n":"Eduardo Camavinga","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":4,"fw":3,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1054786,"n":"Aimar Oroz","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":2,"fc":2}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1077894,"n":"Jude Bellingham","gk":0,"pos":85,"st":1,"tc":0,"min":79,"as":2,"sh":2,"sot":0,"tk":0,"fw":5,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1094778,"n":"Raúl García","gk":0,"pos":3,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1098365,"n":"Jorge Herrando","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":2}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1169596,"n":"Raúl Moro","gk":0,"pos":106,"st":1,"tc":1,"min":82,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1187734,"n":"Flavien Boyomo","gk":0,"pos":33,"st":1,"tc":0,"min":73,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1190025,"n":"Álvaro Carreras","gk":0,"pos":38,"st":1,"tc":1,"min":82,"as":0,"tk":0,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1242139,"n":"Jonathan Dubasin","gk":0,"pos":3,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1253890,"n":"Arda Güler","gk":0,"pos":83,"st":1,"tc":0,"min":79,"as":1,"sh":8,"sot":3,"tk":0,"fw":3,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1367619,"n":"Dean Huijsen","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":3}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1406729,"n":"Endrick","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"sh":1,"sot":0,"tk":0,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1603025,"n":"Rockson Yeboah","gk":0,"pos":1,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1610744,"n":"Carlos Espí","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"sh":3,"sot":1,"tk":0,"fc":0}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Osasuna","o":"Real Madrid","loc":0,"pid":1614872,"n":"Iñigo Arguibide","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":0,"fw":3,"fc":1}
+{"mid":"5868168","d":"2026-12-13","lg":"primera","t":"Real Madrid","o":"Osasuna","loc":1,"pid":1796908,"n":"Thiago Pitarch","gk":0,"pos":2,"st":0,"tc":0,"min":10,"as":0,"tk":2,"fc":0}
