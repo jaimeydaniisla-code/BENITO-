@@ -337,7 +337,7 @@ function avisosHoy() {
   };
   var h = '<section class="card" id="avisos"><h2><span class="tag">🔔 Avisos de hoy</span> picks guardados al avisar</h2>';
   L.forEach(function (x) {
-    var a = x.e.aviso, S = a.sel, pk = S ? S[0] : a.pick, vl = S ? null : a.val;
+    var a = x.e.aviso, S = a.sel ? a.sel.filter(function (s) { return mercadoVisible(x.z[0], s.cat, s.lab); }) : a.sel, pk = S ? S[0] : a.pick, vl = S ? null : a.val;
     h += '<div class="leg' + (vl || (S && S.length) ? ' oro' : '') + '"><b>' + (pk ? pct(pk.p) : S ? 'NO BET' : '—') + '</b><span>' + esc(x.z[2]) + ' – ' + esc(x.z[3]) + (x.e.e ? ' ' + insignia({ lg: x.z[0], d: x.z[1], h: x.z[2], a: x.z[3] }) : '') +
       '<em>' + (NL[x.z[0]] || '') + ' · ' + esc(x.t) + ' · aviso ' + esc(a.t) + ' · ' + (a.conf ? 'alineaciones confirmadas' : '⚠ alineaciones no oficiales') + '</em>' +
       (S ? (S.length ? S.map(function (s) { return '<em>✅ <b>' + esc(s.lab) + '</b> · ' + pct(s.p) + ' · bwin ' + num(s.o) + ' · valor +' + Math.round(s.ev * 100) + ' %' + (s.cat === 'jug' ? '' : res(x, s)) + '</em>'; }).join('') : '<em>🚫 Ningún pick pasa los filtros: no apostar</em>') :
@@ -392,11 +392,21 @@ function cuota(i, s) {
   if (bw > 1) return { o: bw, est: false };
   return { o: Math.max(1.01, Math.round(MARGEN / s[2] * 100) / 100), est: true };
 }
+// Filtro de publicación (17/12): ligas españolas → todos los mercados (también jugadores); resto de ligas y competiciones
+// (Premier, Serie A, Champions, Europa…) → solo córners, tarjetas y victoria ("Gana …"), sin jugadores.
+// Solo decide lo que se muestra: los cálculos, el registro de picks y el rendimiento siguen igual por detrás.
+var LIGAS_ES = { primera: 1, segunda: 1 };
+function mercadoVisible(lg, cat, lab) {
+  if (LIGAS_ES[lg]) return true;
+  if (cat === 'cor' || cat === 'tar') return true;
+  return cat === 'res' && /^Gana /.test(lab);
+}
 function todas() {
   var out = [];
   DATA.forEach(function (m, i) {
     m.s.forEach(function (s) {
       if (st.cat !== 'todo' && s[1] !== st.cat) return;
+      if (!mercadoVisible(m.lg, s[1], s[0])) return;
       var c = cuota(i, s);
       out.push({ i: i, lab: s[0], cat: s[1], p: s[2], f: s[3], o: c.o, est: c.est });
     });
@@ -527,7 +537,7 @@ var NOMJ = { sh: 'disparos', sot: 'disparos a puerta', fc: 'faltas cometidas', t
 function selJugadores() {
   var ahora = Date.now(), L = [];
   DATA.forEach(function (D, i) {
-    if (!D.jp || !D.jp.length || insignia(D)) return;
+    if (!D.jp || !D.jp.length || insignia(D) || !LIGAS_ES[D.lg]) return;   // jugadores solo en ligas españolas
     var ko = koDe(D).getTime(); if (ko < ahora || ko > ahora + SEL.horas * 3600e3) return;
     D.jp.forEach(function (j) { L.push({ i: i, lab: j.lab, cat: 'jug', p: j.p, o: +st.odds[key(i, j.lab)] || j.o, est: false, f: 1, ev: 0, fi: j.fi, j: j }); });
   });
@@ -756,8 +766,8 @@ function render() {
   // partidos
   var m = '';
   DATA.forEach(function (d, i) {
-    var sel = d.s.filter(function (s) { return st.cat === 'todo' || s[1] === st.cat; }).slice(0, 12);
-    m += '<article class="match' + (st.open === i ? ' open' : '') + '"><button class="mh" data-open="' + i + '"><span class="teams">' + esc(d.h) + ' <i>–</i> ' + esc(d.a) + (function () { var b = null; d.s.forEach(function (q) { var c = cuota(i, q), ev = oroEv({ i: i, lab: q[0], cat: q[1], p: q[2], o: c.o, est: c.est }); if (ev && (!b || ev > b.ev)) b = { lab: q[0], ev: ev, o: c.o }; }); return b ? ' <span class="joya">💎 ' + esc(b.lab) + ' · ' + num(b.o) + ' · +' + Math.round(b.ev * 100) + ' %</span>' : ''; })() + '</span><span class="when">' + insignia(d) + cuando(d) + '</span></button>';
+    var sel = d.s.filter(function (s) { return (st.cat === 'todo' || s[1] === st.cat) && mercadoVisible(d.lg, s[1], s[0]); }).slice(0, 12);
+    m += '<article class="match' + (st.open === i ? ' open' : '') + '"><button class="mh" data-open="' + i + '"><span class="teams">' + esc(d.h) + ' <i>–</i> ' + esc(d.a) + (function () { var b = null; d.s.forEach(function (q) { if (!mercadoVisible(d.lg, q[1], q[0])) return; var c = cuota(i, q), ev = oroEv({ i: i, lab: q[0], cat: q[1], p: q[2], o: c.o, est: c.est }); if (ev && (!b || ev > b.ev)) b = { lab: q[0], ev: ev, o: c.o }; }); return b ? ' <span class="joya">💎 ' + esc(b.lab) + ' · ' + num(b.o) + ' · +' + Math.round(b.ev * 100) + ' %</span>' : ''; })() + '</span><span class="when">' + insignia(d) + cuando(d) + '</span></button>';
     if (st.open === i) {
       var vv = vivo(d) || {};
       if (vv.aviso && vv.aviso.sel) m += '<p class="nota">🔔 Aviso de las ' + esc(vv.aviso.t) + ': ' + (vv.aviso.sel.length ? vv.aviso.sel.map(function (s) { return '✅ <b>' + esc(s.lab) + '</b> ' + pct(s.p) + ' · bwin ' + num(s.o) + ' · +' + Math.round(s.ev * 100) + ' %'; }).join(' · ') : '🚫 NO BET (ningún pick pasa los filtros)') + '</p>';

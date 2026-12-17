@@ -175,12 +175,24 @@ SIN_CIERRE = {'bundesliga', 'portugal', 'belgica'}
 SEL_OK = {'primera': ('cor', 'tar'), 'premier': ('cor', 'tar'), 'seriea': ('cor', 'tar'), 'segunda': ('cor',), 'portugal': ('cor', 'tar'), 'bundesliga': ('tar',), 'belgica': ('tar',)}
 
 
+LIGAS_ES = {'primera', 'segunda'}
+
+
+def visible(liga, cat, lab):
+    """Filtro de publicación (17/12): ligas españolas, todos los mercados; resto, solo córners, tarjetas y victoria ('Gana …'),
+    sin jugadores. No cambia ningún cálculo: solo lo que sale en el aviso."""
+    if liga in LIGAS_ES: return True
+    if cat in ('cor', 'tar'): return True
+    return cat == 'res' and lab.startswith('Gana ')
+
+
 def sel_partido(liga, m):
     """Picks del partido que pasan los filtros: cuota bwin 1,31-1,65 y valor +3 % a +20 % frente a Pinnacle (o modelo+mercado en
     córners/tarjetas validados por liga); y picks de jugador (titular, 1,40-1,60, valor ≥ +5 %). Lista vacía = NO BET."""
     bw, pj, out = m.get('bw') or {}, m.get('pj') or {}, []
     best = None
     for lab, cat, p, *_ in m.get('s') or []:
+        if not visible(liga, cat, lab): continue   # filtro de publicación 17/12
         o = bw.get(lab)
         if not o or not (1.31 <= o <= 1.65): continue   # cambio 08/12 (antes 1,40-1,60)
         if pj.get(lab): ref, fi = pj[lab], 2
@@ -191,7 +203,7 @@ def sel_partido(liga, m):
         if 0.03 <= ev <= 0.20 and (best is None or (fi, ref) > (best['fi'], best['p'])):   # el más probable
             best = {'lab': lab, 'p': round(ref, 3), 'o': o, 'ev': round(ev, 3), 'cat': cat, 'fi': fi}
     if best: out.append(best)
-    jp = [j for j in (m.get('jp') or []) if 1.31 <= j['o'] <= 1.65 and j['o'] * j['p'] - 1 >= 0.05]
+    jp = [j for j in (m.get('jp') or []) if liga in LIGAS_ES and 1.31 <= j['o'] <= 1.65 and j['o'] * j['p'] - 1 >= 0.05]
     if jp:
         j = max(jp, key=lambda j: j['o'] * j['p']); out.append({'lab': j['lab'], 'p': j['p'], 'o': j['o'], 'ev': round(j['o'] * j['p'] - 1, 3), 'cat': 'jug', 'fi': 1})
     return out
