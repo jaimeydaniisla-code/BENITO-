@@ -12664,3 +12664,99 @@
 {"mid":"5749784","d":"2026-12-14","lg":"seriea","t":"Juventus","o":"Monza","loc":1,"pid":1669628,"n":"Jeff Ekhator","gk":0,"pos":3,"st":0,"tc":0,"min":4,"as":0,"tk":0,"fc":0}
 {"mid":"5749784","d":"2026-12-14","lg":"seriea","t":"Monza","o":"Juventus","loc":0,"pid":1676901,"n":"Eddy Kouadio","gk":0,"pos":33,"st":1,"tc":0,"min":84,"as":0,"tk":2,"fc":0}
 {"mid":"5749784","d":"2026-12-14","lg":"seriea","t":"Juventus","o":"Monza","loc":1,"pid":1684401,"n":"Kerim Alajbegović","gk":0,"pos":86,"st":1,"tc":1,"min":75,"as":0,"sh":2,"sot":0,"off":1,"tk":1,"fw":2,"fc":1}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":182917,"n":"David de Gea","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fc":0,"tk":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":215242,"n":"Leonardo Spinazzola","gk":0,"pos":68,"st":1,"tc":0,"min":58,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":308517,"n":"Stanislav Lobotka","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":1,"fc":2}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":414906,"n":"Giovanni Di Lorenzo","gk":0,"pos":62,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":2,"fw":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":415539,"n":"Matteo Politano","gk":0,"pos":2,"st":0,"tc":0,"min":46,"as":0,"sh":2,"sot":1,"off":1,"tk":1,"fc":1}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":543021,"n":"Vanja Milinković-Savić","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":5,"fc":0,"tk":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":612863,"n":"Frank Anguissa","gk":0,"pos":64,"st":1,"tc":0,"min":81,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":750734,"n":"Dodô","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":843099,"n":"Scott McTominay","gk":0,"pos":2,"st":0,"tc":1,"min":45,"as":0,"sh":3,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":875133,"n":"Pote","gk":0,"pos":3,"st":0,"tc":0,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":942549,"n":"Billy Gilmour","gk":0,"pos":2,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":950596,"n":"Marco Brescianini","gk":0,"pos":73,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":951712,"n":"Nicolò Fagioli","gk":0,"pos":75,"st":1,"tc":0,"min":76,"as":0,"tk":3,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":955376,"n":"Benoît Badiashile","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":958421,"n":"João Mário","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1079485,"n":"Beto","gk":0,"pos":105,"st":1,"tc":1,"min":76,"as":1,"sh":3,"sot":2,"off":1,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1107286,"n":"Wilfried Gnonto","gk":0,"pos":103,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":1,"tk":2,"fw":1,"fc":2}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1199272,"n":"Rasmus Højlund","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"sh":3,"sot":1,"tk":0,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1203661,"n":"Radu Drăgușin","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1212630,"n":"Lorenzo Lucca","gk":0,"pos":105,"st":1,"tc":0,"min":45,"as":0,"tk":2,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1224237,"n":"Mateo Pellegrino","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"sh":2,"sot":0,"tk":0,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1246009,"n":"Cher Ndour","gk":0,"pos":2,"st":0,"tc":0,"min":26,"as":0,"tk":2,"fc":1}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1313884,"n":"Rafa Marín","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1355552,"n":"Alisson Santos","gk":0,"pos":86,"st":1,"tc":0,"min":90,"as":0,"sh":7,"sot":3,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1355574,"n":"Giovane Nascimento","gk":0,"pos":84,"st":1,"tc":0,"min":44,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1403328,"n":"Costantino Favasuli","gk":0,"pos":2,"st":0,"tc":0,"min":32,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1428426,"n":"Arthur Atta","gk":0,"pos":77,"st":1,"tc":0,"min":64,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1501917,"n":"Viery","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1526689,"n":"Álex Jiménez","gk":0,"pos":38,"st":1,"tc":0,"min":89,"as":0,"sh":5,"sot":1,"tk":3,"fw":2,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1529148,"n":"Luca Marianucci","gk":0,"pos":33,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1607014,"n":"Alieu Njie","gk":0,"pos":107,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803060","d":"2025-09-13","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1666494,"n":"Christ Inao Oulaï","gk":0,"pos":2,"st":0,"tc":0,"min":14,"as":0,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":182917,"n":"David de Gea","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fc":0,"tk":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":215242,"n":"Leonardo Spinazzola","gk":0,"pos":68,"st":1,"tc":0,"min":58,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":308517,"n":"Stanislav Lobotka","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":1,"fc":2}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":414906,"n":"Giovanni Di Lorenzo","gk":0,"pos":62,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":2,"fw":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":415539,"n":"Matteo Politano","gk":0,"pos":2,"st":0,"tc":0,"min":46,"as":0,"sh":2,"sot":1,"off":1,"tk":1,"fc":1}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":543021,"n":"Vanja Milinković-Savić","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":5,"fc":0,"tk":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":612863,"n":"Frank Anguissa","gk":0,"pos":64,"st":1,"tc":0,"min":81,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":750734,"n":"Dodô","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":843099,"n":"Scott McTominay","gk":0,"pos":2,"st":0,"tc":1,"min":45,"as":0,"sh":3,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":875133,"n":"Pote","gk":0,"pos":3,"st":0,"tc":0,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":942549,"n":"Billy Gilmour","gk":0,"pos":2,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":950596,"n":"Marco Brescianini","gk":0,"pos":73,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":951712,"n":"Nicolò Fagioli","gk":0,"pos":75,"st":1,"tc":0,"min":76,"as":0,"tk":3,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":955376,"n":"Benoît Badiashile","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":958421,"n":"João Mário","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1079485,"n":"Beto","gk":0,"pos":105,"st":1,"tc":1,"min":76,"as":1,"sh":3,"sot":2,"off":1,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1107286,"n":"Wilfried Gnonto","gk":0,"pos":103,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":1,"tk":2,"fw":1,"fc":2}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":1199272,"n":"Rasmus Højlund","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"sh":3,"sot":1,"tk":0,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1203661,"n":"Radu Drăgușin","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":1212630,"n":"Lorenzo Lucca","gk":0,"pos":105,"st":1,"tc":0,"min":45,"as":0,"tk":2,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1224237,"n":"Mateo Pellegrino","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"sh":2,"sot":0,"tk":0,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1246009,"n":"Cher Ndour","gk":0,"pos":2,"st":0,"tc":0,"min":26,"as":0,"tk":2,"fc":1}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":1313884,"n":"Rafa Marín","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":1355552,"n":"Alisson Santos","gk":0,"pos":86,"st":1,"tc":0,"min":90,"as":0,"sh":7,"sot":3,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":1355574,"n":"Giovane Nascimento","gk":0,"pos":84,"st":1,"tc":0,"min":44,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":1403328,"n":"Costantino Favasuli","gk":0,"pos":2,"st":0,"tc":0,"min":32,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1428426,"n":"Arthur Atta","gk":0,"pos":77,"st":1,"tc":0,"min":64,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1501917,"n":"Viery","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1526689,"n":"Álex Jiménez","gk":0,"pos":38,"st":1,"tc":0,"min":89,"as":0,"sh":5,"sot":1,"tk":3,"fw":2,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":1,"pid":1529148,"n":"Luca Marianucci","gk":0,"pos":33,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1607014,"n":"Alieu Njie","gk":0,"pos":107,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803263","d":"2026-01-31","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":0,"pid":1666494,"n":"Christ Inao Oulaï","gk":0,"pos":2,"st":0,"tc":0,"min":14,"as":0,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":182917,"n":"David de Gea","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fc":0,"tk":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":215242,"n":"Leonardo Spinazzola","gk":0,"pos":68,"st":1,"tc":0,"min":58,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":308517,"n":"Stanislav Lobotka","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":1,"fc":2}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":414906,"n":"Giovanni Di Lorenzo","gk":0,"pos":62,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":2,"fw":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":415539,"n":"Matteo Politano","gk":0,"pos":2,"st":0,"tc":0,"min":46,"as":0,"sh":2,"sot":1,"off":1,"tk":1,"fc":1}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":543021,"n":"Vanja Milinković-Savić","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":5,"fc":0,"tk":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":612863,"n":"Frank Anguissa","gk":0,"pos":64,"st":1,"tc":0,"min":81,"as":0,"tk":1,"fw":1,"fc":1}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":750734,"n":"Dodô","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":843099,"n":"Scott McTominay","gk":0,"pos":2,"st":0,"tc":1,"min":45,"as":0,"sh":3,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":875133,"n":"Pote","gk":0,"pos":3,"st":0,"tc":0,"min":1,"as":0,"tk":0,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":942549,"n":"Billy Gilmour","gk":0,"pos":2,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":950596,"n":"Marco Brescianini","gk":0,"pos":73,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":951712,"n":"Nicolò Fagioli","gk":0,"pos":75,"st":1,"tc":0,"min":76,"as":0,"tk":3,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":955376,"n":"Benoît Badiashile","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":958421,"n":"João Mário","gk":0,"pos":1,"st":0,"tc":0,"min":45,"as":0,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1079485,"n":"Beto","gk":0,"pos":105,"st":1,"tc":1,"min":76,"as":1,"sh":3,"sot":2,"off":1,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1107286,"n":"Wilfried Gnonto","gk":0,"pos":103,"st":1,"tc":0,"min":90,"as":0,"sh":4,"sot":1,"tk":2,"fw":1,"fc":2}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1199272,"n":"Rasmus Højlund","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"sh":3,"sot":1,"tk":0,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1203661,"n":"Radu Drăgușin","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1212630,"n":"Lorenzo Lucca","gk":0,"pos":105,"st":1,"tc":0,"min":45,"as":0,"tk":2,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1224237,"n":"Mateo Pellegrino","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"sh":2,"sot":0,"tk":0,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1246009,"n":"Cher Ndour","gk":0,"pos":2,"st":0,"tc":0,"min":26,"as":0,"tk":2,"fc":1}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1313884,"n":"Rafa Marín","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1355552,"n":"Alisson Santos","gk":0,"pos":86,"st":1,"tc":0,"min":90,"as":0,"sh":7,"sot":3,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1355574,"n":"Giovane Nascimento","gk":0,"pos":84,"st":1,"tc":0,"min":44,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1403328,"n":"Costantino Favasuli","gk":0,"pos":2,"st":0,"tc":0,"min":32,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1428426,"n":"Arthur Atta","gk":0,"pos":77,"st":1,"tc":0,"min":64,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1501917,"n":"Viery","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1526689,"n":"Álex Jiménez","gk":0,"pos":38,"st":1,"tc":0,"min":89,"as":0,"sh":5,"sot":1,"tk":3,"fw":2,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Fiorentina","o":"Napoli","loc":1,"pid":1529148,"n":"Luca Marianucci","gk":0,"pos":33,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1607014,"n":"Alieu Njie","gk":0,"pos":107,"st":1,"tc":0,"min":45,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"5749683","d":"2026-09-20","lg":"seriea","t":"Napoli","o":"Fiorentina","loc":0,"pid":1666494,"n":"Christ Inao Oulaï","gk":0,"pos":2,"st":0,"tc":0,"min":14,"as":0,"tk":1,"fc":0}
