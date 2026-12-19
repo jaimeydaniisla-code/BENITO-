@@ -906,3 +906,5 @@
 {"t":"2026-12-19T15:29+01:00","liga":"bundesliga","d":"2026-12-19","h":"Mainz","a":"FC Koln","lab":"Phillipp Mwene: 1 o más disparos","jug":"Phillipp Mwene","st":"sh","k":1,"p":0.772,"o":1.49,"ev":0.15}
 {"t":"2026-12-19T15:29+01:00","liga":"bundesliga","d":"2026-12-19","h":"Mainz","a":"FC Koln","lab":"Mikey Moore: 1 o más disparos a puerta","jug":"Mikey Moore","st":"sot","k":1,"p":0.657,"o":1.65,"ev":0.084}
 {"t":"2026-12-19T15:29+01:00","liga":"belgica","d":"2026-12-19","h":"Beveren","a":"Mechelen","lab":"Thérence Koudou: 1 o más disparos","jug":"Thérence Koudou","st":"sh","k":1,"p":0.747,"o":1.41,"ev":0.053}
+{"t":"2026-12-19T15:35+01:00","liga":"premier","d":"2026-12-19","h":"Man City","a":"Hull","lab":"Abdukodir Khusanov: 2 o más entradas","jug":"Abdukodir Khusanov","st":"tk","k":2,"p":0.672,"o":1.57,"ev":0.055}
+{"t":"2026-12-19T15:35+01:00","liga":"belgica","d":"2026-12-19","h":"Beveren","a":"Mechelen","lab":"Thérence Koudou: 1 o más disparos","jug":"Thérence Koudou","st":"sh","k":1,"p":0.747,"o":1.41,"ev":0.053}
