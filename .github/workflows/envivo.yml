@@ -10,6 +10,7 @@ on:
         default: 'no'
 permissions:
   contents: write
+  actions: write      # para relanzarse a sí mismo (19/12: GitHub se saltó los cron toda una mañana)
 concurrency:
   group: envivo
   cancel-in-progress: false
@@ -29,19 +30,29 @@ jobs:
           GIST_ID: ${{ secrets.GIST_ID }}
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           PRUEBA: ${{ github.event.inputs.prueba == 'si' && '1' || '' }}
           DIFERIR_AVISOS: '1'
         run: |
           git config user.name "robot-benitooo"
           git config user.email "actions@users.noreply.github.com"
           export PRUEBA_AVISO="$PRUEBA"
-          for i in $(seq 1 62); do
+          inicio=$(date +%s); relanzar=0
+          while true; do
             git pull -q --rebase origin main || { git rebase --abort 2>/dev/null; git fetch -q origin main; git reset -q --hard origin/main; }
             rc=0; python modelo_cuotas/envivo.py || rc=$?
             if [ $rc -ne 3 ]; then python modelo_jugadores/picks.py --horas 1.5 || echo 'AVISO picks de jugadores'; fi
             export PRUEBA_AVISO=""
             bash .github/scripts/publicar_envivo.sh || echo "AVISO: no se pudo publicar en esta vuelta"
             python modelo_cuotas/enviar_pendientes.py || echo "AVISO: envío de avisos pendientes"
-            if [ $rc -eq 3 ]; then echo "Sin partidos cerca: fin de la vigilancia"; break; fi
-            sleep 260
+            espera=260
+            if [ $rc -eq 3 ]; then
+              q=$(python modelo_cuotas/quedan_partidos.py || echo 99999)
+              if [ "$q" -gt 1080 ]; then echo "Sin partidos en las próximas 18 h: fin de la vigilancia"; break; fi
+              if [ "$q" -gt 60 ]; then espera=1200; fi   # sin partidos cerca: mira cada 20 min, sin depender del cron
+              echo "Próximo partido en $q min"
+            fi
+            if [ $(( $(date +%s) - inicio )) -gt 18600 ]; then relanzar=1; echo "Fin del turno (~5 h): se relanza"; break; fi
+            sleep $espera
           done
+          if [ $relanzar -eq 1 ]; then gh workflow run envivo.yml --ref main || echo "AVISO: no se pudo relanzar"; fi

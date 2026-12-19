@@ -5,6 +5,7 @@ on:
   workflow_dispatch:           # botón "Run workflow" para lanzarlo a mano
 permissions:
   contents: write
+  actions: write      # vigilante: arranca el directo si GitHub no lo ha lanzado
 concurrency:
   group: actualizar
   cancel-in-progress: false
@@ -14,6 +15,15 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
+      - name: Vigilante del directo (si hay partido en menos de 3 h y el directo no está en marcha, lo arranca)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          q=$(python3 modelo_cuotas/quedan_partidos.py || echo 99999); echo "Próximo partido en $q min"
+          if [ "$q" -le 180 ]; then
+            n=$(gh run list -w envivo.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length' || echo 1)
+            if [ "$n" = "0" ]; then gh workflow run envivo.yml --ref main && echo "Directo arrancado por el vigilante"; else echo "El directo ya está en marcha"; fi
+          fi
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
