@@ -59,7 +59,7 @@ def main():
                 break
     json.dump(hechos, open(RES, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     def acum(): return {'n': 0, 'ok': 0, 'p': 0.0, 'nc': 0, 'ben': 0.0}
-    cat, liga, franja, top, oro, sel, sel_nuevo = {}, {}, {}, acum(), acum(), acum(), acum()
+    cat, liga, franja, top, oro, sel, sel_nuevo, casi = {}, {}, {}, acum(), acum(), acum(), acum(), acum()
     SEL_DESDE = '2026-12-08'
     SEL_OK = {'primera': ('cor', 'tar'), 'premier': ('cor', 'tar'), 'seriea': ('cor', 'tar'), 'segunda': ('cor',), 'portugal': ('cor', 'tar'), 'bundesliga': ('tar',), 'belgica': ('tar',)}   # mercados del modelo propio que baten a la media en el backtest   # desde aquí la Selección se mide sin haber elegido el filtro con estos datos
     def suma(o, z):
@@ -75,18 +75,20 @@ def main():
             if len(z) > 6 and z[6]: suma(oro, z)
         # Selección Benitooo (misma regla que la app): cuota bwin 1,40-1,60, valor +3 % a +20 % frente a Pinnacle
         # (o modelo+mercado en córners/tarjetas de ligas con backtest); el mejor de cada partido
-        cs = []
+        cs, cz = [], []
         for z in L:
             if z[4] == 'N' or not z[3] or not (1.31 <= z[3] <= 1.65): continue
             if z[1] in ('cor', 'tar') and (z[1] not in SEL_OK.get(lg, ())) and not (len(z) > 7 and z[7]): continue
             pr = z[7] if len(z) > 7 and z[7] else z[2]; e_ = z[3] * pr - 1
             if 0.03 <= e_ <= 0.20: cs.append((pr, z))   # el más probable del partido
+            elif 0.025 <= e_ < 0.03: cz.append((pr, z))   # casi pick (19/12): solo se mide, no se apuesta
         if cs:
             z = max(cs, key=lambda t: t[0])[1]; suma(sel, z)
             if k.split('|')[1] >= SEL_DESDE: suma(sel_nuevo, z)
+        elif cz: suma(casi, max(cz, key=lambda t: t[0])[1])
     fmt = lambda o: {'n': o['n'], 'acierto': round(o['ok'] / o['n'], 3) if o['n'] else None, 'p_media': round(o['p'] / o['n'], 3) if o['n'] else None,
                      'n_cuota': o['nc'], 'roi': round(o['ben'] / o['nc'], 3) if o['nc'] else None}
-    out = {'act': dt.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Madrid')).strftime('%d/%m %H:%M'), 'partidos': len(hechos), 'pendientes': len(picks) - len(hechos), 'top': fmt(top), 'oro': fmt(oro), 'sel': fmt(sel), 'sel_nuevo': fmt(sel_nuevo),
+    out = {'act': dt.datetime.now(__import__('zoneinfo').ZoneInfo('Europe/Madrid')).strftime('%d/%m %H:%M'), 'partidos': len(hechos), 'pendientes': len(picks) - len(hechos), 'top': fmt(top), 'oro': fmt(oro), 'sel': fmt(sel), 'sel_nuevo': fmt(sel_nuevo), 'casi': fmt(casi),
            'cat': {k: fmt(v) for k, v in cat.items()}, 'liga': {k: fmt(v) for k, v in liga.items()}, 'franja': {k: fmt(v) for k, v in sorted(franja.items())}}
     # Picks de jugadores: se resuelven con el historial de FotMob (modelo_jugadores/datos), último registro de cada pick antes del partido
     try:

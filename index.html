@@ -284,6 +284,7 @@ function rendCard() {
   if (REND.top && REND.top.n) h += fila('Pick del aviso', REND.top);
   if (REND.oro && REND.oro.n) h += fila('💎 Dorados', REND.oro);
   if (REND.sel_nuevo && REND.sel_nuevo.n) h += fila('Selección Benitooo (desde 8/12)', REND.sel_nuevo);
+  if (REND.casi && REND.casi.n) h += fila('🔍 Casi picks, valor +2,5 a +3 % (no apostados)', REND.casi);
   if (REND.sel && REND.sel.n) h += fila('Selección Benitooo (histórico)', REND.sel);
   if (REND.jug && REND.jug.n) h += fila('Picks de jugadores', REND.jug);
   h += '<p class="hint" style="margin:8px 0 2px"><b>¿Acierta lo que dice? (por probabilidad)</b></p>';
@@ -501,7 +502,7 @@ function valor(all) {
 // Si no hay: combinada de 2 picks muy probables (≥ 80 % cada uno, partidos distintos) que sume 1,40-1,60 y con valor ≥ 0. Si no: NO BET.
 // Mercados del modelo propio que baten a la media de la liga en el backtest sin mirar el futuro (resto: no se recomiendan)
 var SEL_OK = { primera: ['cor', 'tar'], premier: ['cor', 'tar'], seriea: ['cor', 'tar'], segunda: ['cor'], portugal: ['cor', 'tar'], bundesliga: ['tar'], belgica: ['tar'] };
-var SEL = { omin: 1.31, omax: 1.65, dmin: 1.10, dmax: 1.30, evmin: 0.03, evmax: 0.20, max: 3, horas: 48 };   // cambio 08/12 (antes 1,40-1,60)
+var SEL = { casi: 0.025, omin: 1.31, omax: 1.65, dmin: 1.10, dmax: 1.30, evmin: 0.03, evmax: 0.20, max: 3, horas: 48 };   // cambio 08/12 (antes 1,40-1,60)
 function refSel(x) {   // probabilidad de referencia y fiabilidad; null = sin datos suficientes para recomendar
   var D = DATA[x.i] || {}, lg = D.lg || st.liga;
   if (D.pj && D.pj[x.lab]) return { p: D.pj[x.lab], fi: 'alta', fuente: 'Pinnacle sin margen' };
@@ -513,7 +514,7 @@ function koDe(m) { return new Date(m.d + 'T' + (m.t || '23:59') + ':00'); }
 function seleccion(all) {
   // Individual: cuota bwin 1,31-1,65, valor +3 % a +20 %, el más probable de cada partido (máx. 3).
   // Doble: dos picks de 1,10-1,30 con valor ≥ 0 %, de partidos distintos del mismo día, cuota total 1,40-1,70.
-  var ahora = Date.now(), cand = {}, bajos = {};
+  var ahora = Date.now(), cand = {}, bajos = {}, casi = {};
   all.forEach(function (x) {
     var D = DATA[x.i]; if (!D || x.est || !(x.o > 1)) return;
     var ko = koDe(D).getTime(); if (ko < ahora || ko > ahora + SEL.horas * 3600e3) return;
@@ -521,6 +522,7 @@ function seleccion(all) {
     var r = refSel(x); if (!r) return;
     var ev = x.o * r.p - 1, y = { i: x.i, lab: x.lab, cat: x.cat, p: r.p, o: x.o, est: false, f: x.f, ev: ev, fi: r.fi, fuente: r.fuente };
     if (x.o >= SEL.omin && x.o <= SEL.omax && ev >= SEL.evmin && ev <= SEL.evmax) { if (!cand[x.i] || r.p > cand[x.i].p) cand[x.i] = y; }
+    if (x.o >= SEL.omin && x.o <= SEL.omax && ev >= SEL.casi && ev < SEL.evmin) { if (!casi[x.i] || r.p > casi[x.i].p) casi[x.i] = y; }   // casi pick: solo se observa (19/12)
     if (x.o >= SEL.dmin && x.o <= SEL.dmax && ev >= 0 && ev <= SEL.evmax) { if (!bajos[x.i] || r.p > bajos[x.i].p) bajos[x.i] = y; }
   });
   var S = Object.keys(cand).map(function (k) { return cand[k]; }).sort(function (a, b) { return (b.fi === 'alta') - (a.fi === 'alta') || b.p - a.p; }).slice(0, SEL.max);
@@ -531,7 +533,8 @@ function seleccion(all) {
     if (o < 1.40 || o > 1.70) continue;
     if (!best || p > best.p) best = { a: A, b: C, o: o, p: p, ev: ev };
   }
-  return { L: S, doble: best, tipo: S.length ? 'simple' : best ? 'combi' : 'nobet' };
+  var K = Object.keys(casi).filter(function (k) { return !cand[k]; }).map(function (k) { return casi[k]; }).sort(function (a, b) { return b.p - a.p; });
+  return { L: S, casi: K, doble: best, tipo: S.length ? 'simple' : best ? 'combi' : 'nobet' };
 }
 var NOMJ = { sh: 'disparos', sot: 'disparos a puerta', fc: 'faltas cometidas', tk: 'entradas', tc: 'tarjetas', as: 'asistencias' };
 function selJugadores() {
@@ -641,6 +644,11 @@ function selCard(all) {
       '<div class="tot"><span>Las dos a la vez</span><b>' + pct(q.p) + '</b><span class="odd">' + num(q.o) + '</span></div><p class="hint">Cuota justa ' + num(1 / q.p) + ' · valor ' + (q.ev >= 0 ? '+' : '') + Math.round(q.ev * 100) + ' % · stake ' + nStake(q.p) + '. Tienen que entrar las dos.</p><button class="addb" data-addx="b:' + (st.last.B.length - 1) + '">＋ Añadir el doble a mi apuesta</button>';
   }
   if (!R.L.length && !J.length && !q) h += '<div class="nobet">NO BET</div><p class="empty">Ningún pick con cuota bwin real entre ' + num(SEL.omin) + ' y ' + num(SEL.omax) + ' y valor de +' + Math.round(SEL.evmin * 100) + ' % o más, ni un doble de ' + num(SEL.dmin) + '-' + num(SEL.dmax) + ' que lo cumpla. Mejor no apostar que apostar sin motivo.</p><p class="hint">Goles y resultado solo entran cuando llegan las cuotas de Pinnacle (~45 min antes de cada partido): vuelve a mirar entonces o espera al aviso.</p>';
+  if (R.casi && R.casi.length) {
+    h += '<details class="casi" style="margin-top:12px"><summary><b>🔍 En observación · no apostar</b> · ' + R.casi.length + ' casi pick' + (R.casi.length > 1 ? 's' : '') + ' con valor de +' + num(SEL.casi * 100) + ' a +' + Math.round(SEL.evmin * 100) + ' %</summary>';
+    R.casi.forEach(function (x) { h += '<div class="leg"><b>' + pct(x.p) + '</b><span>' + esc(x.lab) + '<em>' + esc(partido(x.i)) + ' · ' + cuando(DATA[x.i]) + ' · bwin ' + num(x.o) + ' · justa ' + num(1 / x.p) + ' · valor +' + num(Math.round(x.ev * 1000) / 10) + ' %</em></span></div>'; });
+    h += '<p class="hint">No son picks: se guardan y se miden aparte para decidir con datos si bajamos el umbral al 2,5 %.</p></details>';
+  }
   return h + '<p class="hint">Analiza todos los partidos y mercados con cuota real de bwin. Alta probabilidad no es beneficio asegurado: el valor mide si la cuota paga más de lo que debería.</p></section>';
 }
 function pct(p) { return Math.round(p * 100) + ' %'; }
