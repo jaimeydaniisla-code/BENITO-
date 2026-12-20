@@ -1334,3 +1334,6 @@
 {"t":"2026-12-20T19:29+01:00","liga":"bundesliga","d":"2026-12-20","h":"Schalke 04","a":"M'gladbach","lab":"Joseph Scally: 1 o más disparos","jug":"Joseph Scally","st":"sh","k":1,"p":0.755,"o":1.5,"ev":0.133}
 {"t":"2026-12-20T20:09+01:00","liga":"seriea","d":"2026-12-20","h":"Atalanta","a":"Napoli","lab":"Scott McTominay: 1 o más disparos a puerta","jug":"Scott McTominay","st":"sot","k":1,"p":0.773,"o":1.5,"ev":0.16}
 {"t":"2026-12-20T20:09+01:00","liga":"seriea","d":"2026-12-20","h":"Atalanta","a":"Napoli","lab":"Rafa Marín: 1 o más faltas cometidas","jug":"Rafa Marín","st":"fc","k":1,"p":0.83,"o":1.38,"ev":0.146}
+{"t":"2026-12-20T20:14+01:00","liga":"seriea","d":"2026-12-20","h":"Atalanta","a":"Napoli","lab":"Scott McTominay: 1 o más disparos a puerta","jug":"Scott McTominay","st":"sot","k":1,"p":0.773,"o":1.47,"ev":0.137}
+{"t":"2026-12-20T20:14+01:00","liga":"seriea","d":"2026-12-20","h":"Atalanta","a":"Napoli","lab":"Scott McTominay: 3 o más disparos","jug":"Scott McTominay","st":"sh","k":3,"p":0.693,"o":1.61,"ev":0.116}
+{"t":"2026-12-20T20:14+01:00","liga":"seriea","d":"2026-12-20","h":"Atalanta","a":"Napoli","lab":"Davide Zappacosta: 1 o más disparos","jug":"Davide Zappacosta","st":"sh","k":1,"p":0.759,"o":1.39,"ev":0.055}
