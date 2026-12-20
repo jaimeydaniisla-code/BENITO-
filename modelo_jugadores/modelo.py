@@ -102,6 +102,17 @@ def cargar(ligas=('primera', 'premier', 'seriea', 'bundesliga', 'portugal', 'bel
                 except Exception: pass
     H = pd.DataFrame(rows)
     if H.empty: return H
+    # Partidos que faltan en FotMob, rellenados con los CSV propios (importar_csv.py). Si FotMob ya tiene ese partido
+    # (mismo equipo y rival con ±3 días), manda FotMob.
+    for lg in ligas:
+        f = os.path.join(D, f'{lg}_extra.jsonl')
+        if os.path.exists(f):
+            X = pd.DataFrame([json.loads(l) for l in open(f, encoding='utf-8') if l.strip()])
+            if not X.empty:
+                fd = pd.to_datetime(H.d); xd = pd.to_datetime(X.d); ya = set()
+                for (t, o), g in H.assign(_d=fd).groupby(['t', 'o']): ya.update((t, o, x) for x in g._d)
+                X = X[[not any((t, o, x + pd.Timedelta(days=k)) in ya for k in range(-3, 4)) for t, o, x in zip(X.t, X.o, xd)]]
+                H = pd.concat([H, X], ignore_index=True)
     H = H.drop_duplicates(['mid', 'pid'])
     for s in STATS + ['min']:
         if s not in H: H[s] = np.nan

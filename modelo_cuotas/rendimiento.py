@@ -114,6 +114,9 @@ def main():
         out['jug'] = fmt(jug); out['jug_cat'] = {k: fmt(v) for k, v in jcat.items()}
     except Exception as e:
         print('AVISO rendimiento jugadores:', repr(e)[:100])
+    try:   # ¿Batimos el cierre? (20/12): picks de la regla frente a la última cuota de Pinnacle
+        import sys; sys.path.insert(0, HERE); import clv; out['clv'] = clv.calcular()
+    except Exception as e: print('AVISO clv', repr(e)[:80])
     json.dump(out, open(SAL, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('Rendimiento:', len(hechos), 'partidos resueltos,', out['pendientes'], 'pendientes; mejor pick', out['top'])
 

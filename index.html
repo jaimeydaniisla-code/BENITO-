@@ -287,6 +287,14 @@ function rendCard() {
   if (REND.casi && REND.casi.n) h += fila('🔍 Casi picks, valor +2,5 a +3 % (no apostados)', REND.casi);
   if (REND.sel && REND.sel.n) h += fila('Selección Benitooo (histórico)', REND.sel);
   if (REND.jug && REND.jug.n) h += fila('Picks de jugadores', REND.jug);
+  if (REND.clv) {   // ¿Batimos el cierre? (20/12)
+    var sg = function (v) { return v == null ? '—' : (v >= 0 ? '+' : '') + String(Math.round(v * 1000) / 10).replace('.', ',') + ' %'; };
+    h += '<p class="hint" style="margin:8px 0 2px"><b>¿Batimos el cierre?</b> (lo que mejor dice si ganaremos a la larga)</p>';
+    [['manana', 'Picks de la mañana (3 h o más antes)'], ['cierre', 'Picks del cierre (menos de 3 h)']].forEach(function (b) {
+      var o = REND.clv[b[0]]; if (!o || !o.n) { h += '<div class="rrow"><b>' + b[1] + '</b> · aún sin picks</div>'; return; }
+      h += '<div class="rrow"><b>' + b[1] + '</b> · ' + o.n + ' picks · valor al cogerlo ' + sg(o.valor_al_coger) + ' → al cierre de Pinnacle <span class="' + (o.valor_al_cierre >= 0 ? 'pos' : 'neg') + '">' + sg(o.valor_al_cierre) + '</span> · siguen con valor ' + Math.round(o.baten_cierre * 100) + ' % · bwin la bajó después ' + Math.round(o.bwin_bajo * 100) + ' %</div>';
+    });
+  }
   h += '<p class="hint" style="margin:8px 0 2px"><b>¿Acierta lo que dice? (por probabilidad)</b></p>';
   Object.keys(REND.franja || {}).forEach(function (k) { h += fila(k, REND.franja[k]); });
   h += '<p class="hint" style="margin:8px 0 2px"><b>Por mercado</b></p>';
