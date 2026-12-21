@@ -13235,3 +13235,416 @@
 {"mid":"5749791","d":"2026-12-19","lg":"seriea","t":"Roma","o":"Juventus","loc":1,"pid":1525065,"n":"Rodrigo Mora","gk":0,"pos":2,"st":0,"tc":0,"min":14,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
 {"mid":"5749791","d":"2026-12-19","lg":"seriea","t":"Juventus","o":"Roma","loc":0,"pid":1684401,"n":"Kerim Alajbegović","gk":0,"pos":3,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
 {"mid":"5749791","d":"2026-12-19","lg":"seriea","t":"Roma","o":"Juventus","loc":1,"pid":1800491,"n":"Emanuele Lulli","gk":0,"pos":62,"st":1,"tc":0,"min":67,"as":0,"tk":0,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":46820,"n":"Matteo Darmian","gk":0,"pos":33,"st":1,"tc":1,"min":62,"as":0,"sh":2,"sot":2,"tk":0,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":178732,"n":"Łukasz Skorupski","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":7,"fw":1,"fc":0,"tk":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":182917,"n":"David de Gea","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fc":0,"tk":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":414245,"n":"Federico Bernardeschi","gk":0,"pos":3,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":641595,"n":"Nikola Moro","gk":0,"pos":76,"st":1,"tc":0,"min":81,"as":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":689680,"n":"Jens Odgaard","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":3,"tk":2,"fw":2,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":750734,"n":"Dodô","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":2}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":814398,"n":"Nicolò Casale","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":873956,"n":"Juan Miranda","gk":0,"pos":78,"st":1,"tc":1,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":875133,"n":"Pote","gk":0,"pos":107,"st":1,"tc":0,"min":13,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":935550,"n":"Torbjørn Heggem","gk":0,"pos":1,"st":0,"tc":0,"min":28,"as":0,"tk":2,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":950596,"n":"Marco Brescianini","gk":0,"pos":73,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":1,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":951712,"n":"Nicolò Fagioli","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":958421,"n":"João Mário","gk":0,"pos":1,"st":0,"tc":0,"min":61,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1017401,"n":"Roberto Piccoli","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":1,"sh":2,"sot":1,"off":1,"tk":0,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1044029,"n":"Nicolò Cambiaghi","gk":0,"pos":107,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"off":1,"tk":4,"fw":5,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1079485,"n":"Beto","gk":0,"pos":3,"st":0,"tc":0,"min":30,"as":0,"off":1,"tk":1,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1080669,"n":"Nadir Zortea","gk":0,"pos":72,"st":1,"tc":1,"min":45,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1107286,"n":"Wilfried Gnonto","gk":0,"pos":103,"st":1,"tc":0,"min":60,"as":0,"sh":2,"sot":2,"tk":1,"fw":1,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1173250,"n":"Arthur Theate","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":2}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1203661,"n":"Radu Drăgușin","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1224237,"n":"Mateo Pellegrino","gk":0,"pos":105,"st":1,"tc":0,"min":60,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fw":3,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1246009,"n":"Cher Ndour","gk":0,"pos":2,"st":0,"tc":0,"min":30,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1283469,"n":"Oussama El Azzouzi","gk":0,"pos":74,"st":1,"tc":1,"min":45,"as":0,"tk":2,"fw":1,"fc":2}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1402900,"n":"Samuel Mbangula","gk":0,"pos":103,"st":1,"tc":0,"min":88,"as":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1428426,"n":"Arthur Atta","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":4,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1501917,"n":"Viery","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":1,"tk":3,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1503574,"n":"Eivind Helland","gk":0,"pos":1,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1526689,"n":"Álex Jiménez","gk":0,"pos":38,"st":1,"tc":0,"min":73,"as":1,"sh":2,"sot":1,"off":2,"tk":1,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1607566,"n":"Franco Mastantuono","gk":0,"pos":3,"st":0,"tc":0,"min":16,"as":0,"sh":1,"sot":0,"tk":0,"fw":2,"fc":0}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1661207,"n":"Mikel Amondarain","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"off":1,"tk":3,"fc":1}
+{"mid":"4803111","d":"2025-10-26","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1666494,"n":"Christ Inao Oulaï","gk":0,"pos":75,"st":1,"tc":0,"min":54,"as":0,"sh":1,"sot":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":212630,"n":"Marco Sportiello","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fc":0,"tk":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":215242,"n":"Leonardo Spinazzola","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":244811,"n":"Davide Zappacosta","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":304345,"n":"Sead Kolašinac","gk":0,"pos":1,"st":0,"tc":0,"min":11,"as":0,"tk":2,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":308517,"n":"Stanislav Lobotka","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"tk":0,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":414906,"n":"Giovanni Di Lorenzo","gk":0,"pos":62,"st":1,"tc":0,"min":45,"as":1,"tk":0,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":415539,"n":"Matteo Politano","gk":0,"pos":84,"st":1,"tc":0,"min":67,"as":1,"sh":1,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":446266,"n":"Mario Pašalić","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":2,"fc":1}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":543021,"n":"Vanja Milinković-Savić","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fw":1,"fc":0,"tk":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":579747,"n":"Franck Kessié","gk":0,"pos":64,"st":1,"tc":1,"min":59,"as":0,"sh":1,"sot":1,"tk":0,"fc":2}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":612863,"n":"Frank Anguissa","gk":0,"pos":2,"st":0,"tc":0,"min":19,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":721089,"n":"Gianluca Scamacca","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"tk":0,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":729093,"n":"Mathías Olivera","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":4,"fc":2}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":741049,"n":"Eljif Elmas","gk":0,"pos":83,"st":1,"tc":0,"min":59,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":793066,"n":"David Neres","gk":0,"pos":2,"st":0,"tc":0,"min":3,"as":0,"tk":0,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":833638,"n":"Nikola Krstović","gk":0,"pos":115,"st":1,"tc":0,"min":79,"as":0,"sh":2,"sot":1,"off":2,"tk":0,"fw":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":837341,"n":"Noa Lang","gk":0,"pos":86,"st":1,"tc":0,"min":71,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":1}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":843099,"n":"Scott McTominay","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":1,"fw":2,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":902651,"n":"Raoul Bellanova","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":942549,"n":"Billy Gilmour","gk":0,"pos":64,"st":1,"tc":0,"min":67,"as":0,"tk":0,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":955376,"n":"Benoît Badiashile","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":957203,"n":"Éderson","gk":0,"pos":2,"st":0,"tc":0,"min":31,"as":0,"tk":1,"fc":1}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":1012842,"n":"Gianluca Gaetano","gk":0,"pos":2,"st":0,"tc":0,"min":18,"as":0,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":1053714,"n":"Nicola Zalewski","gk":0,"pos":87,"st":1,"tc":0,"min":72,"as":1,"sh":1,"sot":1,"tk":2,"fw":1,"fc":1}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":1095432,"n":"Charles De Ketelaere","gk":0,"pos":85,"st":1,"tc":0,"min":79,"as":0,"sh":1,"sot":1,"tk":1,"fw":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":1113694,"n":"Jonathan Rowe","gk":0,"pos":3,"st":0,"tc":0,"min":31,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":1190029,"n":"Thomas Kristensen","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":1199272,"n":"Rasmus Højlund","gk":0,"pos":105,"st":1,"tc":0,"min":87,"as":0,"sh":3,"sot":2,"tk":0,"fw":1,"fc":0}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":1,"pid":1202358,"n":"Giorgio Scalvini","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":1313884,"n":"Rafa Marín","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":3}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":1355552,"n":"Alisson Santos","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"sh":3,"sot":1,"tk":0,"fc":1}
+{"mid":"4803154","d":"2025-11-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":0,"pid":1403328,"n":"Costantino Favasuli","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":2,"fw":2,"fc":2}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":121633,"n":"David Alaba","gk":0,"pos":1,"st":0,"tc":0,"min":5,"as":0,"tk":2,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":149219,"n":"Christian Kabasele","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":161328,"n":"Stephan El Shaarawy","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":322003,"n":"Jesper Karlström","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fw":2,"fc":2}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":488415,"n":"Hassane Kamara","gk":0,"pos":79,"st":1,"tc":0,"min":85,"as":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":557346,"n":"Sandi Lovrić","gk":0,"pos":73,"st":1,"tc":0,"min":61,"as":0,"tk":1,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":586474,"n":"Kingsley Ehizibue","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fw":2,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":644738,"n":"Vakoun Issouf Bayo","gk":0,"pos":106,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":1,"tk":1,"fw":2,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":707970,"n":"Djibril Sow","gk":0,"pos":66,"st":1,"tc":0,"min":73,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":721533,"n":"Justin Bijlow","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fc":0,"tk":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":769167,"n":"Enzo Ebosse","gk":0,"pos":1,"st":0,"tc":1,"min":5,"as":0,"tk":0,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":818893,"n":"Nicolò Zaniolo","gk":0,"pos":104,"st":1,"tc":0,"min":85,"as":0,"sh":3,"sot":2,"off":1,"tk":1,"fw":4,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":866708,"n":"Oumar Solet","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":875672,"n":"Hamed Traorè","gk":0,"pos":86,"st":1,"tc":0,"min":81,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":914103,"n":"Johan Vásquez","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":921543,"n":"Morten Frendrup","gk":0,"pos":64,"st":1,"tc":0,"min":81,"as":0,"tk":1,"fc":2}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":934156,"n":"Jurgen Ekkelenkamp","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":1,"sh":2,"sot":1,"tk":1,"fw":2,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":936603,"n":"Milutin Osmajić","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":1,"fc":3}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":942193,"n":"Mikael Egill Ellertsson","gk":0,"pos":62,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":1,"tk":3,"fw":1,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":1003368,"n":"Junior Messias","gk":0,"pos":84,"st":1,"tc":0,"min":59,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":2}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":1091193,"n":"Maduka Okoye","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":1106916,"n":"Oier Zarraga","gk":0,"pos":2,"st":0,"tc":1,"min":29,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":1184458,"n":"Mario Mitaj","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":2,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":1200591,"n":"Tommaso Baldanzi","gk":0,"pos":2,"st":0,"tc":0,"min":31,"as":0,"sh":1,"sot":0,"tk":0,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":1215057,"n":"Vítinha","gk":0,"pos":2,"st":0,"tc":1,"min":9,"as":0,"off":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":1269329,"n":"James Abankwah","gk":0,"pos":71,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":2,"fc":2}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":1436436,"n":"Alessandro Marcandalli","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":1532261,"n":"Idrissa Gueye","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"sh":1,"sot":1,"tk":0,"fc":1}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Genoa","o":"Udinese","loc":0,"pid":1645922,"n":"Matteo Palma","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"tk":4,"fw":3,"fc":2}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":1707510,"n":"Lorenzo Venturino","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"4803176","d":"2025-12-08","lg":"seriea","t":"Udinese","o":"Genoa","loc":1,"pid":1902062,"n":"Samuel Wiafe","gk":0,"pos":2,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":449283,"n":"Alessandro Deiola","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":2,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":469615,"n":"Giovanni Simeone","gk":0,"pos":106,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"off":1,"tk":1,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":496042,"n":"Yerry Mina","gk":0,"pos":35,"st":1,"tc":1,"min":43,"as":0,"tk":0,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":528453,"n":"Harry Winks","gk":0,"pos":75,"st":1,"tc":0,"min":66,"as":0,"tk":0,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":557677,"n":"Nikola Vlašić","gk":0,"pos":2,"st":0,"tc":0,"min":13,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":577911,"n":"Rolando Mandragora","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":4,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":599353,"n":"Ché Adams","gk":0,"pos":104,"st":1,"tc":0,"min":76,"as":0,"sh":3,"sot":1,"off":1,"tk":0,"fw":2,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":613334,"n":"M'Bala Nzola","gk":0,"pos":104,"st":1,"tc":0,"min":79,"as":0,"sh":2,"sot":0,"off":2,"tk":0,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":637656,"n":"Lucas Perri","gk":1,"pos":11,"st":1,"tc":1,"min":90,"sv":5,"fc":0,"tk":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":705484,"n":"Eray Cömert","gk":0,"pos":1,"st":0,"tc":0,"min":39,"as":0,"tk":2,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":750880,"n":"Ardian Ismajli","gk":0,"pos":35,"st":1,"tc":0,"min":51,"as":0,"tk":1,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":817844,"n":"Pietro Pellegri","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":846761,"n":"Zakaria Aboukhlal","gk":0,"pos":2,"st":0,"tc":1,"min":27,"as":0,"tk":1,"fw":1,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":924610,"n":"Yukinari Sugawara","gk":0,"pos":71,"st":1,"tc":0,"min":45,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":936164,"n":"Michel Ndary Adopo","gk":0,"pos":73,"st":1,"tc":0,"min":79,"as":0,"sh":1,"sot":0,"tk":1,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":941953,"n":"Saúl Coco","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":957107,"n":"Zé Pedro","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":958422,"n":"Elia Caprile","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fw":2,"fc":0,"tk":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1014980,"n":"Daniel Bragança","gk":0,"pos":77,"st":1,"tc":0,"min":77,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1072054,"n":"Daniel Maldini","gk":0,"pos":106,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"off":1,"tk":1,"fw":2,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1110045,"n":"Gaetano Oristanio","gk":0,"pos":71,"st":1,"tc":0,"min":63,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1112684,"n":"Nathan Patterson","gk":0,"pos":37,"st":1,"tc":1,"min":63,"as":0,"off":1,"tk":1,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1159233,"n":"Alieu Fadera","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"off":1,"tk":4,"fw":4,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1289961,"n":"Adam Obert","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1329487,"n":"Jacopo Fazzini","gk":0,"pos":2,"st":0,"tc":0,"min":11,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1339372,"n":"Cesare Casadei","gk":0,"pos":73,"st":1,"tc":1,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1382392,"n":"Yanis Massolin","gk":0,"pos":2,"st":0,"tc":0,"min":24,"as":0,"sh":2,"sot":2,"tk":0,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1421505,"n":"Gvidas Gineitis","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":7,"fw":2,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1621219,"n":"Juan Rodríguez","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":1}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1663296,"n":"Alessandro Sugamele","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"tk":0,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1705649,"n":"Alessandro Romano","gk":0,"pos":2,"st":0,"tc":0,"min":47,"as":0,"sh":1,"sot":1,"tk":2,"fc":0}
+{"mid":"4803205","d":"2025-12-27","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1746591,"n":"Alessio Cacciamani","gk":0,"pos":2,"st":0,"tc":0,"min":27,"as":0,"tk":1,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":46820,"n":"Matteo Darmian","gk":0,"pos":33,"st":1,"tc":1,"min":62,"as":0,"sh":2,"sot":2,"tk":0,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":178732,"n":"Łukasz Skorupski","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":7,"fw":1,"fc":0,"tk":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":182917,"n":"David de Gea","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fc":0,"tk":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":414245,"n":"Federico Bernardeschi","gk":0,"pos":3,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":641595,"n":"Nikola Moro","gk":0,"pos":76,"st":1,"tc":0,"min":81,"as":0,"tk":2,"fw":1,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":689680,"n":"Jens Odgaard","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":3,"tk":2,"fw":2,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":750734,"n":"Dodô","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":2}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":814398,"n":"Nicolò Casale","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":873956,"n":"Juan Miranda","gk":0,"pos":78,"st":1,"tc":1,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":875133,"n":"Pote","gk":0,"pos":107,"st":1,"tc":0,"min":13,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":935550,"n":"Torbjørn Heggem","gk":0,"pos":1,"st":0,"tc":0,"min":28,"as":0,"tk":2,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":950596,"n":"Marco Brescianini","gk":0,"pos":73,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":1,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":951712,"n":"Nicolò Fagioli","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":958421,"n":"João Mário","gk":0,"pos":1,"st":0,"tc":0,"min":61,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1017401,"n":"Roberto Piccoli","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":1,"sh":2,"sot":1,"off":1,"tk":0,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1044029,"n":"Nicolò Cambiaghi","gk":0,"pos":107,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"off":1,"tk":4,"fw":5,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1079485,"n":"Beto","gk":0,"pos":3,"st":0,"tc":0,"min":30,"as":0,"off":1,"tk":1,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1080669,"n":"Nadir Zortea","gk":0,"pos":72,"st":1,"tc":1,"min":45,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1107286,"n":"Wilfried Gnonto","gk":0,"pos":103,"st":1,"tc":0,"min":60,"as":0,"sh":2,"sot":2,"tk":1,"fw":1,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1173250,"n":"Arthur Theate","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":2}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1203661,"n":"Radu Drăgușin","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":2}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1224237,"n":"Mateo Pellegrino","gk":0,"pos":105,"st":1,"tc":0,"min":60,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fw":3,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1246009,"n":"Cher Ndour","gk":0,"pos":2,"st":0,"tc":0,"min":30,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1283469,"n":"Oussama El Azzouzi","gk":0,"pos":74,"st":1,"tc":1,"min":45,"as":0,"tk":2,"fw":1,"fc":2}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1402900,"n":"Samuel Mbangula","gk":0,"pos":103,"st":1,"tc":0,"min":88,"as":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1428426,"n":"Arthur Atta","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":4,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1501917,"n":"Viery","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":1,"tk":3,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1503574,"n":"Eivind Helland","gk":0,"pos":1,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1526689,"n":"Álex Jiménez","gk":0,"pos":38,"st":1,"tc":0,"min":73,"as":1,"sh":2,"sot":1,"off":2,"tk":1,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1607566,"n":"Franco Mastantuono","gk":0,"pos":3,"st":0,"tc":0,"min":16,"as":0,"sh":1,"sot":0,"tk":0,"fw":2,"fc":0}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":0,"pid":1661207,"n":"Mikel Amondarain","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"off":1,"tk":3,"fc":1}
+{"mid":"4803246","d":"2026-01-18","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":1,"pid":1666494,"n":"Christ Inao Oulaï","gk":0,"pos":75,"st":1,"tc":0,"min":54,"as":0,"sh":1,"sot":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":212630,"n":"Marco Sportiello","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fc":0,"tk":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":215242,"n":"Leonardo Spinazzola","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":244811,"n":"Davide Zappacosta","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":304345,"n":"Sead Kolašinac","gk":0,"pos":1,"st":0,"tc":0,"min":11,"as":0,"tk":2,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":308517,"n":"Stanislav Lobotka","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"tk":0,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":414906,"n":"Giovanni Di Lorenzo","gk":0,"pos":62,"st":1,"tc":0,"min":45,"as":1,"tk":0,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":415539,"n":"Matteo Politano","gk":0,"pos":84,"st":1,"tc":0,"min":67,"as":1,"sh":1,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":446266,"n":"Mario Pašalić","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":2,"fc":1}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":543021,"n":"Vanja Milinković-Savić","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fw":1,"fc":0,"tk":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":579747,"n":"Franck Kessié","gk":0,"pos":64,"st":1,"tc":1,"min":59,"as":0,"sh":1,"sot":1,"tk":0,"fc":2}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":612863,"n":"Frank Anguissa","gk":0,"pos":2,"st":0,"tc":0,"min":19,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":721089,"n":"Gianluca Scamacca","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"tk":0,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":729093,"n":"Mathías Olivera","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":4,"fc":2}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":741049,"n":"Eljif Elmas","gk":0,"pos":83,"st":1,"tc":0,"min":59,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":793066,"n":"David Neres","gk":0,"pos":2,"st":0,"tc":0,"min":3,"as":0,"tk":0,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":833638,"n":"Nikola Krstović","gk":0,"pos":115,"st":1,"tc":0,"min":79,"as":0,"sh":2,"sot":1,"off":2,"tk":0,"fw":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":837341,"n":"Noa Lang","gk":0,"pos":86,"st":1,"tc":0,"min":71,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":1}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":843099,"n":"Scott McTominay","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":1,"fw":2,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":902651,"n":"Raoul Bellanova","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":942549,"n":"Billy Gilmour","gk":0,"pos":64,"st":1,"tc":0,"min":67,"as":0,"tk":0,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":955376,"n":"Benoît Badiashile","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":957203,"n":"Éderson","gk":0,"pos":2,"st":0,"tc":0,"min":31,"as":0,"tk":1,"fc":1}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1012842,"n":"Gianluca Gaetano","gk":0,"pos":2,"st":0,"tc":0,"min":18,"as":0,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1053714,"n":"Nicola Zalewski","gk":0,"pos":87,"st":1,"tc":0,"min":72,"as":1,"sh":1,"sot":1,"tk":2,"fw":1,"fc":1}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1095432,"n":"Charles De Ketelaere","gk":0,"pos":85,"st":1,"tc":0,"min":79,"as":0,"sh":1,"sot":1,"tk":1,"fw":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1113694,"n":"Jonathan Rowe","gk":0,"pos":3,"st":0,"tc":0,"min":31,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1190029,"n":"Thomas Kristensen","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1199272,"n":"Rasmus Højlund","gk":0,"pos":105,"st":1,"tc":0,"min":87,"as":0,"sh":3,"sot":2,"tk":0,"fw":1,"fc":0}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1202358,"n":"Giorgio Scalvini","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1313884,"n":"Rafa Marín","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":3}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1355552,"n":"Alisson Santos","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"sh":3,"sot":1,"tk":0,"fc":1}
+{"mid":"4803288","d":"2026-02-22","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1403328,"n":"Costantino Favasuli","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":2,"fw":2,"fc":2}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":121633,"n":"David Alaba","gk":0,"pos":1,"st":0,"tc":0,"min":5,"as":0,"tk":2,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":149219,"n":"Christian Kabasele","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":161328,"n":"Stephan El Shaarawy","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":322003,"n":"Jesper Karlström","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fw":2,"fc":2}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":488415,"n":"Hassane Kamara","gk":0,"pos":79,"st":1,"tc":0,"min":85,"as":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":557346,"n":"Sandi Lovrić","gk":0,"pos":73,"st":1,"tc":0,"min":61,"as":0,"tk":1,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":586474,"n":"Kingsley Ehizibue","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fw":2,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":644738,"n":"Vakoun Issouf Bayo","gk":0,"pos":106,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":1,"tk":1,"fw":2,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":707970,"n":"Djibril Sow","gk":0,"pos":66,"st":1,"tc":0,"min":73,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":721533,"n":"Justin Bijlow","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fc":0,"tk":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":769167,"n":"Enzo Ebosse","gk":0,"pos":1,"st":0,"tc":1,"min":5,"as":0,"tk":0,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":818893,"n":"Nicolò Zaniolo","gk":0,"pos":104,"st":1,"tc":0,"min":85,"as":0,"sh":3,"sot":2,"off":1,"tk":1,"fw":4,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":866708,"n":"Oumar Solet","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":875672,"n":"Hamed Traorè","gk":0,"pos":86,"st":1,"tc":0,"min":81,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":914103,"n":"Johan Vásquez","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":1,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":921543,"n":"Morten Frendrup","gk":0,"pos":64,"st":1,"tc":0,"min":81,"as":0,"tk":1,"fc":2}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":934156,"n":"Jurgen Ekkelenkamp","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":1,"sh":2,"sot":1,"tk":1,"fw":2,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":936603,"n":"Milutin Osmajić","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":1,"fc":3}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":942193,"n":"Mikael Egill Ellertsson","gk":0,"pos":62,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":1,"tk":3,"fw":1,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1003368,"n":"Junior Messias","gk":0,"pos":84,"st":1,"tc":0,"min":59,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":2}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1091193,"n":"Maduka Okoye","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1106916,"n":"Oier Zarraga","gk":0,"pos":2,"st":0,"tc":1,"min":29,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1184458,"n":"Mario Mitaj","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":2,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1200591,"n":"Tommaso Baldanzi","gk":0,"pos":2,"st":0,"tc":0,"min":31,"as":0,"sh":1,"sot":0,"tk":0,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1215057,"n":"Vítinha","gk":0,"pos":2,"st":0,"tc":1,"min":9,"as":0,"off":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1269329,"n":"James Abankwah","gk":0,"pos":71,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":2,"fc":2}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1436436,"n":"Alessandro Marcandalli","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1532261,"n":"Idrissa Gueye","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"sh":1,"sot":1,"tk":0,"fc":1}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1645922,"n":"Matteo Palma","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"tk":4,"fw":3,"fc":2}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1707510,"n":"Lorenzo Venturino","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"4803333","d":"2026-03-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1902062,"n":"Samuel Wiafe","gk":0,"pos":2,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":449283,"n":"Alessandro Deiola","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":2,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":469615,"n":"Giovanni Simeone","gk":0,"pos":106,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"off":1,"tk":1,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":496042,"n":"Yerry Mina","gk":0,"pos":35,"st":1,"tc":1,"min":43,"as":0,"tk":0,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":528453,"n":"Harry Winks","gk":0,"pos":75,"st":1,"tc":0,"min":66,"as":0,"tk":0,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":557677,"n":"Nikola Vlašić","gk":0,"pos":2,"st":0,"tc":0,"min":13,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":577911,"n":"Rolando Mandragora","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":4,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":599353,"n":"Ché Adams","gk":0,"pos":104,"st":1,"tc":0,"min":76,"as":0,"sh":3,"sot":1,"off":1,"tk":0,"fw":2,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":613334,"n":"M'Bala Nzola","gk":0,"pos":104,"st":1,"tc":0,"min":79,"as":0,"sh":2,"sot":0,"off":2,"tk":0,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":637656,"n":"Lucas Perri","gk":1,"pos":11,"st":1,"tc":1,"min":90,"sv":5,"fc":0,"tk":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":705484,"n":"Eray Cömert","gk":0,"pos":1,"st":0,"tc":0,"min":39,"as":0,"tk":2,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":750880,"n":"Ardian Ismajli","gk":0,"pos":35,"st":1,"tc":0,"min":51,"as":0,"tk":1,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":817844,"n":"Pietro Pellegri","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":846761,"n":"Zakaria Aboukhlal","gk":0,"pos":2,"st":0,"tc":1,"min":27,"as":0,"tk":1,"fw":1,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":924610,"n":"Yukinari Sugawara","gk":0,"pos":71,"st":1,"tc":0,"min":45,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":936164,"n":"Michel Ndary Adopo","gk":0,"pos":73,"st":1,"tc":0,"min":79,"as":0,"sh":1,"sot":0,"tk":1,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":941953,"n":"Saúl Coco","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":957107,"n":"Zé Pedro","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":958422,"n":"Elia Caprile","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fw":2,"fc":0,"tk":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":1014980,"n":"Daniel Bragança","gk":0,"pos":77,"st":1,"tc":0,"min":77,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1072054,"n":"Daniel Maldini","gk":0,"pos":106,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"off":1,"tk":1,"fw":2,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":1110045,"n":"Gaetano Oristanio","gk":0,"pos":71,"st":1,"tc":0,"min":63,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":1112684,"n":"Nathan Patterson","gk":0,"pos":37,"st":1,"tc":1,"min":63,"as":0,"off":1,"tk":1,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1159233,"n":"Alieu Fadera","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"off":1,"tk":4,"fw":4,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1289961,"n":"Adam Obert","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1329487,"n":"Jacopo Fazzini","gk":0,"pos":2,"st":0,"tc":0,"min":11,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":1339372,"n":"Cesare Casadei","gk":0,"pos":73,"st":1,"tc":1,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":2}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1382392,"n":"Yanis Massolin","gk":0,"pos":2,"st":0,"tc":0,"min":24,"as":0,"sh":2,"sot":2,"tk":0,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":1421505,"n":"Gvidas Gineitis","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":7,"fw":2,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1621219,"n":"Juan Rodríguez","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":1}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1663296,"n":"Alessandro Sugamele","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"tk":0,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Torino","o":"Cagliari","loc":0,"pid":1705649,"n":"Alessandro Romano","gk":0,"pos":2,"st":0,"tc":0,"min":47,"as":0,"sh":1,"sot":1,"tk":2,"fc":0}
+{"mid":"4803399","d":"2026-05-17","lg":"seriea","t":"Cagliari","o":"Torino","loc":1,"pid":1746591,"n":"Alessio Cacciamani","gk":0,"pos":2,"st":0,"tc":0,"min":27,"as":0,"tk":1,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":46820,"n":"Matteo Darmian","gk":0,"pos":33,"st":1,"tc":1,"min":62,"as":0,"sh":2,"sot":2,"tk":0,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":178732,"n":"Łukasz Skorupski","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":7,"fw":1,"fc":0,"tk":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":182917,"n":"David de Gea","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fc":0,"tk":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":414245,"n":"Federico Bernardeschi","gk":0,"pos":3,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":641595,"n":"Nikola Moro","gk":0,"pos":76,"st":1,"tc":0,"min":81,"as":0,"tk":2,"fw":1,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":689680,"n":"Jens Odgaard","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":3,"tk":2,"fw":2,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":750734,"n":"Dodô","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":2}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":814398,"n":"Nicolò Casale","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":873956,"n":"Juan Miranda","gk":0,"pos":78,"st":1,"tc":1,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":875133,"n":"Pote","gk":0,"pos":107,"st":1,"tc":0,"min":13,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":935550,"n":"Torbjørn Heggem","gk":0,"pos":1,"st":0,"tc":0,"min":28,"as":0,"tk":2,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":950596,"n":"Marco Brescianini","gk":0,"pos":73,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":1,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":951712,"n":"Nicolò Fagioli","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":958421,"n":"João Mário","gk":0,"pos":1,"st":0,"tc":0,"min":61,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1017401,"n":"Roberto Piccoli","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":1,"sh":2,"sot":1,"off":1,"tk":0,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1044029,"n":"Nicolò Cambiaghi","gk":0,"pos":107,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"off":1,"tk":4,"fw":5,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1079485,"n":"Beto","gk":0,"pos":3,"st":0,"tc":0,"min":30,"as":0,"off":1,"tk":1,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1080669,"n":"Nadir Zortea","gk":0,"pos":72,"st":1,"tc":1,"min":45,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1107286,"n":"Wilfried Gnonto","gk":0,"pos":103,"st":1,"tc":0,"min":60,"as":0,"sh":2,"sot":2,"tk":1,"fw":1,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1173250,"n":"Arthur Theate","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fc":2}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1203661,"n":"Radu Drăgușin","gk":0,"pos":34,"st":1,"tc":1,"min":90,"as":0,"tk":0,"fw":1,"fc":2}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1224237,"n":"Mateo Pellegrino","gk":0,"pos":105,"st":1,"tc":0,"min":60,"as":0,"sh":1,"sot":1,"off":1,"tk":0,"fw":3,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1246009,"n":"Cher Ndour","gk":0,"pos":2,"st":0,"tc":0,"min":30,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1283469,"n":"Oussama El Azzouzi","gk":0,"pos":74,"st":1,"tc":1,"min":45,"as":0,"tk":2,"fw":1,"fc":2}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1402900,"n":"Samuel Mbangula","gk":0,"pos":103,"st":1,"tc":0,"min":88,"as":1,"tk":1,"fw":1,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1428426,"n":"Arthur Atta","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":0,"fw":4,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1501917,"n":"Viery","gk":0,"pos":36,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":1,"tk":3,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1503574,"n":"Eivind Helland","gk":0,"pos":1,"st":0,"tc":0,"min":2,"as":0,"tk":0,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1526689,"n":"Álex Jiménez","gk":0,"pos":38,"st":1,"tc":0,"min":73,"as":1,"sh":2,"sot":1,"off":2,"tk":1,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1607566,"n":"Franco Mastantuono","gk":0,"pos":3,"st":0,"tc":0,"min":16,"as":0,"sh":1,"sot":0,"tk":0,"fw":2,"fc":0}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Bologna","o":"Fiorentina","loc":0,"pid":1661207,"n":"Mikel Amondarain","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"off":1,"tk":3,"fc":1}
+{"mid":"5749793","d":"2026-12-20","lg":"seriea","t":"Fiorentina","o":"Bologna","loc":1,"pid":1666494,"n":"Christ Inao Oulaï","gk":0,"pos":75,"st":1,"tc":0,"min":54,"as":0,"sh":1,"sot":1,"tk":1,"fw":1,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":449283,"n":"Alessandro Deiola","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":2,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":469615,"n":"Giovanni Simeone","gk":0,"pos":106,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"off":1,"tk":1,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":496042,"n":"Yerry Mina","gk":0,"pos":35,"st":1,"tc":1,"min":43,"as":0,"tk":0,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":528453,"n":"Harry Winks","gk":0,"pos":75,"st":1,"tc":0,"min":66,"as":0,"tk":0,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":557677,"n":"Nikola Vlašić","gk":0,"pos":2,"st":0,"tc":0,"min":13,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":577911,"n":"Rolando Mandragora","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":4,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":599353,"n":"Ché Adams","gk":0,"pos":104,"st":1,"tc":0,"min":76,"as":0,"sh":3,"sot":1,"off":1,"tk":0,"fw":2,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":613334,"n":"M'Bala Nzola","gk":0,"pos":104,"st":1,"tc":0,"min":79,"as":0,"sh":2,"sot":0,"off":2,"tk":0,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":637656,"n":"Lucas Perri","gk":1,"pos":11,"st":1,"tc":1,"min":90,"sv":5,"fc":0,"tk":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":705484,"n":"Eray Cömert","gk":0,"pos":1,"st":0,"tc":0,"min":39,"as":0,"tk":2,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":750880,"n":"Ardian Ismajli","gk":0,"pos":35,"st":1,"tc":0,"min":51,"as":0,"tk":1,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":817844,"n":"Pietro Pellegri","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":846761,"n":"Zakaria Aboukhlal","gk":0,"pos":2,"st":0,"tc":1,"min":27,"as":0,"tk":1,"fw":1,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":924610,"n":"Yukinari Sugawara","gk":0,"pos":71,"st":1,"tc":0,"min":45,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":936164,"n":"Michel Ndary Adopo","gk":0,"pos":73,"st":1,"tc":0,"min":79,"as":0,"sh":1,"sot":0,"tk":1,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":941953,"n":"Saúl Coco","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":957107,"n":"Zé Pedro","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":958422,"n":"Elia Caprile","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fw":2,"fc":0,"tk":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1014980,"n":"Daniel Bragança","gk":0,"pos":77,"st":1,"tc":0,"min":77,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1072054,"n":"Daniel Maldini","gk":0,"pos":106,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"off":1,"tk":1,"fw":2,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1110045,"n":"Gaetano Oristanio","gk":0,"pos":71,"st":1,"tc":0,"min":63,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1112684,"n":"Nathan Patterson","gk":0,"pos":37,"st":1,"tc":1,"min":63,"as":0,"off":1,"tk":1,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1159233,"n":"Alieu Fadera","gk":0,"pos":3,"st":0,"tc":0,"min":45,"as":0,"off":1,"tk":4,"fw":4,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1289961,"n":"Adam Obert","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1329487,"n":"Jacopo Fazzini","gk":0,"pos":2,"st":0,"tc":0,"min":11,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1339372,"n":"Cesare Casadei","gk":0,"pos":73,"st":1,"tc":1,"min":90,"as":0,"sh":2,"sot":1,"tk":1,"fw":1,"fc":2}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1382392,"n":"Yanis Massolin","gk":0,"pos":2,"st":0,"tc":0,"min":24,"as":0,"sh":2,"sot":2,"tk":0,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1421505,"n":"Gvidas Gineitis","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"off":1,"tk":7,"fw":2,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1621219,"n":"Juan Rodríguez","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":1}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1663296,"n":"Alessandro Sugamele","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"tk":0,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Cagliari","o":"Torino","loc":0,"pid":1705649,"n":"Alessandro Romano","gk":0,"pos":2,"st":0,"tc":0,"min":47,"as":0,"sh":1,"sot":1,"tk":2,"fc":0}
+{"mid":"5749798","d":"2026-12-20","lg":"seriea","t":"Torino","o":"Cagliari","loc":1,"pid":1746591,"n":"Alessio Cacciamani","gk":0,"pos":2,"st":0,"tc":0,"min":27,"as":0,"tk":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":197352,"n":"Juan Jesus","gk":0,"pos":37,"st":1,"tc":1,"min":90,"as":0,"tk":3,"fw":1,"fc":2}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":414232,"n":"Ridgeciano Haps","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":566654,"n":"Matteo Pessina","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":1,"sh":1,"sot":0,"tk":2,"fc":2}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":651435,"n":"Toma Bašić","gk":0,"pos":64,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":2,"tk":2,"fw":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":675327,"n":"Pasquale Mazzocchi","gk":0,"pos":2,"st":0,"tc":0,"min":15,"as":0,"tk":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":731600,"n":"Idrissa Touré","gk":0,"pos":71,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":2,"fc":1}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":737339,"n":"Dany Mota","gk":0,"pos":2,"st":0,"tc":0,"min":37,"as":0,"sh":1,"sot":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":824655,"n":"Ricardo Mangas","gk":0,"pos":79,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":1}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":924431,"n":"Gianluca Busio","gk":0,"pos":86,"st":1,"tc":0,"min":82,"as":1,"sh":1,"sot":0,"off":2,"tk":2,"fw":2,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":939593,"n":"Thórir Helgason","gk":0,"pos":2,"st":0,"tc":0,"min":16,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":955947,"n":"Demba Thiam","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":958640,"n":"Akor Adams","gk":0,"pos":105,"st":1,"tc":1,"min":90,"as":0,"sh":1,"sot":1,"off":2,"tk":2,"fc":1}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":992052,"n":"Thierry Correia","gk":0,"pos":2,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1024432,"n":"Andrea Adorante","gk":0,"pos":3,"st":0,"tc":0,"min":38,"as":0,"sh":1,"sot":0,"tk":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1110044,"n":"Exequiel Zeballos","gk":0,"pos":3,"st":0,"tc":0,"min":16,"as":0,"sh":2,"sot":1,"off":1,"tk":1,"fw":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1123969,"n":"Andrea Carboni","gk":0,"pos":37,"st":1,"tc":0,"min":85,"as":0,"tk":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1130600,"n":"Filip Stanković","gk":1,"pos":11,"st":1,"tc":1,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1290968,"n":"Antoine Hainaut","gk":0,"pos":62,"st":1,"tc":1,"min":75,"as":0,"tk":2,"fc":1}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1298186,"n":"Redouane Halhal","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1379468,"n":"Albion Rrahmani","gk":0,"pos":3,"st":0,"tc":0,"min":8,"as":0,"tk":0,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1415623,"n":"Leonardo Colombo","gk":0,"pos":75,"st":1,"tc":1,"min":74,"as":0,"sh":4,"sot":0,"tk":0,"fc":2}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1425693,"n":"Adam Bakoune","gk":0,"pos":2,"st":0,"tc":0,"min":5,"as":0,"tk":0,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1453338,"n":"Jay Robinson","gk":0,"pos":95,"st":1,"tc":0,"min":74,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1481909,"n":"Ebenezer Akinsanmiro","gk":0,"pos":73,"st":1,"tc":0,"min":53,"as":0,"sh":3,"sot":1,"tk":2,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1507697,"n":"Saba Goglichidze","gk":0,"pos":1,"st":0,"tc":0,"min":5,"as":0,"tk":0,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1511063,"n":"Jan Ziólkowski","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1577900,"n":"Foe Ondoa","gk":0,"pos":2,"st":0,"tc":0,"min":16,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1585676,"n":"Gustavo Varela","gk":0,"pos":115,"st":1,"tc":1,"min":85,"as":0,"sh":1,"sot":1,"tk":1,"fc":1}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1592168,"n":"Matteo Dagasso","gk":0,"pos":66,"st":1,"tc":0,"min":74,"as":0,"tk":2,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1605748,"n":"Matías Moreno","gk":0,"pos":35,"st":1,"tc":0,"min":82,"as":0,"tk":4,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Venezia","o":"Monza","loc":1,"pid":1665438,"n":"Toni Fernández","gk":0,"pos":84,"st":1,"tc":0,"min":52,"as":0,"tk":0,"fc":0}
+{"mid":"5749799","d":"2026-12-20","lg":"seriea","t":"Monza","o":"Venezia","loc":0,"pid":1676901,"n":"Eddy Kouadio","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":4,"fw":1,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":121633,"n":"David Alaba","gk":0,"pos":1,"st":0,"tc":0,"min":5,"as":0,"tk":2,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":149219,"n":"Christian Kabasele","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":161328,"n":"Stephan El Shaarawy","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":322003,"n":"Jesper Karlström","gk":0,"pos":75,"st":1,"tc":0,"min":90,"as":0,"tk":0,"fw":2,"fc":2}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":488415,"n":"Hassane Kamara","gk":0,"pos":79,"st":1,"tc":0,"min":85,"as":1,"tk":1,"fw":1,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":557346,"n":"Sandi Lovrić","gk":0,"pos":73,"st":1,"tc":0,"min":61,"as":0,"tk":1,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":586474,"n":"Kingsley Ehizibue","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fw":2,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":644738,"n":"Vakoun Issouf Bayo","gk":0,"pos":106,"st":1,"tc":0,"min":76,"as":0,"sh":1,"sot":1,"tk":1,"fw":2,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":707970,"n":"Djibril Sow","gk":0,"pos":66,"st":1,"tc":0,"min":73,"as":0,"tk":0,"fw":1,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":721533,"n":"Justin Bijlow","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":6,"fc":0,"tk":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":769167,"n":"Enzo Ebosse","gk":0,"pos":1,"st":0,"tc":1,"min":5,"as":0,"tk":0,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":818893,"n":"Nicolò Zaniolo","gk":0,"pos":104,"st":1,"tc":0,"min":85,"as":0,"sh":3,"sot":2,"off":1,"tk":1,"fw":4,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":866708,"n":"Oumar Solet","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":1,"tk":0,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":875672,"n":"Hamed Traorè","gk":0,"pos":86,"st":1,"tc":0,"min":81,"as":0,"sh":2,"sot":0,"tk":1,"fw":1,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":914103,"n":"Johan Vásquez","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":3,"fw":1,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":921543,"n":"Morten Frendrup","gk":0,"pos":64,"st":1,"tc":0,"min":81,"as":0,"tk":1,"fc":2}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":934156,"n":"Jurgen Ekkelenkamp","gk":0,"pos":77,"st":1,"tc":0,"min":90,"as":1,"sh":2,"sot":1,"tk":1,"fw":2,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":936603,"n":"Milutin Osmajić","gk":0,"pos":105,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":1,"fc":3}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":942193,"n":"Mikael Egill Ellertsson","gk":0,"pos":62,"st":1,"tc":0,"min":73,"as":0,"sh":1,"sot":1,"tk":3,"fw":1,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1003368,"n":"Junior Messias","gk":0,"pos":84,"st":1,"tc":0,"min":59,"as":0,"sh":1,"sot":1,"tk":0,"fw":1,"fc":2}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1091193,"n":"Maduka Okoye","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fc":0,"tk":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1106916,"n":"Oier Zarraga","gk":0,"pos":2,"st":0,"tc":1,"min":29,"as":0,"sh":1,"sot":1,"tk":0,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1184458,"n":"Mario Mitaj","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"tk":2,"fw":2,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1200591,"n":"Tommaso Baldanzi","gk":0,"pos":2,"st":0,"tc":0,"min":31,"as":0,"sh":1,"sot":0,"tk":0,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1215057,"n":"Vítinha","gk":0,"pos":2,"st":0,"tc":1,"min":9,"as":0,"off":1,"tk":0,"fw":1,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1269329,"n":"James Abankwah","gk":0,"pos":71,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":2,"fc":2}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1436436,"n":"Alessandro Marcandalli","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"off":1,"tk":1,"fw":1,"fc":2}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1532261,"n":"Idrissa Gueye","gk":0,"pos":3,"st":0,"tc":0,"min":14,"as":0,"sh":1,"sot":1,"tk":0,"fc":1}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Udinese","o":"Genoa","loc":0,"pid":1645922,"n":"Matteo Palma","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"sh":3,"sot":1,"tk":4,"fw":3,"fc":2}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1707510,"n":"Lorenzo Venturino","gk":0,"pos":2,"st":0,"tc":0,"min":17,"as":0,"tk":0,"fc":0}
+{"mid":"5749795","d":"2026-12-20","lg":"seriea","t":"Genoa","o":"Udinese","loc":1,"pid":1902062,"n":"Samuel Wiafe","gk":0,"pos":2,"st":0,"tc":0,"min":9,"as":0,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":212630,"n":"Marco Sportiello","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":4,"fc":0,"tk":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":215242,"n":"Leonardo Spinazzola","gk":0,"pos":2,"st":0,"tc":0,"min":45,"as":0,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":244811,"n":"Davide Zappacosta","gk":0,"pos":38,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":304345,"n":"Sead Kolašinac","gk":0,"pos":1,"st":0,"tc":0,"min":11,"as":0,"tk":2,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":308517,"n":"Stanislav Lobotka","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":414906,"n":"Giovanni Di Lorenzo","gk":0,"pos":62,"st":1,"tc":0,"min":45,"as":1,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":415539,"n":"Matteo Politano","gk":0,"pos":84,"st":1,"tc":0,"min":67,"as":1,"sh":1,"sot":1,"tk":0,"fw":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":446266,"n":"Mario Pašalić","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":2,"fc":1}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":543021,"n":"Vanja Milinković-Savić","gk":1,"pos":11,"st":1,"tc":0,"min":90,"sv":2,"fw":1,"fc":0,"tk":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":579747,"n":"Franck Kessié","gk":0,"pos":64,"st":1,"tc":1,"min":59,"as":0,"sh":1,"sot":1,"tk":0,"fc":2}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":612863,"n":"Frank Anguissa","gk":0,"pos":2,"st":0,"tc":0,"min":19,"as":0,"sh":1,"sot":0,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":721089,"n":"Gianluca Scamacca","gk":0,"pos":3,"st":0,"tc":0,"min":11,"as":0,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":729093,"n":"Mathías Olivera","gk":0,"pos":37,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":4,"fc":2}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":741049,"n":"Eljif Elmas","gk":0,"pos":83,"st":1,"tc":0,"min":59,"as":0,"sh":1,"sot":0,"tk":0,"fw":1,"fc":1}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":793066,"n":"David Neres","gk":0,"pos":2,"st":0,"tc":0,"min":3,"as":0,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":833638,"n":"Nikola Krstović","gk":0,"pos":115,"st":1,"tc":0,"min":79,"as":0,"sh":2,"sot":1,"off":2,"tk":0,"fw":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":837341,"n":"Noa Lang","gk":0,"pos":86,"st":1,"tc":0,"min":71,"as":0,"sh":1,"sot":0,"off":1,"tk":1,"fc":1}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":843099,"n":"Scott McTominay","gk":0,"pos":66,"st":1,"tc":0,"min":90,"as":0,"sh":5,"sot":1,"tk":1,"fw":2,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":902651,"n":"Raoul Bellanova","gk":0,"pos":32,"st":1,"tc":0,"min":90,"as":0,"sh":1,"sot":0,"tk":2,"fw":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":942549,"n":"Billy Gilmour","gk":0,"pos":64,"st":1,"tc":0,"min":67,"as":0,"tk":0,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":955376,"n":"Benoît Badiashile","gk":0,"pos":35,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":957203,"n":"Éderson","gk":0,"pos":2,"st":0,"tc":0,"min":31,"as":0,"tk":1,"fc":1}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1012842,"n":"Gianluca Gaetano","gk":0,"pos":2,"st":0,"tc":0,"min":18,"as":0,"sh":1,"sot":0,"tk":3,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1053714,"n":"Nicola Zalewski","gk":0,"pos":87,"st":1,"tc":0,"min":72,"as":1,"sh":1,"sot":1,"tk":2,"fw":1,"fc":1}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1095432,"n":"Charles De Ketelaere","gk":0,"pos":85,"st":1,"tc":0,"min":79,"as":0,"sh":1,"sot":1,"tk":1,"fw":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1113694,"n":"Jonathan Rowe","gk":0,"pos":3,"st":0,"tc":0,"min":31,"as":0,"tk":2,"fw":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1190029,"n":"Thomas Kristensen","gk":0,"pos":34,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fw":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1199272,"n":"Rasmus Højlund","gk":0,"pos":105,"st":1,"tc":0,"min":87,"as":0,"sh":3,"sot":2,"tk":0,"fw":1,"fc":0}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Atalanta","o":"Napoli","loc":1,"pid":1202358,"n":"Giorgio Scalvini","gk":0,"pos":36,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":1}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1313884,"n":"Rafa Marín","gk":0,"pos":33,"st":1,"tc":0,"min":90,"as":0,"tk":1,"fc":3}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1355552,"n":"Alisson Santos","gk":0,"pos":2,"st":0,"tc":0,"min":23,"as":0,"sh":3,"sot":1,"tk":0,"fc":1}
+{"mid":"5749792","d":"2026-12-20","lg":"seriea","t":"Napoli","o":"Atalanta","loc":0,"pid":1403328,"n":"Costantino Favasuli","gk":0,"pos":68,"st":1,"tc":0,"min":90,"as":0,"sh":2,"sot":0,"tk":2,"fw":2,"fc":2}
