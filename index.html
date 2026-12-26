@@ -347,9 +347,9 @@ function avisosHoy() {
   var h = '<section class="card" id="avisos"><h2><span class="tag">🔔 Avisos de hoy</span> picks guardados al avisar</h2>';
   L.forEach(function (x) {
     var a = x.e.aviso, S = a.sel ? a.sel.filter(function (s) { return mercadoVisible(x.z[0], s.cat, s.lab); }) : a.sel, pk = S ? S[0] : a.pick, vl = S ? null : a.val;
-    h += '<div class="leg' + (vl || (S && S.length) ? ' oro' : '') + '"><b>' + (pk ? pct(pk.p) : S ? 'NO BET' : '—') + '</b><span>' + esc(x.z[2]) + ' – ' + esc(x.z[3]) + (x.e.e ? ' ' + insignia({ lg: x.z[0], d: x.z[1], h: x.z[2], a: x.z[3] }) : '') +
+    h += '<div class="leg' + (vl || (S && S.some(function (s) { return s.cat !== 'jug'; })) ? ' oro' : '') + '"><b>' + (pk ? pct(pk.p) : S ? 'NO BET' : '—') + '</b><span>' + esc(x.z[2]) + ' – ' + esc(x.z[3]) + (x.e.e ? ' ' + insignia({ lg: x.z[0], d: x.z[1], h: x.z[2], a: x.z[3] }) : '') +
       '<em>' + (NL[x.z[0]] || '') + ' · ' + esc(x.t) + ' · aviso ' + esc(a.t) + ' · ' + (a.conf ? 'alineaciones confirmadas' : '⚠ alineaciones no oficiales') + '</em>' +
-      (S ? (S.length ? S.map(function (s) { return '<em>✅ <b>' + esc(s.lab) + '</b> · ' + pct(s.p) + ' · bwin ' + num(s.o) + ' · valor +' + Math.round(s.ev * 100) + ' %' + (s.cat === 'jug' ? '' : res(x, s)) + '</em>'; }).join('') : '<em>🚫 Ningún pick pasa los filtros: no apostar</em>') :
+      (S ? (S.length ? S.map(function (s) { return '<em>' + marca(s) + '<b>' + esc(s.lab) + '</b> · ' + pct(s.p) + ' · bwin ' + num(s.o) + ' · valor +' + Math.round(s.ev * 100) + ' %' + (s.cat === 'jug' ? '' : res(x, s)) + '</em>'; }).join('') : '<em>🚫 Ningún pick pasa los filtros: no apostar</em>') :
       (pk ? '<em>Pick: <b>' + esc(pk.lab) + '</b>' + (pk.o ? ' · bwin ' + num(pk.o) : ' · cuota estimada') + res(x, pk) + '</em>' : '')) +
       (vl ? '<em><span class="joya">💎 ' + esc(vl.lab) + ' · ' + num(vl.o) + ' · +' + Math.round(vl.ev * 100) + ' %</span>' + res(x, vl) + '</em>' : '') +
       (S ? [] : [['📐', a.cor], ['🟨', a.tar]]).map(function (z) { var c = z[1]; return c ? '<em>' + z[0] + ' <b>' + esc(c.lab) + '</b> · ' + pct(c.p) + (c.o ? ' · bwin ' + num(c.o) : ' · cuota estimada') + res(x, c) + '</em>' : ''; }).join('') + '</span></div>';
@@ -545,6 +545,8 @@ function seleccion(all) {
   return { L: S, casi: K, doble: best, tipo: S.length ? 'simple' : best ? 'combi' : 'nobet' };
 }
 var NOMJ = { sh: 'disparos', sot: 'disparos a puerta', fc: 'faltas cometidas', tk: 'entradas', tc: 'tarjetas', as: 'asistencias' };
+// Los picks de jugadores van «en prueba» (26/12, decisión de Benito): se ven, se avisan y se miden, pero sin ✅ ni dorado hasta demostrar que ganan.
+function marca(s) { return s.cat === 'jug' ? '🧪 En prueba: ' : '✅ '; }
 function selJugadores() {
   var ahora = Date.now(), L = [];
   DATA.forEach(function (D, i) {
@@ -560,10 +562,10 @@ function jugFicha(x, n) {
   var ult = (j.ult || []).map(function (v) { return v == null ? '–' : v; }).join(' · ');
   var mot = ['Ritmo esperado: ' + String(j.lam).replace('.', ',') + ' ' + (NOMJ[j.st] || '') + ' en ~' + j.min + ' min (media del jugador por 90 × sus minutos como titular, ajustado a campo y rival)',
     'Últimos 5 partidos: ' + (ult || '—'), 'Muestra: ' + j.n + ' partidos del jugador desde 2025-26 (FotMob)',
-    'Alineación ' + (j.conf ? 'oficial' : 'probable (FotMob)'), 'Probabilidad: modelo propio de jugadores (backtest 2026: mejor que la media del jugador y que la de la liga)'];
+    'Alineación ' + (j.conf ? 'oficial' : 'probable (FotMob)'), 'Probabilidad: modelo propio de jugadores (de momento acierta menos que las cuotas de bwin)'];
   var rg = ['Sin cuota de Pinnacle para comparar: el valor sale solo de nuestro modelo.', j.conf ? 'Si le cambian pronto, baja mucho la probabilidad.' : 'Alineación aún no oficial: si no es titular, no lo apuestes.',
     'Confirma la cuota en bwin: si baja de ' + num(Math.max(SEL.omin, 1.05 / x.p)) + ' ya no hay valor.'];
-  return '<div class="selp"><div class="pick oro"><div class="big">' + pct(x.p) + '</div><div class="what"><b>' + esc(x.lab) + '</b><span>' + esc(partido(x.i)) + ' · ' + cuando(D) + '</span><span class="fi f1">mercado de jugador · fiabilidad ' + esc(j.fi) + ' · stake ' + nStake(x.p) + '</span></div>' + chipCuota(x) + '</div>' +
+  return '<div class="selp"><div class="pick"><div class="big">' + pct(x.p) + '</div><div class="what"><b>' + esc(x.lab) + '</b><span>' + esc(partido(x.i)) + ' · ' + cuando(D) + '</span><span class="fi f1">🧪 en prueba · mercado de jugador</span></div>' + chipCuota(x) + '</div>' +
     '<div class="kv"><div>Prob.<b>' + pct(x.p) + '</b></div><div>Cuota justa<b>' + num(1 / x.p) + '</b></div><div>bwin<b>' + num(x.o) + '</b></div><div>Valor<b class="pos">+' + Math.round(x.ev * 100) + ' %</b></div></div>' +
     '<ul>' + mot.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + rg.map(function (t) { return '<li class="rg">⚠ ' + esc(t) + '</li>'; }).join('') + '</ul>' +
     (REND && REND.jug && REND.jug.n ? '<p class="hint">Picks de jugador medidos: ' + REND.jug.n + ', acierta ' + pct(REND.jug.acierto) + (REND.jug.roi != null ? ', ROI ' + (REND.jug.roi >= 0 ? '+' : '') + Math.round(REND.jug.roi * 100) + ' %' : '') + '</p>' : '<p class="hint">Picks de jugador: aún sin resultados medidos (empezamos el 7/12).</p>') +
@@ -626,19 +628,19 @@ function especialSel(all) {
   legs.forEach(function (x) { o *= x.o; p *= x.p; });
   while (legs.length < 5 && o < 3 && LB.length) { var x = LB.shift(); legs.push(x); o *= x.o; p *= x.p; }
   if (legs.length < 3 || o < 2.5 || o > 8) return null;
-  return { legs: legs, p: p, o: Math.round(o * 100) / 100, ev: o * p - 1, nA: LA.length };
+  return { legs: legs, p: p, o: Math.round(o * 100) / 100, ev: o * p - 1, nA: LA.filter(function (x) { return x.cat !== 'jug'; }).length };
 }
 function especialCard(all) {
   var E = especialSel(all), h = '<section class="card combi" id="especial"><h2><span class="tag">Combinada especial</span> capricho de 2-3 € · picks filtrados</h2>';
   st.last.E = E;
   if (!E) return h + '<p class="empty">Hoy no hay combinada especial: no hay al menos 3 picks que pasen los filtros (Selección 1,31-1,65 con valor o refuerzos 1,10-1,30 sin valor negativo) que lleguen a cuota 2,50.</p></section>';
   E.legs.forEach(function (l) {
-    h += '<div class="leg' + (l.tipo === 'A' ? ' oro' : '') + '"><b>' + pct(l.p) + '</b><span>' + esc(l.lab) + '<em>' + esc(partido(l.i)) + ' · ' + cuando(DATA[l.i]) + ' · ' +
-      (l.tipo === 'A' ? '✅ Selección · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %' : '➕ refuerzo 1,10-1,30 · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %') + '</em></span>' + chipCuota(l) + '</div>';
+    h += '<div class="leg' + (l.tipo === 'A' && l.cat !== 'jug' ? ' oro' : '') + '"><b>' + pct(l.p) + '</b><span>' + esc(l.lab) + '<em>' + esc(partido(l.i)) + ' · ' + cuando(DATA[l.i]) + ' · ' +
+      (l.tipo === 'A' ? (l.cat === 'jug' ? '🧪 Jugador en prueba' : '✅ Selección') + ' · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %' : '➕ refuerzo 1,10-1,30 · valor ' + (l.ev >= 0 ? '+' : '') + Math.round(l.ev * 100) + ' %') + '</em></span>' + chipCuota(l) + '</div>';
   });
   h += '<div class="tot"><span>Todas a la vez</span><b>' + pct(E.p) + '</b><span class="odd">' + num(E.o) + '</span></div>' + gana(E.o) +
     '<p class="nota">Cuota justa ' + num(1 / E.p) + ' · valor de la combinada ' + (E.ev >= 0 ? '+' : '') + Math.round(E.ev * 100) + ' %. Cada pick añadido es otra oportunidad de fallar: por debajo del 50 % no entra en la tabla de stakes, así que solo 2-3 €. ' +
-    E.nA + ' de ' + E.legs.length + ' picks son de la Selección.</p><button class="addb" data-addx="e:0">＋ Añadir todas a mi apuesta</button></section>';
+    E.nA + ' de ' + E.legs.length + ' picks son de la Selección' + (E.legs.some(function (l) { return l.cat === 'jug'; }) ? ' y los 🧪 están en prueba' : '') + '.</p><button class="addb" data-addx="e:0">＋ Añadir todas a mi apuesta</button></section>';
   return h;
 }
 function selCard(all) {
@@ -646,12 +648,12 @@ function selCard(all) {
   var J = selJugadores(), q = R.doble;
   st.last.B = R.L.concat(J).concat(q ? [q] : []);
   R.L.forEach(function (x, n) { h += selFicha(x, n); });
-  if (J.length) { h += '<p class="hint" style="margin-top:12px"><b>Mercados de jugadores</b></p>'; J.forEach(function (x, n) { h += jugFicha(x, R.L.length + n); }); }
+  if (J.length) { h += '<p class="hint" style="margin-top:12px"><b>🧪 Jugadores en prueba</b> · se avisan y se miden, pero aún no han demostrado que ganan</p>'; J.forEach(function (x, n) { h += jugFicha(x, R.L.length + n); }); }
   if (q) {
     h += '<p class="hint" style="margin-top:12px"><b>Doble seguro</b> · dos picks de ' + num(SEL.dmin) + ' a ' + num(SEL.dmax) + ' sin valor negativo, del mismo día</p>' + selFicha(q.a) + selFicha(q.b) +
       '<div class="tot"><span>Las dos a la vez</span><b>' + pct(q.p) + '</b><span class="odd">' + num(q.o) + '</span></div><p class="hint">Cuota justa ' + num(1 / q.p) + ' · valor ' + (q.ev >= 0 ? '+' : '') + Math.round(q.ev * 100) + ' % · stake ' + nStake(q.p) + '. Tienen que entrar las dos.</p><button class="addb" data-addx="b:' + (st.last.B.length - 1) + '">＋ Añadir el doble a mi apuesta</button>';
   }
-  if (!R.L.length && !J.length && !q) h += '<div class="nobet">NO BET</div><p class="empty">Ningún pick con cuota bwin real entre ' + num(SEL.omin) + ' y ' + num(SEL.omax) + ' y valor de +' + Math.round(SEL.evmin * 100) + ' % o más, ni un doble de ' + num(SEL.dmin) + '-' + num(SEL.dmax) + ' que lo cumpla. Mejor no apostar que apostar sin motivo.</p><p class="hint">Goles y resultado solo entran cuando llegan las cuotas de Pinnacle (~45 min antes de cada partido): vuelve a mirar entonces o espera al aviso.</p>';
+  if (!R.L.length && !q) h += '<div class="nobet">NO BET</div><p class="empty">Ningún pick con cuota bwin real entre ' + num(SEL.omin) + ' y ' + num(SEL.omax) + ' y valor de +' + Math.round(SEL.evmin * 100) + ' % o más, ni un doble de ' + num(SEL.dmin) + '-' + num(SEL.dmax) + ' que lo cumpla. Mejor no apostar que apostar sin motivo.</p><p class="hint">Goles y resultado solo entran cuando llegan las cuotas de Pinnacle (~45 min antes de cada partido): vuelve a mirar entonces o espera al aviso.</p>';
   if (R.casi && R.casi.length) {
     h += '<details class="casi" style="margin-top:12px"><summary><b>🔍 En observación · no apostar</b> · ' + R.casi.length + ' casi pick' + (R.casi.length > 1 ? 's' : '') + ' con valor de +' + num(SEL.casi * 100) + ' a +' + Math.round(SEL.evmin * 100) + ' %</summary>';
     R.casi.forEach(function (x) { h += '<div class="leg"><b>' + pct(x.p) + '</b><span>' + esc(x.lab) + '<em>' + esc(partido(x.i)) + ' · ' + cuando(DATA[x.i]) + ' · bwin ' + num(x.o) + ' · justa ' + num(1 / x.p) + ' · valor +' + num(Math.round(x.ev * 1000) / 10) + ' %</em></span></div>'; });
@@ -786,7 +788,7 @@ function render() {
     m += '<article class="match' + (st.open === i ? ' open' : '') + '"><button class="mh" data-open="' + i + '"><span class="teams">' + esc(d.h) + ' <i>–</i> ' + esc(d.a) + (function () { var b = null; d.s.forEach(function (q) { if (!mercadoVisible(d.lg, q[1], q[0])) return; var c = cuota(i, q), ev = oroEv({ i: i, lab: q[0], cat: q[1], p: q[2], o: c.o, est: c.est }); if (ev && (!b || ev > b.ev)) b = { lab: q[0], ev: ev, o: c.o }; }); return b ? ' <span class="joya">💎 ' + esc(b.lab) + ' · ' + num(b.o) + ' · +' + Math.round(b.ev * 100) + ' %</span>' : ''; })() + '</span><span class="when">' + insignia(d) + cuando(d) + '</span></button>';
     if (st.open === i) {
       var vv = vivo(d) || {};
-      if (vv.aviso && vv.aviso.sel) m += '<p class="nota">🔔 Aviso de las ' + esc(vv.aviso.t) + ': ' + (vv.aviso.sel.length ? vv.aviso.sel.map(function (s) { return '✅ <b>' + esc(s.lab) + '</b> ' + pct(s.p) + ' · bwin ' + num(s.o) + ' · +' + Math.round(s.ev * 100) + ' %'; }).join(' · ') : '🚫 NO BET (ningún pick pasa los filtros)') + '</p>';
+      if (vv.aviso && vv.aviso.sel) m += '<p class="nota">🔔 Aviso de las ' + esc(vv.aviso.t) + ': ' + (vv.aviso.sel.length ? vv.aviso.sel.map(function (s) { return marca(s) + '<b>' + esc(s.lab) + '</b> ' + pct(s.p) + ' · bwin ' + num(s.o) + ' · +' + Math.round(s.ev * 100) + ' %'; }).join(' · ') : '🚫 NO BET (ningún pick pasa los filtros)') + '</p>';
       else if (vv.aviso && vv.aviso.pick) m += '<p class="nota">🔔 Aviso de las ' + esc(vv.aviso.t) + ' (' + (vv.aviso.conf ? 'alineaciones confirmadas' : 'alineaciones no oficiales') + '): <b>' + esc(vv.aviso.pick.lab) + '</b> ' + pct(vv.aviso.pick.p) + (vv.aviso.pick.o ? ' · bwin ' + num(vv.aviso.pick.o) : '') + (vv.aviso.val ? ' · 💎 ' + esc(vv.aviso.val.lab) + ' +' + Math.round(vv.aviso.val.ev * 100) + ' %' : '') + '</p>';
       m += '<div class="mb"><div class="facts"><span>Árbitro: <b>' + esc(vv.arb || d.arb || 'sin designar') + '</b></span><span>Alineaciones: <b>' + esc(vv.ali || d.ali || 'sin confirmar (≈1 h antes)') + '</b></span></div>';
       var ex = function (t, v) { return v && v[0] != null && v[1] != null ? '<span>' + t + ' <b>' + v[0] + ' – ' + v[1] + '</b></span>' : ''; };

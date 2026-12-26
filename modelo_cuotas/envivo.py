@@ -216,6 +216,12 @@ def txt_sel(L):
     return ' | '.join(f"{x['lab']} · {round(x['p'] * 100)} % · bwin {str(x['o']).replace('.', ',')} · valor +{round(x['ev'] * 100)} %" for x in L) if L else 'NO BET (ningún pick pasa los filtros)'
 
 
+def lineas_sel(S, pre=''):
+    """Texto del aviso: ✅ para la Selección y 🧪 para los picks de jugadores, que van en prueba (26/12, decisión de Benito: sin ✅, pero se siguen avisando)."""
+    a, b = [x for x in S if x['cat'] != 'jug'], [x for x in S if x['cat'] == 'jug']
+    return ([f"✅ {pre}{txt_sel(a)}"] if a else []) + ([f"🧪 En prueba: {pre}{txt_sel(b)}"] if b else [])
+
+
 def cuotas_previas(L):
     """~45 min antes: 1 petición (lote) a OddsPapi con las cuotas bwin de los partidos de esa hora, ya con alineaciones.
     Se ajustan sus probabilidades al mercado y se guardan en datos.json / cuotas.json."""
@@ -370,13 +376,13 @@ def main():
                 if not conf(q): ali = '⚠ Alineaciones aún NO oficiales a 25 min'
                 tit = f"⚽ Empieza a las {t}: {m['h']} – {m['a']}"
                 arb = (p.get(q) or {}).get('arb'); S = sel_partido(liga, m)
-                cuerpo = f"{ali.split(' · ')[0][:70]}" + (f"\n👤 Árbitro: {arb[:40]}" if arb else '') + ''.join(f"\n✅ {txt_sel([x])}" for x in S) + ('' if S else '\n🚫 NO BET: ningún pick pasa los filtros') + ("\nRevisa la cuota real en bwin antes de apostar." if S else '')
+                cuerpo = f"{ali.split(' · ')[0][:70]}" + (f"\n👤 Árbitro: {arb[:40]}" if arb else '') + ('' if any(x['cat'] != 'jug' for x in S) else '\n🚫 NO BET: ningún pick de la Selección') + ''.join('\n' + x for x in lineas_sel(S)) + ("\nRevisa la cuota real en bwin antes de apostar." if S else '')
             else:
                 L.sort(key=lambda x: ['primera', 'champions', 'europa', 'premier', 'seriea', 'bundesliga', 'portugal', 'belgica', 'segunda'].index(x[0]) if x[0] in ('primera', 'champions', 'europa', 'premier', 'seriea', 'bundesliga', 'portugal', 'belgica', 'segunda') else 9)
                 tit = f"⚽ Empieza a las {t}: {L[0][1]['h']} – {L[0][1]['a']} y {len(L) - 1} más"
-                sl = [(m, sel_partido(lg, m)) for lg, m, _ in L]; sl.sort(key=lambda z: not z[1])   # primero los partidos con pick
-                nb = sum(1 for _, S in sl if not S)
-                cuerpo = '\n'.join(f"✅ {m['h']} – {m['a']}: {txt_sel(S)}" for m, S in sl if S)[:600] + (f"\n🚫 NO BET en {nb} partido{'s' if nb > 1 else ''}" if nb else '') + ('\nAlineaciones confirmadas. Picks guardados en la app (TODOS).' if all(conf(x[2]) for x in L) else '\n⚠ Alguna alineación aún no es oficial.')
+                sl = [(m, sel_partido(lg, m)) for lg, m, _ in L]; sl.sort(key=lambda z: (not any(x['cat'] != 'jug' for x in z[1]), not z[1]))   # primero los partidos con pick
+                nb = sum(1 for _, S in sl if not any(x['cat'] != 'jug' for x in S))   # los de jugadores, en prueba, no cuentan como pick
+                cuerpo = '\n'.join(l for m, S in sl for l in lineas_sel(S, f"{m['h']} – {m['a']}: "))[:600] + (f"\n🚫 NO BET en {nb} partido{'s' if nb > 1 else ''}" if nb else '') + ('\nAlineaciones confirmadas. Picks guardados en la app (TODOS).' if all(conf(x[2]) for x in L) else '\n⚠ Alguna alineación aún no es oficial.')
             n = enviar(subs, tit, cuerpo, 'k' + hora, [x[0] for x in L], url='./#avisos') if subs else 0
             print('Aviso', hora, len(L), 'partidos ->', n, 'móviles')
             av += [x[2] for x in L]
