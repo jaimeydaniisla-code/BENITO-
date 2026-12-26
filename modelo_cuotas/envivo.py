@@ -223,8 +223,9 @@ def lineas_sel(S, pre=''):
 
 
 def ahorrar(G, hoy):
-    """Para llegar a fin de mes con bwin y Pinnacle (27/12, decisión de Benito): si se gasta más deprisa de lo que toca, no se repasan las horas
-    en las que solo juega la Serie A, la que más peticiones gasta. Si coincide con otras ligas, se pide igual. Se guardan 30 para Pinnacle."""
+    """Para llegar a fin de mes (27/12, decisión de Benito): la Serie A solo se pide antes del partido, no por la mañana (cuotas.yml).
+    Si además se gasta más deprisa de lo que toca, en las horas en que solo juega ella se pide bwin sin Pinnacle (1 petición en vez de 2):
+    sus picks de córners y tarjetas salen del modelo propio. Se guardan 30 peticiones para Pinnacle en las demás."""
     if G.LIGAS_PEDIR != ['seriea']: return False
     try: g = json.load(open(G.CONT)).get(hoy.strftime('%Y-%m'), 0)
     except Exception: return False
@@ -244,7 +245,7 @@ def cuotas_previas(L):
     G.HORAS, G.DIAS = 1.3, 1; G.PIN = True
     G.LIGAS_PEDIR = sorted({x[0] for x in L if x[0] in G.TORNEOS and x[0] not in SIN_CIERRE})   # ligas nuevas: solo cuotas de apertura (ahorro de peticiones)
     if not G.LIGAS_PEDIR: return
-    if ahorrar(G, dt.datetime.now(MAD)): print('Cupo justo: Serie A sola, se quedan las cuotas de la mañana'); return
+    if ahorrar(G, dt.datetime.now(MAD)): G.PIN = False; print('Cupo justo: Serie A sola, se pide bwin sin Pinnacle')
     try: G.pedir()
     except Exception as e: print('Cuotas previas: fallo al pedir', repr(e)[:100]); return
     cu = json.load(open(G.CUOTAS, encoding='utf-8'))
@@ -256,6 +257,9 @@ def cuotas_previas(L):
             if v.get('pl'): m['pl'] = v['pl']
             try: mercado.ajustar(m)
             except Exception as e: print('  ajuste falló', m['h'], m['a'], e)
+            if not m.get('mkc'):   # sin cuotas de la mañana (Serie A), la mezcla de córners y tarjetas aún no se ha hecho
+                try: mercado.mezclar_conteos(m)
+                except Exception as e: print('  mezcla falló', m['h'], m['a'], e)
 
 
 def apuntar_picks(liga, m, hora):
