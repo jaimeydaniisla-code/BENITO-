@@ -213,6 +213,12 @@ def lote(bookmaker, ids):
     return nombres(out)
 
 
+def va_justo(gastado, limite, hoy):
+    """¿Hay que ahorrar? (27/12, decisión de Benito: no antes de que haga falta). Solo si quedan 100 o menos Y se ha gastado más de lo que toca a esa fecha, guardando 30 para Pinnacle."""
+    dias = ((hoy.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)).day
+    return limite - gastado <= 100 and gastado > (limite - 30) * hoy.day / dias
+
+
 def pedir():
     if not KEY:
         print('Sin ODDSPAPI_KEY'); return
@@ -228,9 +234,10 @@ def pedir():
     reserva = int(os.environ.get('CUOTAS_RESERVA', '0') or 0)   # la pasada de la mañana no se come el cupo del cierre (prioritario)
     if reserva and limite - gastado < reserva:
         print(f'Quedan {limite - gastado} peticiones (< {reserva} de reserva para el cierre): se omite la pasada de la mañana'); return
-    if os.environ.get('CUOTAS_RITMO') == '1':   # 27/12, decisión de Benito: si se gasta más deprisa de lo que toca, se guarda el cupo para los avisos de antes del partido
-        dias = ((ahora.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)).day; toca = (limite - 30) * ahora.day / dias
-        if gastado > toca: print(f'Cupo justo ({gastado} gastadas, tocan {toca:.0f}): se omite la pasada de la mañana'); return
+    global LIGAS_PEDIR
+    if os.environ.get('CUOTAS_AHORRO') == '1' and va_justo(gastado, limite, ahora):   # solo pasadas de la mañana
+        if DIAS == 0: print(f'Quedan {limite - gastado} peticiones: se omite la pasada de las 10:30 y se guardan para los avisos'); return
+        LIGAS_PEDIR = [l for l in LIGAS_PEDIR if l != 'seriea']; print(f'Quedan {limite - gastado} peticiones: la Serie A solo se pide antes del partido')
     global MAXPET
     MAXPET = min(MAXPET, limite - gastado)
     def ko(m): return dt.datetime.fromisoformat(m['d'] + 'T' + (m.get('t') or '23:59')).replace(tzinfo=MAD)

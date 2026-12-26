@@ -31,11 +31,11 @@ jobs:
       - name: Pedir cuotas de bwin
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
-          CUOTAS_LIGAS: ${{ inputs.ligas || 'primera,segunda,premier,champions,europa,bundesliga,portugal,belgica' }}   # sin Serie A: solo se pide antes del partido (27/12, ahorro de cupo)
+          CUOTAS_LIGAS: ${{ inputs.ligas }}
           CUOTAS_DIAS: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '0' || '4' }}
           CUOTAS_PIN: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '1' || '' }}
           CUOTAS_RESERVA: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '60' || '0' }}
-          CUOTAS_RITMO: ${{ github.event.schedule == '30 9 * * *' && '1' || '' }}   # la de las 10:30 se salta si el cupo va justo
+          CUOTAS_AHORRO: ${{ github.event_name == 'schedule' && '1' || '' }}   # recorta solo cuando quedan 100 peticiones o menos y se va por encima del ritmo
           CUOTAS_MAXPET: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '8' || '40' }}
         run: python modelo_cuotas/generar_cuotas.py
       - name: Guardar

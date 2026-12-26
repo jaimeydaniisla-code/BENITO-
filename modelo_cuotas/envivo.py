@@ -223,14 +223,11 @@ def lineas_sel(S, pre=''):
 
 
 def ahorrar(G, hoy):
-    """Para llegar a fin de mes (27/12, decisión de Benito): la Serie A solo se pide antes del partido, no por la mañana (cuotas.yml).
-    Si además se gasta más deprisa de lo que toca, en las horas en que solo juega ella se pide bwin sin Pinnacle (1 petición en vez de 2):
-    sus picks de córners y tarjetas salen del modelo propio. Se guardan 30 peticiones para Pinnacle en las demás."""
+    """Con pocas peticiones (G.va_justo), en las horas en que solo juega la Serie A se pide bwin sin Pinnacle: 1 petición en vez de 2.
+    Sus picks de córners y tarjetas salen del modelo propio (27/12, decisión de Benito)."""
     if G.LIGAS_PEDIR != ['seriea']: return False
-    try: g = json.load(open(G.CONT)).get(hoy.strftime('%Y-%m'), 0)
+    try: return G.va_justo(json.load(open(G.CONT)).get(hoy.strftime('%Y-%m'), 0), G.LIMITE_MES, hoy)
     except Exception: return False
-    dias = (hoy.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)
-    return g > (G.LIMITE_MES - 30) * hoy.day / dias.day
 
 
 def cuotas_previas(L):
