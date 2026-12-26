@@ -70,7 +70,7 @@ def main():
                 except Exception as e:
                     print('AVISO FotMob', m['h'], m['a'], repr(e)[:80]); c = None
                 if not c: continue
-                lu = c.get('lineup') or {}; conf = 1 if (lu.get('lineupType') or '') not in ('predicted', 'probable', '') else 0
+                lu = c.get('lineup') or {}; conf = 1 if (lu.get('lineupType') or '') not in ('predicted', 'probable', 'lastStarting11', '') else 0
                 tit = {}
                 for lado, eq in ((1, lu.get('homeTeam') or {}), (0, lu.get('awayTeam') or {})):
                     for p in eq.get('starters') or []:
