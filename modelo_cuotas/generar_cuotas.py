@@ -228,6 +228,9 @@ def pedir():
     reserva = int(os.environ.get('CUOTAS_RESERVA', '0') or 0)   # la pasada de la mañana no se come el cupo del cierre (prioritario)
     if reserva and limite - gastado < reserva:
         print(f'Quedan {limite - gastado} peticiones (< {reserva} de reserva para el cierre): se omite la pasada de la mañana'); return
+    if os.environ.get('CUOTAS_RITMO') == '1':   # 27/12, decisión de Benito: si se gasta más deprisa de lo que toca, se guarda el cupo para los avisos de antes del partido
+        dias = ((ahora.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)).day; toca = (limite - 30) * ahora.day / dias
+        if gastado > toca: print(f'Cupo justo ({gastado} gastadas, tocan {toca:.0f}): se omite la pasada de la mañana'); return
     global MAXPET
     MAXPET = min(MAXPET, limite - gastado)
     def ko(m): return dt.datetime.fromisoformat(m['d'] + 'T' + (m.get('t') or '23:59')).replace(tzinfo=MAD)
