@@ -7,9 +7,11 @@ import pandas as pd
 from scipy.stats import nbinom, poisson
 
 HL = 100000       # vida media en días (backtest 06/12: sin decaimiento es lo mejor; 150 y 365 días empeoran)
-K_JUG = 1.0       # partidos de 90' ficticios con la media del tipo de jugador (backtest: 1 mejor que 0,5, 1,5 y 3)
+# Ajustes del 26/12/2026 con el historial limpio (el anterior tenía un 59 % de partidos copiados). Elegidos con octubre y la primera mitad de
+# noviembre (3.130 titulares) y confirmados del 16/11 al 22/12 (5.097): mejoran en los dos tramos.
+K_JUG = {'sh': 2.0, 'sot': 3.0, 'fc': 6.0, 'fw': 6.0, 'tk': 3.0, 'as': 12.0, 'tc': 20.0, 'sv': 3.0}   # partidos de 90' ficticios con la media de su tipo: más = menos confianza en el jugador
 K_RIV = 6.0       # partidos ficticios con la media de la liga para el rival
-USAR_RIVAL = False   # backtest 06/12: el factor rival no mejora (ligeramente peor); se deja apagado
+USAR_RIVAL = {'sh', 'sot', 'fc'}   # lo que concede o provoca el rival ayuda en tiros y faltas; en entradas empeora y en el resto no cambia
 # estadística -> columna del rival que la explica ('c' = lo que el rival concede: suma de esa estadística de sus contrarios;
 # 'p' = lo que el rival provoca: suma de otra estadística de sus propios jugadores)
 RIVAL = {'sh': ('c', 'sh'), 'sot': ('c', 'sot'), 'as': ('c', 'as'), 'fc': ('p', 'fw'), 'tc': ('p', 'fw'), 'fw': ('p', 'fc'), 'tk': ('p', 'sh'), 'sv': ('p', 'sot')}
@@ -76,10 +78,10 @@ class ModeloJugadores:
         """λ esperado de la estadística s para el jugador pid. None si no hay historial del jugador."""
         if not self.ok or pid not in self.P.index: return None
         p = self.P.loc[pid]; mu = self.mu.get(p.tipo, {}).get(s, 0)
-        r90 = (p[s] + K_JUG * mu) / (p.m90 + K_JUG)
+        kj = K_JUG.get(s, 3.0); r90 = (p[s] + kj * mu) / (p.m90 + kj)
         if minutos is None: minutos = self.min_tit.get(pid, 75.0) if titular else 20.0
         f_loc = self.loc.get((lg, s), (1.0, 1.0))[0 if loc else 1]
-        return r90 * minutos / 90.0 * (self.rival(s, opp, lg) if USAR_RIVAL else 1.0) * f_loc
+        return r90 * minutos / 90.0 * (self.rival(s, opp, lg) if s in USAR_RIVAL else 1.0) * f_loc
 
     @staticmethod
     def prob(lam, k, s, alpha=None):

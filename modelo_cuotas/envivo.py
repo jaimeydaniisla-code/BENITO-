@@ -39,7 +39,10 @@ def clave(n):
 def fm_get(u):
     req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'})
     h = urllib.request.urlopen(req, timeout=40).read().decode('utf-8', 'ignore')
-    return json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    p = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    mid = u.partition('#')[2]; got = str((p.get('general') or {}).get('matchId') or '')   # '#número' = partido pedido
+    if mid.isdigit() and got and got != mid: raise ValueError(f'FotMob devolvió otro partido ({got} en vez de {mid})')   # para la misma pareja de equipos da siempre el último
+    return p
 
 
 def estad(g):
@@ -269,7 +272,7 @@ def rellenar(previo, ahora, maximo=8):
                 sc = difflib.SequenceMatcher(None, kh, clave(x['home']['name'])).ratio() + difflib.SequenceMatcher(None, ka, clave(x['away']['name'])).ratio()
                 if sc > best: best, f0 = sc, x
             if not f0 or best < 1.5: P[q]['cor'] = None; continue
-            cor, tar = estad(fm_get('https://www.fotmob.com' + f0['pageUrl'].split('#')[0])['content'])
+            cor, tar = estad(fm_get('https://www.fotmob.com' + f0['pageUrl'])['content'])
             P[q]['cor'], P[q]['tar'] = cor, tar; n += 1
         except Exception as ex:
             print('  AVISO rellenar', q, repr(ex)[:80])
@@ -322,7 +325,7 @@ def main():
                 if mn and e['e'] == 'j': e['min'] = mn
             if ko - ahora <= dt.timedelta(minutes=ANTES) and not st.get('finished'):
                 try:
-                    g = fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content']
+                    g = fm_get('https://www.fotmob.com' + f['pageUrl'])['content']
                     ali = alineacion(g, m['h'], m['a'])
                     if ali: e['ali'] = ali
                     ref = ((g.get('matchFacts') or {}).get('infoBox') or {}).get('Referee') or {}
@@ -332,7 +335,7 @@ def main():
             qq = f"{liga}|{m['d']}|{m['h']}|{m['a']}"
             if st.get('finished') and 'cor' not in (p.get(qq) or {}):
                 try:   # córners y tarjetas finales (para resolver al momento sin esperar al CSV)
-                    g = fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content']
+                    g = fm_get('https://www.fotmob.com' + f['pageUrl'])['content']
                     cor, tar = estad(g)
                     if cor: e['cor'] = cor
                     if tar: e['tar'] = tar

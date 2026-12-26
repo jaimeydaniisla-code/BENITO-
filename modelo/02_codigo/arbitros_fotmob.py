@@ -8,7 +8,8 @@ import generar_datos as G   # fija LALIGA_DATA al histórico del repo
 from generar_datos import fm_get, norm, casar, MAD
 from data import load_sp1
 OUT = os.path.join(HERE, '..', '01_datos', 'arbitros_fotmob.csv')
-TEMPORADAS = [None] if os.environ.get('ARB_SOLO_ACTUAL') else ['2021/2022', '2022/2023', '2023/2024', '2024/2025', '2025/2026', None]   # None = temporada actual
+TEMPORADAS = [None]   # solo la temporada actual y partidos recién jugados: para los antiguos FotMob devuelve el último entre los dos equipos (26/12/2026)
+LIMITE = (dt.date.today() - dt.timedelta(days=21)).isoformat()
 MAXP = int(os.environ.get('ARB_MAXP', '1500'))
 
 
@@ -41,12 +42,12 @@ def main():
     for t in TEMPORADAS:
         for f in partidos(t):
             mid = str(f.get('id'))
-            if mid in hechos or not f.get('pageUrl'): continue
+            if mid in hechos or not f.get('pageUrl') or f['status']['utcTime'][:10] < LIMITE: continue
             if n >= MAXP: break
             h, a = mapa(f['home']['name']), mapa(f['away']['name'])
             if not h or not a: continue
             try:
-                g = fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content']
+                g = fm_get('https://www.fotmob.com' + f['pageUrl'])['content']
                 ib = (g.get('matchFacts') or {}).get('infoBox') or {}
                 ref = (ib.get('Referee') or {}).get('text')
                 ref = ref or 'sin dato'   # FotMob no tiene árbitro en ~30 % de partidos antiguos: no se vuelve a pedir

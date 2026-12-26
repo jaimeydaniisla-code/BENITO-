@@ -558,7 +558,7 @@ function selJugadores() {
 function jugFicha(x, n) {
   var j = x.j, D = DATA[x.i];
   var ult = (j.ult || []).map(function (v) { return v == null ? '–' : v; }).join(' · ');
-  var mot = ['Ritmo esperado: ' + String(j.lam).replace('.', ',') + ' ' + (NOMJ[j.st] || '') + ' en ~' + j.min + ' min (media del jugador por 90 × sus minutos como titular, ajustado a local/visitante)',
+  var mot = ['Ritmo esperado: ' + String(j.lam).replace('.', ',') + ' ' + (NOMJ[j.st] || '') + ' en ~' + j.min + ' min (media del jugador por 90 × sus minutos como titular, ajustado a campo y rival)',
     'Últimos 5 partidos: ' + (ult || '—'), 'Muestra: ' + j.n + ' partidos del jugador desde 2025-26 (FotMob)',
     'Alineación ' + (j.conf ? 'oficial' : 'probable (FotMob)'), 'Probabilidad: modelo propio de jugadores (backtest 2026: mejor que la media del jugador y que la de la liga)'];
   var rg = ['Sin cuota de Pinnacle para comparar: el valor sale solo de nuestro modelo.', j.conf ? 'Si le cambian pronto, baja mucho la probabilidad.' : 'Alineación aún no oficial: si no es titular, no lo apuestes.',

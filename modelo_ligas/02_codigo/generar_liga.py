@@ -72,7 +72,10 @@ def fm_get(u):
     import re
     req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'})
     h = urllib.request.urlopen(req, timeout=40).read().decode('utf-8', 'ignore')
-    return json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    p = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    mid = u.partition('#')[2]; got = str((p.get('general') or {}).get('matchId') or '')   # '#número' = partido pedido
+    if mid.isdigit() and got and got != mid: raise ValueError(f'FotMob devolvió otro partido ({got} en vez de {mid})')   # para la misma pareja de equipos da siempre el último
+    return p
 
 
 def fm_calendario(equipos, hoy):
@@ -93,7 +96,7 @@ def fm_calendario(equipos, hoy):
         h, a = mapa(f['home']['name']), mapa(f['away']['name'])
         if not h or not a:
             sin.add((f['home']['name'], f['away']['name'])); continue
-        out.append({'h': h, 'a': a, 'ko': ko, 'ronda': f.get('round'), 'url': f['pageUrl'].split('#')[0]})
+        out.append({'h': h, 'a': a, 'ko': ko, 'ronda': f.get('round'), 'url': f['pageUrl']})
     if sin: print('AVISO FotMob ' + NOMBRE + ' sin casar:', sorted(sin)[:6])
     return sorted(out, key=lambda r: r['ko'])
 

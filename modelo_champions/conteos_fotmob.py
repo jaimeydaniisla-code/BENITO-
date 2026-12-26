@@ -43,7 +43,7 @@ def main(clave):
         mid = str(f.get('id'))
         if not f['status'].get('finished') or mid in cache or not f.get('pageUrl'): continue
         try:
-            e = estad(fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content'])
+            e = estad(fm_get('https://www.fotmob.com' + f['pageUrl'])['content'])
             if e: cache[mid] = {'h': f['home']['name'], 'a': f['away']['name'], **e}; nuevos += 1
             time.sleep(0.4)
         except Exception as ex:

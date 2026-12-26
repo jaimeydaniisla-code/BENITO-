@@ -6,7 +6,8 @@ from zoneinfo import ZoneInfo
 MAD = ZoneInfo('Europe/Madrid')
 HERE = os.path.dirname(os.path.abspath(__file__)); DIR = os.path.join(HERE, 'datos'); os.makedirs(DIR, exist_ok=True)
 LIGAS = {'primera': (87, 'laliga'), 'premier': (47, 'premier-league'), 'seriea': (55, 'serie'), 'bundesliga': (54, 'bundesliga'), 'portugal': (61, 'liga-portugal'), 'belgica': (40, 'first-division-a')}
-TEMPORADAS = ['2025/2026', None]   # None = temporada actual
+TEMPORADAS = [None]   # None = temporada actual. Las anteriores no se pueden pedir: FotMob devuelve el último partido entre los dos equipos
+DIAS_ATRAS = 21       # por lo mismo, solo se piden partidos recién jugados
 # título de FotMob -> nombre corto
 CAMPOS = {'Minutes played': 'min', 'Total shots': 'sh', 'Shots on target': 'sot', 'Assists': 'as', 'Fouls committed': 'fc',
           'Was fouled': 'fw', 'Tackles': 'tk', 'Saves': 'sv', 'Offsides': 'off'}
@@ -15,7 +16,10 @@ CAMPOS = {'Minutes played': 'min', 'Total shots': 'sh', 'Shots on target': 'sot'
 def fm_get(u):
     req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'})
     h = urllib.request.urlopen(req, timeout=40).read().decode('utf-8', 'ignore')
-    return json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    p = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    mid = u.partition('#')[2]; got = str((p.get('general') or {}).get('matchId') or '')   # '#número' = partido pedido
+    if mid.isdigit() and got and got != mid: raise ValueError(f'FotMob devolvió otro partido ({got} en vez de {mid})')   # para la misma pareja de equipos da siempre el último
+    return p
 
 
 def partidos(lid, slug, temp):
@@ -53,7 +57,7 @@ def filas(c, f, liga):
 def main():
     maxp = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 3000
     temps = [None] if '--solo-actual' in sys.argv else TEMPORADAS
-    n = 0
+    n = 0; limite = (dt.date.today() - dt.timedelta(days=DIAS_ATRAS)).isoformat()
     for liga, (lid, slug) in LIGAS.items():
         fn = os.path.join(DIR, f'{liga}.jsonl')
         hechos = set()
@@ -67,9 +71,9 @@ def main():
                 try: L = partidos(lid, slug, t)
                 except Exception as e: print('AVISO', liga, t, repr(e)[:80]); continue
                 for f in L:
-                    if f['id'] in hechos or n >= maxp: continue
+                    if f['id'] in hechos or n >= maxp or f['status']['utcTime'][:10] < limite: continue
                     try:
-                        rows = filas(fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content'], f, liga)
+                        rows = filas(fm_get('https://www.fotmob.com' + f['pageUrl'])['content'], f, liga)
                     except Exception as e:
                         print('AVISO partido', f['home']['name'], f['away']['name'], repr(e)[:60]); continue
                     n += 1; nuevos += 1; hechos.add(f['id'])

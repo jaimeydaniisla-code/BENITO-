@@ -199,7 +199,10 @@ def aplicar_fdorg(jor, ahora):
 def fm_get(u):
     req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'})
     h = urllib.request.urlopen(req, timeout=40).read().decode('utf-8', 'ignore')
-    return json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    p = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S).group(1))['props']['pageProps']
+    mid = u.partition('#')[2]; got = str((p.get('general') or {}).get('matchId') or '')   # '#número' = partido pedido
+    if mid.isdigit() and got and got != mid: raise ValueError(f'FotMob devolvió otro partido ({got} en vez de {mid})')   # para la misma pareja de equipos da siempre el último
+    return p
 
 
 def aplicar_fotmob(jor, ahora, liga_id=87, slug='laliga', horas=120):
@@ -226,7 +229,7 @@ def aplicar_fotmob(jor, ahora, liga_id=87, slug='laliga', horas=120):
         if ko > ahora + dt.timedelta(hours=horas):
             continue
         try:
-            g = fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content']
+            g = fm_get('https://www.fotmob.com' + f['pageUrl'])['content']
         except Exception as e:
             print('AVISO FotMob partido:', m['h'], m['a'], repr(e)[:100]); continue
         ref = ((g.get('matchFacts') or {}).get('infoBox') or {}).get('Referee') or {}

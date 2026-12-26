@@ -66,7 +66,7 @@ def main():
                 if M is None: M = ModeloJugadores().fit(H, ahora.strftime('%Y-%m-%d'))
                 try:
                     f = partido_fotmob(liga, m)
-                    c = fm_get('https://www.fotmob.com' + f['pageUrl'].split('#')[0])['content'] if f else None
+                    c = fm_get('https://www.fotmob.com' + f['pageUrl'])['content'] if f else None
                 except Exception as e:
                     print('AVISO FotMob', m['h'], m['a'], repr(e)[:80]); c = None
                 if not c: continue
