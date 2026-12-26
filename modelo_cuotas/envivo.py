@@ -222,6 +222,16 @@ def lineas_sel(S, pre=''):
     return ([f"✅ {pre}{txt_sel(a)}"] if a else []) + ([f"🧪 En prueba: {pre}{txt_sel(b)}"] if b else [])
 
 
+def ahorrar(G, hoy):
+    """Para llegar a fin de mes con bwin y Pinnacle (27/12, decisión de Benito): si se gasta más deprisa de lo que toca, no se repasan las horas
+    en las que solo juega la Serie A, la que más peticiones gasta. Si coincide con otras ligas, se pide igual. Se guardan 30 para Pinnacle."""
+    if G.LIGAS_PEDIR != ['seriea']: return False
+    try: g = json.load(open(G.CONT)).get(hoy.strftime('%Y-%m'), 0)
+    except Exception: return False
+    dias = (hoy.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)
+    return g > (G.LIMITE_MES - 30) * hoy.day / dias.day
+
+
 def cuotas_previas(L):
     """~45 min antes: 1 petición (lote) a OddsPapi con las cuotas bwin de los partidos de esa hora, ya con alineaciones.
     Se ajustan sus probabilidades al mercado y se guardan en datos.json / cuotas.json."""
@@ -234,6 +244,7 @@ def cuotas_previas(L):
     G.HORAS, G.DIAS = 1.3, 1; G.PIN = True
     G.LIGAS_PEDIR = sorted({x[0] for x in L if x[0] in G.TORNEOS and x[0] not in SIN_CIERRE})   # ligas nuevas: solo cuotas de apertura (ahorro de peticiones)
     if not G.LIGAS_PEDIR: return
+    if ahorrar(G, dt.datetime.now(MAD)): print('Cupo justo: Serie A sola, se quedan las cuotas de la mañana'); return
     try: G.pedir()
     except Exception as e: print('Cuotas previas: fallo al pedir', repr(e)[:100]); return
     cu = json.load(open(G.CUOTAS, encoding='utf-8'))
