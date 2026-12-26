@@ -7,8 +7,8 @@ id,Date,HomeTeam,AwayTeam,Referee
 4230771,2024-02-09,Salernitana,Empoli,Maurizio Mariani
 4230778,2024-02-16,Inter,Salernitana,Marco Piccinini
 4230776,2024-02-18,Frosinone,Roma,sin dato
-4230793,2024-02-24,Salernitana,Monza,Michael Fabbri
 4230790,2024-02-24,Sassuolo,Empoli,sin dato
+4230793,2024-02-24,Salernitana,Monza,Michael Fabbri
 4230803,2024-03-02,Udinese,Salernitana,Francesco Cosso
 4230805,2024-03-09,Cagliari,Salernitana,Francesco Fourneau
 4230832,2024-03-16,Salernitana,Lecce,Fabio Maresca
@@ -52,18 +52,18 @@ id,Date,HomeTeam,AwayTeam,Referee
 4535605,2025-05-25,Empoli,Verona,sin dato
 4803228,2026-01-10,Atalanta,Torino,sin dato
 4803236,2026-01-10,Udinese,Pisa,Giovanni Ayroldi
-4803237,2026-01-11,Verona,Lazio,Marco Guida
-4803234,2026-01-11,Lecce,Parma,sin dato
 4803230,2026-01-11,Fiorentina,Milan,sin dato
-4803233,2026-01-12,Juventus,Cremonese,Gabriele Restaldo
+4803234,2026-01-11,Lecce,Parma,sin dato
+4803237,2026-01-11,Verona,Lazio,Marco Guida
 4803231,2026-01-12,Genoa,Cagliari,sin dato
+4803233,2026-01-12,Juventus,Cremonese,Gabriele Restaldo
 4803243,2026-01-16,Pisa,Atalanta,Matteo Marchetti
 4803239,2026-01-19,Lazio,Como,sin dato
 4803238,2026-01-19,Cremonese,Verona,sin dato
 4803252,2026-01-23,Inter,Pisa,Matteo Marcenaro
-4803256,2026-01-25,Sassuolo,Cremonese,Giuseppe Collu
-4803251,2026-01-25,Genoa,Bologna,sin dato
 4803255,2026-01-25,Roma,Milan,sin dato
+4803251,2026-01-25,Genoa,Bologna,sin dato
+4803256,2026-01-25,Sassuolo,Cremonese,Giuseppe Collu
 4803257,2026-01-26,Verona,Udinese,Gianluca Manganiello
 4803265,2026-01-31,Pisa,Sassuolo,Alberto Ruben Arena
 4803259,2026-01-31,Cagliari,Verona,Andrea Zanotti
@@ -74,8 +74,8 @@ id,Date,HomeTeam,AwayTeam,Referee
 4803271,2026-02-09,Atalanta,Cremonese,Marco Piccinini
 4803285,2026-02-13,Pisa,Milan,Michael Fabbri
 4803281,2026-02-14,Inter,Juventus,sin dato
-4803284,2026-02-15,Parma,Verona,Luca Pairetto
 4803287,2026-02-15,Udinese,Sassuolo,sin dato
+4803284,2026-02-15,Parma,Verona,Luca Pairetto
 4803280,2026-02-15,Cremonese,Genoa,Simone Sozza
 4803297,2026-02-20,Sassuolo,Verona,Livio Marinelli
 4803296,2026-02-22,Roma,Cremonese,Marco Di Bello
@@ -86,10 +86,10 @@ id,Date,HomeTeam,AwayTeam,Referee
 4803301,2026-03-02,Pisa,Bologna,Ermanno Feliciani
 4803309,2026-03-07,Atalanta,Udinese,sin dato
 4803313,2026-03-07,Juventus,Pisa,Juan Luca Sacchi
-4803317,2026-03-08,Bologna,Verona,Giuseppe Mucera
 4803315,2026-03-08,Lecce,Cremonese,Simone Sozza
-4803327,2026-03-15,Verona,Genoa,Matteo Marchetti
+4803317,2026-03-08,Bologna,Verona,Giuseppe Mucera
 4803323,2026-03-15,Pisa,Cagliari,Federico La Penna
+4803327,2026-03-15,Verona,Genoa,Matteo Marchetti
 4803319,2026-03-16,Cremonese,Fiorentina,Marco Di Bello
 4803330,2026-03-20,Cagliari,Napoli,sin dato
 4803336,2026-03-21,Parma,Cremonese,Kevin Bonacina
@@ -97,17 +97,17 @@ id,Date,HomeTeam,AwayTeam,Referee
 4803331,2026-03-22,Como,Pisa,Luca Pairetto
 4803347,2026-04-04,Verona,Fiorentina,Marco Guida
 4803345,2026-04-04,Sassuolo,Cagliari,sin dato
-4803338,2026-04-05,Cremonese,Bologna,Rosario Abisso
 4803344,2026-04-05,Pisa,Torino,Luca Zufferli
+4803338,2026-04-05,Cremonese,Bologna,Rosario Abisso
 4803356,2026-04-10,Roma,Pisa,Ermanno Feliciani
-4803350,2026-04-11,Cagliari,Cremonese,Daniele Doveri
 4803357,2026-04-11,Torino,Verona,Kevin Bonacina
+4803350,2026-04-11,Cagliari,Cremonese,Daniele Doveri
 4803355,2026-04-12,Parma,Napoli,sin dato
 4803352,2026-04-13,Fiorentina,Lazio,sin dato
-4803359,2026-04-19,Juventus,Bologna,sin dato
 4803366,2026-04-19,Verona,Milan,Daniele Chiffi
-4803362,2026-04-19,Pisa,Genoa,Valerio Crezzini
+4803359,2026-04-19,Juventus,Bologna,sin dato
 4803367,2026-04-19,Cremonese,Torino,Michael Fabbri
+4803362,2026-04-19,Pisa,Genoa,Valerio Crezzini
 4803360,2026-04-20,Lecce,Fiorentina,sin dato
 4803374,2026-04-24,Napoli,Cremonese,Daniele Doveri
 4803377,2026-04-25,Verona,Lecce,Davide Massa
@@ -118,48 +118,48 @@ id,Date,HomeTeam,AwayTeam,Referee
 4803392,2026-05-09,Lazio,Inter,sin dato
 4803390,2026-05-10,Cremonese,Pisa,Marco Di Loreto
 4803388,2026-05-10,Verona,Como,Marco Di Bello
-4803402,2026-05-17,Inter,Verona,Andrea Calzavara
-4803404,2026-05-17,Pisa,Napoli,Francesco Fourneau
 4803407,2026-05-17,Udinese,Cremonese,Gianluca Manganiello
+4803404,2026-05-17,Pisa,Napoli,Francesco Fourneau
+4803402,2026-05-17,Inter,Verona,Andrea Calzavara
 4803411,2026-05-23,Lazio,Pisa,Maria Sole Ferrieri Caputi
 4803416,2026-05-24,Torino,Juventus,sin dato
 4803414,2026-05-24,Napoli,Udinese,sin dato
-4803417,2026-05-24,Verona,Roma,sin dato
 4803409,2026-05-24,Cremonese,Como,sin dato
+4803417,2026-05-24,Verona,Roma,sin dato
 5749645,2026-08-22,Inter,Monza,Livio Marinelli
 5749644,2026-08-22,Genoa,Napoli,Marco Di Bello
-5749648,2026-08-22,Udinese,Como,Alberto Arena
 5749646,2026-08-22,Parma,Cagliari,sin dato
+5749648,2026-08-22,Udinese,Como,Alberto Arena
 5749647,2026-08-23,Torino,Milan,sin dato
-5749641,2026-08-23,Atalanta,Sassuolo,Valerio Crezzini
 5749649,2026-08-23,Venezia,Lecce,Antonio Rapuano
+5749641,2026-08-23,Atalanta,Sassuolo,Valerio Crezzini
 5749643,2026-08-23,Frosinone,Juventus,Giovanni Ayroldi
 5749640,2026-08-24,Roma,Fiorentina,Matteo Marcenaro
 5749642,2026-08-24,Bologna,Lazio,sin dato
 5749650,2026-08-28,Milan,Venezia,Gianluca Manganiello
 5749654,2026-08-29,Juventus,Parma,Francesco Fourneau
 5749659,2026-08-29,Sassuolo,Torino,sin dato
-5749653,2026-08-29,Fiorentina,Frosinone,sin dato
 5749657,2026-08-29,Monza,Udinese,Claudio Giuseppe Allegretta
+5749653,2026-08-29,Fiorentina,Frosinone,sin dato
 5749658,2026-08-30,Napoli,Como,sin dato
 5749652,2026-08-30,Cagliari,Inter,sin dato
 5749655,2026-08-30,Lazio,Genoa,Ermanno Feliciani
-5749651,2026-08-31,Atalanta,Bologna,sin dato
 5749656,2026-08-31,Lecce,Roma,Daniele Chiffi
+5749651,2026-08-31,Atalanta,Bologna,sin dato
 5749665,2026-09-04,Genoa,Como,Marco Guida
-5749666,2026-09-05,Inter,Napoli,sin dato
 5749660,2026-09-05,Roma,Atalanta,sin dato
 5749663,2026-09-05,Fiorentina,Torino,Davide Massa
-5749661,2026-09-06,Bologna,Sassuolo,Marco Di Bello
+5749666,2026-09-05,Inter,Napoli,sin dato
 5749668,2026-09-06,Parma,Monza,Federico La Penna
+5749661,2026-09-06,Bologna,Sassuolo,Marco Di Bello
 5749664,2026-09-06,Frosinone,Venezia,sin dato
 5749667,2026-09-06,Juventus,Milan,sin dato
-5749662,2026-09-07,Cagliari,Lecce,Juan Luca Sacchi
 5749669,2026-09-07,Udinese,Lazio,Paride Tremolada
+5749662,2026-09-07,Cagliari,Lecce,Juan Luca Sacchi
 5749679,2026-09-11,Venezia,Fiorentina,Francesco Fourneau
+5749674,2026-09-12,Lazio,Milan,Matteo Marcenaro
 5749670,2026-09-12,Atalanta,Cagliari,Alberto Arena
 5749672,2026-09-12,Genoa,Frosinone,Antonio Rapuano
-5749674,2026-09-12,Lazio,Milan,Matteo Marcenaro
 5749675,2026-09-13,Lecce,Monza,Valerio Crezzini
 5749677,2026-09-13,Sassuolo,Juventus,sin dato
 5749676,2026-09-13,Napoli,Bologna,Kevin Bonacina
@@ -167,122 +167,122 @@ id,Date,HomeTeam,AwayTeam,Referee
 5749678,2026-09-14,Torino,Roma,sin dato
 5749671,2026-09-14,Como,Parma,Giuseppe Mucera
 5749686,2026-09-18,Monza,Sassuolo,sin dato
-5749682,2026-09-19,Bologna,Torino,Marco Guida
 5749689,2026-09-19,Venezia,Lazio,sin dato
-5749681,2026-09-19,Roma,Inter,Davide Massa
 5749688,2026-09-19,Udinese,Cagliari,Gianluca Manganiello
+5749682,2026-09-19,Bologna,Torino,Marco Guida
+5749681,2026-09-19,Roma,Inter,Davide Massa
 5749683,2026-09-20,Fiorentina,Napoli,sin dato
-5749687,2026-09-20,Parma,Genoa,sin dato
-5749685,2026-09-20,Juventus,Atalanta,Luca Zufferli
 5749680,2026-09-20,Milan,Lecce,Federico La Penna
+5749687,2026-09-20,Parma,Genoa,sin dato
 5749684,2026-09-20,Frosinone,Como,Daniele Chiffi
+5749685,2026-09-20,Juventus,Atalanta,Luca Zufferli
 5749694,2026-10-10,Inter,Parma,Kevin Bonacina
 5749697,2026-10-10,Napoli,Frosinone,Ermanno Feliciani
 5749693,2026-10-10,Genoa,Fiorentina,Fabio Maresca
-5749692,2026-10-11,Como,Roma,Michael Fabbri
-5749695,2026-10-11,Lazio,Monza,Giuseppe Collu
 5749698,2026-10-11,Sassuolo,Milan,Francesco Fourneau
+5749695,2026-10-11,Lazio,Monza,Giuseppe Collu
 5749696,2026-10-11,Lecce,Bologna,Luca Pairetto
 5749691,2026-10-11,Cagliari,Juventus,Matteo Marcenaro
-5749699,2026-10-12,Torino,Udinese,Valerio Crezzini
+5749692,2026-10-11,Como,Roma,Michael Fabbri
 5749690,2026-10-12,Atalanta,Venezia,Paride Tremolada
+5749699,2026-10-12,Torino,Udinese,Valerio Crezzini
 5749704,2026-10-16,Frosinone,Sassuolo,Matteo Marchetti
-5749701,2026-10-17,Roma,Genoa,Rosario Abisso
 5749709,2026-10-17,Venezia,Napoli,Juan Luca Sacchi
 5749702,2026-10-17,Bologna,Inter,Daniele Doveri
-5749700,2026-10-18,Milan,Atalanta,Daniele Chiffi
-5749703,2026-10-18,Fiorentina,Como,Marco Di Bello
+5749701,2026-10-17,Roma,Genoa,Rosario Abisso
 5749705,2026-10-18,Juventus,Lazio,Davide Massa
 5749708,2026-10-18,Udinese,Lecce,Marco Guida
-5749706,2026-10-19,Monza,Cagliari,Andrea Calzavara
+5749700,2026-10-18,Milan,Atalanta,Daniele Chiffi
+5749703,2026-10-18,Fiorentina,Como,Marco Di Bello
 5749707,2026-10-19,Parma,Torino,Giovanni Ayroldi
+5749706,2026-10-19,Monza,Cagliari,Andrea Calzavara
 5749718,2026-10-23,Torino,Monza,Matteo Marchetti
-5749711,2026-10-24,Cagliari,Bologna,Kevin Bonacina
-5749715,2026-10-24,Lazio,Parma,Alberto Arena
 5749717,2026-10-24,Napoli,Roma,Andrea Colombo
 5749712,2026-10-24,Como,Sassuolo,Davide Di Marco
-5749714,2026-10-25,Inter,Fiorentina,Maurizio Mariani
-5749719,2026-10-25,Udinese,Milan,Matteo Marcenaro
-5749710,2026-10-25,Atalanta,Frosinone,Livio Marinelli
-5749713,2026-10-25,Genoa,Venezia,Simone Sozza
+5749715,2026-10-24,Lazio,Parma,Alberto Arena
+5749711,2026-10-24,Cagliari,Bologna,Kevin Bonacina
 5749716,2026-10-25,Lecce,Juventus,Fabio Maresca
+5749719,2026-10-25,Udinese,Milan,Matteo Marcenaro
+5749713,2026-10-25,Genoa,Venezia,Simone Sozza
+5749714,2026-10-25,Inter,Fiorentina,Maurizio Mariani
+5749710,2026-10-25,Atalanta,Frosinone,Livio Marinelli
 5749727,2026-10-27,Sassuolo,Lazio,Luca Zufferli
-5749728,2026-10-27,Torino,Como,Giuseppe Collu
 5749721,2026-10-27,Roma,Cagliari,Ermanno Feliciani
-5749725,2026-10-28,Monza,Napoli,Giovanni Ayroldi
+5749728,2026-10-27,Torino,Como,Giuseppe Collu
+5749720,2026-10-28,Milan,Bologna,Juan Luca Sacchi
 5749726,2026-10-28,Parma,Udinese,Davide Massa
 5749724,2026-10-28,Genoa,Juventus,Daniele Doveri
 5749729,2026-10-28,Venezia,Inter,Luca Pairetto
-5749720,2026-10-28,Milan,Bologna,Juan Luca Sacchi
+5749725,2026-10-28,Monza,Napoli,Giovanni Ayroldi
 5749723,2026-10-29,Frosinone,Lecce,Rosario Abisso
 5749722,2026-10-29,Fiorentina,Atalanta,Federico La Penna
+5749730,2026-10-31,Milan,Inter,Marco Guida
 5749739,2026-10-31,Udinese,Roma,Fabio Maresca
 5749732,2026-10-31,Bologna,Monza,Andrea Zanotti
-5749730,2026-10-31,Milan,Inter,Marco Guida
-5749737,2026-11-01,Lecce,Genoa,Matteo Marchetti
-5749733,2026-11-01,Como,Venezia,Maria Ferrieri Caputi
+5749735,2026-11-01,Juventus,Napoli,Simone Sozza
 5749736,2026-11-01,Lazio,Cagliari,Andrea Colombo
 5749734,2026-11-01,Frosinone,Torino,Giuseppe Mucera
-5749735,2026-11-01,Juventus,Napoli,Simone Sozza
-5749738,2026-11-02,Sassuolo,Fiorentina,Matteo Marcenaro
+5749737,2026-11-01,Lecce,Genoa,Matteo Marchetti
+5749733,2026-11-01,Como,Venezia,Maria Ferrieri Caputi
 5749731,2026-11-02,Atalanta,Parma,Valerio Crezzini
+5749738,2026-11-02,Sassuolo,Fiorentina,Matteo Marcenaro
 5749749,2026-11-06,Venezia,Udinese,Juan Luca Sacchi
-5749741,2026-11-07,Cagliari,Frosinone,Giovanni Ayroldi
+5749740,2026-11-07,Roma,Sassuolo,Marco Di Bello
 5749748,2026-11-07,Torino,Lecce,Ermanno Feliciani
 5749747,2026-11-07,Parma,Bologna,Luca Zufferli
-5749740,2026-11-07,Roma,Sassuolo,Marco Di Bello
-5749743,2026-11-08,Genoa,Milan,Davide Massa
+5749741,2026-11-07,Cagliari,Frosinone,Giovanni Ayroldi
 5749744,2026-11-08,Inter,Como,Daniele Chiffi
-5749745,2026-11-08,Monza,Atalanta,Claudio Giuseppe Allegretta
-5749746,2026-11-08,Napoli,Lazio,Luca Pairetto
 5749742,2026-11-08,Fiorentina,Juventus,Andrea Colombo
+5749746,2026-11-08,Napoli,Lazio,Luca Pairetto
+5749745,2026-11-08,Monza,Atalanta,Claudio Giuseppe Allegretta
+5749743,2026-11-08,Genoa,Milan,Davide Massa
 5749757,2026-11-21,Napoli,Torino,Marco Di Bello
-5749753,2026-11-21,Como,Cagliari,Andrea Calzavara
 5749755,2026-11-21,Lazio,Lecce,Matteo Marcenaro
+5749753,2026-11-21,Como,Cagliari,Andrea Calzavara
 5749758,2026-11-21,Parma,Roma,Simone Sozza
-5749750,2026-11-22,Milan,Frosinone,Luca Pairetto
 5749759,2026-11-22,Sassuolo,Genoa,Maria Ferrieri Caputi
-5749754,2026-11-22,Juventus,Venezia,Alberto Arena
 5749751,2026-11-22,Atalanta,Inter,Fabio Maresca
 5749752,2026-11-22,Bologna,Udinese,Livio Marinelli
+5749754,2026-11-22,Juventus,Venezia,Alberto Arena
+5749750,2026-11-22,Milan,Frosinone,Luca Pairetto
 5749756,2026-11-23,Monza,Fiorentina,Daniele Doveri
 5749769,2026-11-27,Venezia,Bologna,Andrea Colombo
+5749764,2026-11-28,Inter,Genoa,Giovanni Ayroldi
 5749763,2026-11-28,Frosinone,Parma,Kevin Bonacina
 5749767,2026-11-28,Torino,Lazio,Daniele Chiffi
-5749764,2026-11-28,Inter,Genoa,Giovanni Ayroldi
 5749768,2026-11-29,Udinese,Fiorentina,Federico La Penna
 5749766,2026-11-29,Sassuolo,Napoli,Marco Guida
 5749760,2026-11-29,Roma,Monza,Giuseppe Collu
 5749762,2026-11-29,Como,Juventus,Maurizio Mariani
-5749761,2026-11-30,Cagliari,Milan,Marco Di Bello
 5749765,2026-11-30,Lecce,Atalanta,Mattia Drigo
+5749761,2026-11-30,Cagliari,Milan,Marco Di Bello
 5749771,2026-12-04,Bologna,Roma,Matteo Marcenaro
-5749778,2026-12-05,Napoli,Lecce,Luca Zufferli
 5749777,2026-12-05,Monza,Como,Edoardo Mazzoni
+5749778,2026-12-05,Napoli,Lecce,Luca Zufferli
 5749773,2026-12-05,Frosinone,Inter,Livio Marinelli
-5749774,2026-12-06,Genoa,Torino,Marco Di Loreto
-5749776,2026-12-06,Lazio,Atalanta,Juan Luca Sacchi
-5749775,2026-12-06,Juventus,Udinese,Rosario Abisso
 5749770,2026-12-06,Milan,Parma,Daniele Chiffi
-5749772,2026-12-07,Fiorentina,Cagliari,Kevin Bonacina
+5749776,2026-12-06,Lazio,Atalanta,Juan Luca Sacchi
+5749774,2026-12-06,Genoa,Torino,Marco Di Loreto
+5749775,2026-12-06,Juventus,Udinese,Rosario Abisso
 5749779,2026-12-07,Venezia,Sassuolo,Daniele Doveri
+5749772,2026-12-07,Fiorentina,Cagliari,Kevin Bonacina
 5749789,2026-12-11,Udinese,Frosinone,Andrea Calzavara
 5749781,2026-12-12,Cagliari,Venezia,Ermanno Feliciani
-5749782,2026-12-12,Como,Bologna,Marco Guida
 5749786,2026-12-12,Lecce,Sassuolo,Maurizio Mariani
+5749782,2026-12-12,Como,Bologna,Marco Guida
 5749788,2026-12-13,Parma,Fiorentina,Davide Massa
-5749785,2026-12-13,Lazio,Roma,Fabio Maresca
-5749787,2026-12-13,Napoli,Milan,Matteo Marcenaro
 5749783,2026-12-13,Inter,Torino,Luca Zufferli
-5749784,2026-12-14,Juventus,Monza,Matteo Marchetti
+5749787,2026-12-13,Napoli,Milan,Matteo Marcenaro
+5749785,2026-12-13,Lazio,Roma,Fabio Maresca
 5749780,2026-12-14,Atalanta,Genoa,Luca Pairetto
-5749794,2026-12-18,Frosinone,Lazio,Simone Sozza
+5749784,2026-12-14,Juventus,Monza,Matteo Marchetti
 5749796,2026-12-18,Lecce,Inter,Juan Luca Sacchi
+5749794,2026-12-18,Frosinone,Lazio,Simone Sozza
 5749797,2026-12-19,Sassuolo,Parma,Rosario Abisso
-5749791,2026-12-19,Roma,Juventus,Andrea Colombo
 5749790,2026-12-19,Milan,Como,Livio Marinelli
+5749791,2026-12-19,Roma,Juventus,Andrea Colombo
+5749793,2026-12-20,Fiorentina,Bologna,Daniele Chiffi
 5749795,2026-12-20,Genoa,Udinese,Daniele Doveri
+5749792,2026-12-20,Atalanta,Napoli,Maurizio Mariani
 5749798,2026-12-20,Torino,Cagliari,Davide Di Marco
 5749799,2026-12-20,Venezia,Monza,Michael Fabbri
-5749792,2026-12-20,Atalanta,Napoli,Maurizio Mariani
-5749793,2026-12-20,Fiorentina,Bologna,Daniele Chiffi
