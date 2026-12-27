@@ -35,7 +35,7 @@ jobs:
           CUOTAS_DIAS: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '0' || '4' }}
           CUOTAS_PIN: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '1' || '' }}
           CUOTAS_RESERVA: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '60' || '0' }}
-          CUOTAS_AHORRO: ${{ github.event_name == 'schedule' && '1' || '' }}   # recorta solo cuando quedan 100 peticiones o menos y se va por encima del ritmo
+          CUOTAS_AHORRO: ${{ github.event_name == 'schedule' && '1' || '' }}   # Serie A solo antes del partido; la de las 10:30 se salta con 100 peticiones o menos y por encima del ritmo
           CUOTAS_MAXPET: ${{ (github.event.schedule == '30 9 * * *' || inputs.manana == '1') && '8' || '40' }}
         run: python modelo_cuotas/generar_cuotas.py
       - name: Guardar

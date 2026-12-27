@@ -235,9 +235,9 @@ def pedir():
     if reserva and limite - gastado < reserva:
         print(f'Quedan {limite - gastado} peticiones (< {reserva} de reserva para el cierre): se omite la pasada de la mañana'); return
     global LIGAS_PEDIR
-    if os.environ.get('CUOTAS_AHORRO') == '1' and va_justo(gastado, limite, ahora):   # solo pasadas de la mañana
-        if DIAS == 0: print(f'Quedan {limite - gastado} peticiones: se omite la pasada de las 10:30 y se guardan para los avisos'); return
-        LIGAS_PEDIR = [l for l in LIGAS_PEDIR if l != 'seriea']; print(f'Quedan {limite - gastado} peticiones: la Serie A solo se pide antes del partido')
+    if os.environ.get('CUOTAS_AHORRO') == '1':   # solo pasadas de la mañana
+        LIGAS_PEDIR = [l for l in LIGAS_PEDIR if l != 'seriea']   # la Serie A, solo antes del partido (27/12, decisión de Benito)
+        if DIAS == 0 and va_justo(gastado, limite, ahora): print(f'Quedan {limite - gastado} peticiones: se omite la pasada de las 10:30 y se guardan para los avisos'); return
     global MAXPET
     MAXPET = min(MAXPET, limite - gastado)
     def ko(m): return dt.datetime.fromisoformat(m['d'] + 'T' + (m.get('t') or '23:59')).replace(tzinfo=MAD)
